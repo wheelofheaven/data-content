@@ -1,7 +1,7 @@
 +++
 title = "Ezekiel"
 slug = "ezekiel"
-description = "Ezekiel (Hebrew יְחֶזְקֵאל *Yeḥezqēl*, \"El strengthens\" or \"may God strengthen\") is a priest of the Jerusalem line, deported to Babylonia in 597 BCE, whose book records a series of precisely dated oracles delivered among the exiles at Tel-Abib by the Chebar canal between 593 and 571 BCE. He is best known for the inaugural vision of Ezekiel 1 — the four living creatures, the wheels within wheels \"full of eyes,\" the crystalline expanse, and the throne bearing \"the appearance of the likeness of the glory of YHWH\" — the seed-text of the later merkavah (chariot) mysticism and the Hekhalot literature, and the single most operationally detailed theophany in the Hebrew Bible. The Wheel of Heaven framework reads Ezekiel 1 as a close eyewitness description of an Elohim craft and its landing party, reads the mobile *kavod* (\"glory\") that departs and returns across chapters 8–11 and 43 as a physical object rather than a metaphor, and reads the prophet's repeated transports by the *ruach* (\"the spirit lifted me up\") as craft-borne conveyance — a reading set out at length in the canon's own treatment of Ezekiel in *The Book Which Tells the Truth* (1974)."
+description = "Ezekiel was a Judean priest and prophet of the Babylonian exile, active 593 to 571 BCE: his life, his book, the chariot vision, the dry bones and the temple."
 template = "wiki-page.html"
 toc = true
 
@@ -12,296 +12,328 @@ image_alt = "Ezekiel beside a reed-lined canal with mudbrick buildings in the di
 image_caption = "Interpretive portrait generated with AI."
 same_as = ["https://www.wikidata.org/wiki/Q194064", "https://en.wikipedia.org/wiki/Ezekiel", "https://www.britannica.com/biography/Ezekiel-Hebrew-prophet", "https://viaf.org/viaf/149799338"]
 category = "Biblical Figures"
-editorial_pass = "2026-05"
 entry_type = "biographical"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0063"]
 core_versions = { woh-claim-0063 = "0.1.0" }
+editorial_pass = "2026-12"
 timeline = ["aries"]
-alternative_names = ["Yeḥezqēl", "Yechezkel", "Iezekiēl (Septuagint)", "Ezechiel", "Ḥizqīl (Arabic)", "Ezekiel son of Buzi", "Ezekiel the priest"]
+summary = "Ezekiel was a priest of Judah who was deported to Babylonia in 597 BCE and spoke as a prophet among the exiles from 593 to 571 BCE. His book opens with the vision of four winged creatures, wheels full of eyes and a throne, and ends with the plan of a future temple. The opening vision became the starting point of Jewish chariot mysticism and, in the 20th century, of readings that took it for a spacecraft."
+alternative_names = ["Yeḥezqel (Hebrew יְחֶזְקֵאל)", "Iezekiēl (Greek)", "Ezechiel", "Ḥizqīl (Arabic)"]
 see_also = [
-    { title = "Third Temple", path = "wiki/third-temple", description = "The visionary temple of Ezekiel 40-48 the corpus reads with the Embassy line." },
-    { title = "Embassy", path = "wiki/embassy", description = "The project the returning-glory temple vision is read to anticipate." },
-    { title = "Hekhalot Literature", path = "wiki/hekhalot-literature", description = "The mystical tradition that grew from Ezekiel 1's chariot-throne vision." },
-    { title = "List of close encounters", path = "wiki/list-of-close-encounters", description = "The catalogue in which Ezekiel 1 sits as a detailed craft-observation." },
-    { title = "Elohim Home Planet", path = "wiki/elohim-home-planet", description = "The alliance world whose craft the mobile kavod is read to belong to." },
-    { title = "Kabbalah", path = "wiki/kabbalah", description = "The later esoteric current descending from the restricted merkavah exposition." }
+    { title = "Hebrew Bible", path = "/wiki/hebrew-bible/", description = "The collection in which Ezekiel stands as the third of the major prophets." },
+    { title = "Hekhalot Literature", path = "/wiki/hekhalot-literature/", description = "The Jewish mystical writings about the heavenly palaces and the divine throne." },
+    { title = "Kabbalah", path = "/wiki/kabbalah/", description = "The later Jewish esoteric tradition, which inherited the chariot of Ezekiel." },
+    { title = "Third Temple", path = "/wiki/third-temple/", description = "The expected future temple of Jerusalem, often described from Ezekiel 40–48." },
+    { title = "New Jerusalem", path = "/wiki/new-jerusalem/", description = "The city of Revelation 21–22, modeled in part on Ezekiel's last vision." },
+    { title = "Elijah", path = "/wiki/elijah/", description = "The earlier prophet carried off by a chariot and horses of fire." },
+    { title = "Ancient Astronaut Hypothesis", path = "/wiki/ancient-astronaut-hypothesis/", description = "The modern theory for which Ezekiel 1 is a leading example." },
+    { title = "List of close encounters", path = "/wiki/list-of-close-encounters/", description = "Reports of encounters, ancient and modern, collected in one list." },
+]
+references = [
+    { id = "ezekiel", locator = "Ezekiel 1–48", note = "Chapters 1–3, 8, 10, 11, 37, 40, 43 and 44 are quoted from the Wheel of Heaven translation of the Hebrew, the other chapters from the American Standard Version of 1901." },
+    { title = "Ezekiel, Encyclopaedia Judaica", author = "Moshe Greenberg; Haïm Z'ew Hirschberg (Islam); Abraham Ben-Yaacob (the tomb)", date = "1971; 2nd edition 2007", url = "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ezekiel", note = "Read directly. Greenberg wrote the main article and the Anchor Bible commentary on Ezekiel 1–37; he defends the unity of the book." },
+    { title = "The Vision Accounts in the Book of Ezekiel as Interrelated Narratives: A Redaction-Critical and Theological Study", author = "Janina Maria Hiebel", date = "2013", url = "https://researchportal.murdoch.edu.au/view/delivery/61MUN_INST/12136395430007891/13137102360007891", note = "Dissertation, Murdoch University. Read in the open-access version; used for the history of research and for the studies of Zimmerli, Keel, and Uehlinger and Müller Trufaut." },
+    { title = "A Critical and Exegetical Commentary on the Book of Ezekiel, vol. 1 (International Critical Commentary)", author = "G. A. Cooke", date = "1936", locator = "pp. 12–18, 112–113", url = "https://archive.org/details/in.ernet.dli.2015.75820", note = "Read directly in a scan." },
+    { title = "Composition, Order, and Motivation in Ezekiel's Two Editions, Perichoresis 23/1", author = "Tracy J. McKenzie", date = "2025", locator = "pp. 60–78", url = "https://doi.org/10.2478/perc-2025-0004", note = "Read in the open-access version." },
+    { title = "Księga Ezechiela w Qumran (The Book of Ezekiel at Qumran), Collectanea Theologica 77/4", author = "Marek Parchem", date = "2007", locator = "pp. 103–138", url = "https://bazhum.muzhp.pl/media/texts/collectanea-theologica/2007-tom-77-numer-4/collectanea_theologica-r2007-t77-n4-s103-138.pdf", note = "In Polish. Read in the open-access version." },
+    { title = "Ezekiel: A Jewish Priest and a Babylonian Intellectual, TheTorah.com", author = "Laurie Pearce", date = "2017", url = "https://www.thetorah.com/article/ezekiel-a-jewish-priest-and-a-babylonian-intellectual", note = "Summary and notes read." },
+    { title = "To What Extent Is Ezekiel the Source of Resurrection of the Dead in 4Q385 Pseudo-Ezekiel and Targum Ezekiel?, Old Testament Essays 28/1", author = "Annette Evans", date = "2015", url = "https://doi.org/10.17159/2312-3621/2015/v28n1a6", note = "Read in the open-access version." },
+    { title = "Ecclesiasticus (Ben Sira) 49:8", date = "c. 180 BCE", url = "https://ebible.org/eng-kjv/SIR49.htm", note = "King James Version of the Apocrypha, 1611." },
+    { title = "Babylonian Talmud, Hagigah 11b–13a (with Mishnah Hagigah 2:1) and Sanhedrin 92b", date = "Mishnah c. 200 CE; Talmud c. 500–600 CE", url = "https://www.halakhah.com/", note = "Soncino translation, read directly." },
+    { title = "Elements of Merkābāh Mysticism in the Targum Jonathan to the Book of Ezekiel, Collectanea Theologica 93/1", author = "Marek Parchem", date = "2023", locator = "pp. 59–84", url = "https://doi.org/10.21697/ct.2023.93.1.03", note = "Read in the open-access version." },
+    { id = "halperin-faces-of-the-chariot", note = "The standard study of the early Jewish interpretation of the vision. Cited through Pullicino and Parchem." },
+    { title = "Revelation 4–5; 10; 20–22", url = "/library/revelation/", note = "American Standard Version." },
+    { title = "Against Heresies 3.11.8", author = "Irenaeus of Lyon", date = "c. 180 CE", url = "https://www.newadvent.org/fathers/0103311.htm", note = "Read directly in the Ante-Nicene Fathers translation." },
+    { title = "Letter 53, to Paulinus", author = "Jerome", date = "c. 394 CE", url = "https://www.newadvent.org/fathers/3001053.htm", note = "Read directly in the Nicene and Post-Nicene Fathers translation." },
+    { title = "Psychiatry in Scripture: Sacred Texts and Psychopathology, The Psychiatrist 36", author = "Christopher C. H. Cook", date = "2012", locator = "pp. 225–229", url = "https://doi.org/10.1192/pb.bp.111.036418", note = "Read in the open-access version." },
+    { title = "The Science of Ezekiel's Chariot of YHWH Vision as a Synthesis of Reason and Spirit", author = "Patrick Pullicino", date = "2022", locator = "pp. 19–22, 42–43, 93", url = "https://research.stmarys.ac.uk/id/eprint/5507/", note = "Dissertation, St Mary's University, London. The survey of medical diagnoses and of the Jewish reception read in the open-access version." },
+    { id = "chariots-of-the-gods", note = "Cited through Blumrich and Grünschloß." },
+    { id = "the-spaceships-of-ezekiel", locator = "pp. vii, 1–24, 57–60", note = "Bantam edition of 1974; the German original appeared in 1973. Read directly in a scan." },
+    { title = "“Ancient Astronaut” Narrations: A Popular Discourse on Our Religious Past, Marburg Journal of Religion 11/1", author = "Andreas Grünschloß", date = "2006", locator = "pp. 9–13", url = "https://archiv.ub.uni-marburg.de/ep/0004/article/view/3617", note = "Read directly." },
+    { title = "Ezekiel 1, The Naked Bible Podcast 112 (transcript)", author = "Michael S. Heiser", date = "2016", url = "https://nakedbiblepodcast.com/wp-content/uploads/2016/08/Transcript-112-Ezekiel-1.pdf", note = "Read directly." },
+    { id = "the-book-which-tells-the-truth", locator = "3:157–206", note = "The first dictated Message, on Ezekiel." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "2:70–74", note = "Yahweh's words on the dry bones (2:71–73), within Raël's account of the machine." },
+    { id = "de-principiis", locator = "1.5.4", note = "Read directly in the Ante-Nicene Fathers translation, made from the Latin of Rufinus." },
+    { title = "Review of Laurie E. Pearce and Cornelia Wunsch, Documents of Judean Exiles and West Semites in Babylonia, Ancient Jew Review", date = "2015", url = "https://ancientjewreview.com/read/2015/2/18/pearce-and-wunsch-documents-of-judean-exiles-and-west-semites-in-babylonia-1", note = "On the Āl-Yāḫūdu tablets." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Hebrew prophet and priest"],
-    ["hebrew", "<span class=\"hebrew\">יְחֶזְקֵאל</span> *Yeḥezqēl*"],
-    ["literal_meaning", "\"El strengthens\" / \"may God strengthen\" (from the root *ḥ-z-q*, \"to be strong,\" + *El*)"],
-    ["period", "Early 6th century BCE; deported to Babylonia in 597 BCE with King Jehoiachin; active among the exiles c. 593–571 BCE"],
-    ["precessional_age", "Age of Aries (the corpus's reckoning places the Hebrew prophetic period within the Age of Aries, c. 2065 BCE through 95 BCE)"],
-    ["priestly_lineage", "Son of Buzi, a priest (*kohen*) of the Jerusalem Temple line (Ezekiel 1:3)"],
-    ["place_of_activity", "Tel-Abib, by the river Chebar (*nahar Kebar*, a canal near Nippur), in the land of the Chaldeans (Babylonia)"],
-    ["principal_source", "The Book of Ezekiel (48 chapters)"],
-    ["dating_formulas", "The book's oracles are dated from the exile of Jehoiachin: the inaugural vision in the fifth year (593 BCE), the temple vision in the twenty-fifth year (573 BCE), the latest oracle in the twenty-seventh year (571 BCE)"],
-    ["inaugural_vision", "Ezekiel 1 — the four living creatures (*ḥayyot*), the wheels within wheels (*ofannim*) full of eyes, the expanse (*raqia*), the sapphire throne, and the enthroned human likeness bearing \"the appearance of the likeness of the glory of YHWH\" (1:28)"],
-    ["key_episodes", "The inaugural chariot-throne vision (1); the eating of the scroll (2–3); the temple abominations and the departing glory (8–11); the valley of dry bones (37); the oracles against Gog of Magog (38–39); the visionary temple and the returning glory (40–48)"],
-    ["reception", "The seed of *ma'aseh merkavah* (\"the work of the chariot\") — the Mishnah restricted its exposition (Hagigah 2:1); the founding text of merkavah mysticism and the Hekhalot literature"],
-    ["framework_significance", "Read by the corpus as the most detailed eyewitness craft-observation preserved in canonical scripture; the *kavod* read as a physical vehicle; the prophet's *ruach*-transports read as craft conveyance; the temple vision (40–48) read with the Third Temple / Embassy line"],
+    ["type", "Priest and prophet of the Hebrew Bible"],
+    ["name", "Hebrew יְחֶזְקֵאל (*Yeḥezqel*), 'may God strengthen'"],
+    ["family", "Son of Buzi, a priest; married, widowed in the exile"],
+    ["period", "Deported 597 BCE; dated oracles 593–571 BCE"],
+    ["place", "Tel-abib, by the Chebar canal near Nippur, Babylonia"],
+    ["source", "Book of Ezekiel, 48 chapters"],
+    ["known_for", "The chariot vision; the dry bones; Gog of Magog; the future temple"],
+    ["oldest_manuscripts", "Fragments from Qumran and Masada, 1st century BCE to 1st century CE"],
 ]
-
-[[extra.references]]
-id = "ezekiel"
-locator = "Ezekiel 1; 2–3; 8–11; 37; 38–39; 40–48"
-note = "The book itself — the primary source for the prophet's biography, the inaugural vision, the mobile kavod, the transports, and the temple vision."
-
-[[extra.references]]
-id = "ezekiel-1-20-anchor-bible-22"
-note = "Moshe Greenberg's Anchor Bible commentary — the mainstream critical anchor for the composition, structure, and theophanic reading of Ezekiel 1–20."
-
-[[extra.references]]
-id = "halperin-faces-of-the-chariot"
-note = "Halperin's study of the early Jewish reception of Ezekiel 1 — the vision as the fountainhead of merkavah exegesis and mysticism."
-
-[[extra.references]]
-id = "major-trends-jewish-mysticism"
-note = "Scholem's foundational treatment of the merkavah / Hekhalot tradition that grows from Ezekiel's chariot-vision."
-
-[[extra.references]]
-id = "the-book-which-tells-the-truth"
-note = "Vorilhon's foundational 1974 Raëlian text; its chapter on the Hebrew prophets reads Ezekiel 1, the transports, and the temple vision as observation of Elohim craft. The principal canon source for the framework reading."
-
-[[extra.references]]
-id = "intelligent-design-message-from-the-designers"
-note = "The consolidated English edition of the Raëlian canon, carrying the Ezekiel material."
-
-[[extra.references]]
-id = "the-spaceships-of-ezekiel"
-note = "Josef F. Blumrich's 1974 engineering analysis of the Ezekiel 1 vision as a landing craft — the notable ancient-astronaut engagement with the text, attributed here to Blumrich."
-
-[[extra.references]]
-id = "chariots-of-the-gods"
-note = "Von Däniken's popularization of the ancient-astronaut reading of Ezekiel among other cases; the broader field context Blumrich responded to."
-
-[[extra.references]]
-id = "wonders-in-the-sky"
-note = "Vallée and Aubeck's catalogue of pre-modern aerial encounters, which registers the Ezekiel vision among the antiquity cases."
-
-[[extra.references]]
-id = "those-gods-who-made-heaven-and-earth"
-note = "Jean Sendy's early philological-historiographic reading of the Hebrew Bible's operational vocabulary, engaging the prophetic-contact tradition."
-
-[[extra.references]]
-id = "sendy-lune-cle-bible"
-note = "Sendy's La lune, clé de la Bible — the philological engagement with the Hebrew Bible that informs the framework's reading of the prophetic visions."
-
-[[extra.references]]
-id = "the-naked-bible"
-note = "Biglino's strict-literal reading of the Hebrew Bible, including the Ezekiel temple-vision (40–48) material."
-
-[[extra.references]]
-id = "escaping-from-eden"
-note = "Paul Wallis's comparative reading of the Hebrew contact-narratives within the broader ancient-astronaut framework."
-
-[[extra.references]]
-id = "dhorme-bible"
-note = "Édouard Dhorme's philologically rigorous French translation, preserving the operational vocabulary of the Ezekiel text."
 +++
 
-**Ezekiel** (Hebrew <span class="hebrew">יְחֶזְקֵאל</span>, *Yeḥezqēl*, "El strengthens" or "may God strengthen"; Greek *Iezekiēl*; Latin *Ezechiel*; Arabic *Ḥizqīl*) is one of the three "major" prophets of the Hebrew Bible, alongside Isaiah and Jeremiah. A **priest** (Hebrew *kohen*) of the Jerusalem Temple line, son of Buzi ({% <libref book="ezekiel" chapter={1} verse={3}> %}Ezekiel 1:3{% </libref> %}), he was deported to Babylonia in **597 BCE** in the first Babylonian removal of the Judahite elite — the deportation of King Jehoiachin — and settled with a community of exiles at **Tel-Abib** by the **river Chebar** (*nahar Kebar*, an irrigation canal near Nippur in southern Mesopotamia). His book, uniquely among the prophetic collections, dates its oracles by an explicit running count from Jehoiachin's exile: the **inaugural vision** falls in the fifth year (593 BCE), the great **temple vision** in the twenty-fifth year (573 BCE), and the latest datable oracle in the twenty-seventh year (571 BCE). The book is dominated by three visionary complexes — the opening chariot-throne theophany (chapter 1), the tour of the Jerusalem Temple and the departure of the divine "glory" (chapters 8–11), and the vast blueprint of a restored temple with the glory's return (chapters 40–48) — bracketing oracles of judgment against Judah and the nations and the famous resurrection tableau of the dry bones (chapter 37).
+**Ezekiel** (Hebrew יְחֶזְקֵאל, *Yeḥezqel*) was a priest of Judah and one of the three major prophets of the {% <wiki slug="hebrew-bible"> %}Hebrew Bible{% </wiki> %}.
+The Babylonians deported him in 597 BCE, and he spoke among the Judean exiles in Babylonia from 593 to 571 BCE.
+The book that bears his name, in forty-eight chapters, is told almost entirely in the first person and gives many of its scenes an exact date.
 
-{% <claim type="framework" id="woh-claim-0063"> %}The Wheel of Heaven framework reads Ezekiel as the Hebrew Bible's most **observant eyewitness of Elohim craft**.{% </claim> %} Where the [Elijah](../elijah/) narrative preserves a brief, external account of an aerial vehicle (the chariot of fire, 2 Kings 2:11), Ezekiel — a trained priest with a technical eye and a full literary corpus at his disposal — produced a sustained, feature-by-feature description of a landing party and its machine. The framework reads the four living creatures as suited operators, the wheels "full of eyes" as a disc-craft rimmed with portholes, the "terrible crystal" expanse as a larger vessel holding station above, and the enthroned "**appearance of the likeness of the glory of YHWH**" ({% <libref book="ezekiel" chapter={1} verse={28}> %}Ezekiel 1:28{% </libref> %}) as the commander observed at close range. It reads the mobile *kavod* ("glory") that leaves the Jerusalem Temple in chapters 8–11 and returns in chapter 43 as a **physical object in motion**, and the prophet's recurring transports — "the spirit lifted me up" ({% <libref book="ezekiel" chapter={3} verse={14}> %}3:12–14{% </libref> %}, {% <libref book="ezekiel" chapter={8} verse={3}> %}8:3{% </libref> %}, {% <libref book="ezekiel" chapter={11} verse={1}> %}11:1{% </libref> %}, {% <libref book="ezekiel" chapter={37} verse={1}> %}37:1{% </libref> %}, {% <libref book="ezekiel" chapter={40} verse={2}> %}40:2{% </libref> %}) — as craft-borne conveyance. This reading is not a modern imposition on the corpus: it is set out at length in the canon's own treatment of the prophet in [*The Book Which Tells the Truth*](/library/the-book-which-tells-the-truth/) (1974), which calls Ezekiel 1 the passage where "the most interesting description of one of our flying craft is found."
+He is best known for the vision that opens the book: four winged creatures with four faces each, wheels “full of eyes”, and above them a throne with a figure of human appearance.
+Other famous passages are the valley of dry bones, the attack of Gog of Magog, and the tour of a future temple.
 
-## Etymology of the name
+Jewish tradition calls the opening vision the *merkavah*, the chariot, and it became the starting point of a long mystical literature.
+Christian artists took from it the emblems of the four evangelists.
+In the 20th century some writers read it as the description of a spacecraft.
+Biblical scholars understand it as a vision of the enthroned God, drawn with images from Israel and Babylonia, and disagree about how much of the book goes back to Ezekiel himself.
 
-The Hebrew **<span class="hebrew">יְחֶזְקֵאל</span>** (*Yeḥezqēl*) is a theophoric compound built from the verbal root **<span class="hebrew">חזק</span>** (*ḥ-z-q*, "to be strong, to strengthen, to prevail") and the divine element **<span class="hebrew">אֵל</span>** (*El*, "God"). The verbal form is best read as imperfect or jussive, yielding "**El strengthens**," "**God will strengthen**," or "**may El strengthen**." The name is appropriate to a prophet commissioned to a "rebellious house" and repeatedly told that his own face and forehead have been made "hard" and "strong" (*ḥazaq*) against opposition ({% <libref book="ezekiel" chapter={3} verse={8}> %}Ezekiel 3:8–9{% </libref> %}) — a play the Hebrew text seems to exploit deliberately.
+## Name
 
-The Septuagint transliterates the name **Ἰεζεκιήλ** (*Iezekiēl*), whence the Latin **Ezechiel** and the English **Ezekiel**. The Arabic tradition renders the name **حزقيل** (*Ḥizqīl*); some Islamic commentators additionally identify Ezekiel with the Qur'anic figure **Dhū al-Kifl** (Surah 21:85; 38:48), though the identification is contested and not universal in classical scholarship.
+The name is formed from the verb *ḥazaq*, “to be strong”, and *El*, “God”, and probably means “may God strengthen”, a wish for the newborn child.{{ <cite id="2" text="[2]" title="Greenberg, Encyclopaedia Judaica" /> }}
+God's words at his calling fit it: “Behold, I have made your face hard against their faces” ({% <libref book="ezekiel-woh" chapter={3} verse={8}> %}Ezekiel 3:8{% </libref> %}).
+The Greek form is *Iezekiēl*, the Latin *Ezechiel*, the Arabic *Ḥizqīl*.
+In the book God almost never uses the name.
+He says *ben adam*, “son of human” or “son of man”, which means simply a mortal, and he says it 93 times.{{ <cite id="ezekiel" text="[1]" title="Ezekiel 2:1 and often" /> }}
 
-## In Jewish and Christian tradition
+## Life and setting
 
-The Book of Ezekiel is one of the most formally structured and self-consciously literary of the prophetic books, and — because of the danger the rabbinic tradition attached to its opening vision — one of the most closely guarded. Its influence on later Jewish mysticism, Christian apocalyptic, and the visual imagination of the Western tradition is out of proportion even to its size.
+What is known of Ezekiel comes from his book.
+He was “son of Buzi the priest” ({% <libref book="ezekiel-woh" chapter={1} verse={3}> %}1:3{% </libref> %}).
+In 597 BCE Nebuchadnezzar II of Babylon took Jerusalem and deported King Jehoiachin with the leading families, and Ezekiel dates his visions by the years of that exile.
+He lived at Tel-abib by the river Chebar (in Hebrew *Kebar*), the Akkadian *nār Kabari*, a large canal that passed through Nippur.
+The name Tel-abib goes back to Akkadian *til abūbi*, a mound left by the Flood, that is, an ancient ruin.{{ <cite id="2" text="[2]" title="Greenberg, Encyclopaedia Judaica" /> }}
+Nearly fifty cuneiform tablets from a Babylonian settlement called Āl-Yāḫūdu, “the city of the Judeans”, show the life of other deported families.{{ <cite id="7" text="[7]" title="Pearce 2017, notes" /> }}
+The volume that published them in 2014 holds 103 tablets from about 572 to 477 BCE.{{ <cite id="25" text="[25]" title="Review of Pearce and Wunsch" /> }}
 
-### Historical and priestly setting
+He had a house, where the elders of the community came to consult him ({% <libref book="ezekiel-woh" chapter={8} verse={1}> %}8:1{% </libref> %}).
+His wife, “the desire of thine eyes”, died during the siege of Jerusalem, and he was told not to mourn her, as a sign of what was coming ({% <libref book="ezekiel" chapter={24} verse={15}> %}24:15–27{% </libref> %}).
+People came to hear him as one listens to “a very lovely song”, and did not act on it ({% <libref book="ezekiel" chapter={33} verse={32}> %}33:32{% </libref> %}).
+His death is not reported.
 
-Ezekiel belongs to the generation of the **Babylonian exile**. In 597 BCE, following the first siege of Jerusalem, Nebuchadnezzar II deported King Jehoiachin, the royal household, and a large portion of the Judahite ruling and priestly class to Babylonia; Ezekiel was among them. He settled at **Tel-Abib** (Akkadian *til abūbi*, "mound of the flood") on the **Chebar canal**, part of the Babylonian irrigation system near the great city of Nippur. His prophetic activity thus unfolds entirely **outside the land of Israel**, among a displaced community, and much of the book's tension turns on the relationship between the exiles by the Chebar and the doomed city of Jerusalem, which fell to a second and final Babylonian assault in **587/586 BCE** — an event the book anticipates, dates, and interprets.
+The dates in the book can be converted because the Babylonian Chronicle fixes the capture of 597 BCE.{{ <cite id="2" text="[2]" title="Greenberg, Encyclopaedia Judaica" /> }}
 
-As a **priest**, Ezekiel brings a distinctive vocabulary and set of preoccupations to the prophetic office: ritual purity and defilement, the architecture and furniture of the sanctuary, the categories of holy and profane, and above all the *kavod* — the "glory," the visible manifestation of the divine presence associated in priestly theology with the Tabernacle and Temple. His book is, more than any other prophetic collection, organized around the **movements of that glory**: its appearance in exile (chapter 1), its departure from the defiled Jerusalem Temple (chapters 8–11), and its return to a restored sanctuary (chapter 43).
+| Passage | Event | Date in the book | Modern date |
+|---|---|---|---|
+| 1:1–3 | Vision by the Chebar | Fifth year of the exile | July 593 BCE |
+| 8:1 | Vision of the temple's defilement | Sixth year | September 592 BCE |
+| 24:1 | Siege of Jerusalem begins | Ninth year | January 588 BCE |
+| 33:21 | A fugitive reports the city's fall | Twelfth year | January 585 BCE |
+| 40:1 | Vision of the new temple | Twenty-fifth year | 573 BCE |
+| 29:17 | Last dated oracle, on Tyre and Egypt | Twenty-seventh year | April 571 BCE |
 
-The book's most unusual formal feature is its **system of dates**. Fourteen oracles are dated to the day, reckoned from the exile of Jehoiachin in 597 BCE. The inaugural vision is dated to "the fifth year of King Jehoiachin's exile" ({% <libref book="ezekiel" chapter={1} verse={2}> %}1:2{% </libref> %}), i.e. **593 BCE**; the temple vision to "the twenty-fifth year of our exile" ({% <libref book="ezekiel" chapter={40} verse={1}> %}40:1{% </libref> %}), **573 BCE**; and the latest oracle, against Egypt, to the "twenty-seventh year" ({% <libref book="ezekiel" chapter={29} verse={17}> %}29:17{% </libref> %}), **571 BCE**. This unusually precise chronology gives the book a documentary character that later readers — including the framework — have found significant.
+The first verse also names a “thirtieth year” without saying of what.
+The traditional explanation counts from the finding of the book of the Torah under King Josiah in 622 BCE; others take it as the prophet's age.
+Scholars differ on whether Jerusalem fell in the summer of 587 or of 586 BCE.{{ <cite id="2" text="[2]" title="Greenberg, Encyclopaedia Judaica" /> }}
 
-### The inaugural vision (Ezekiel 1)
+## Contents of the book
 
-The book opens with the vision by the Chebar. A **stormy wind** comes out of the north, "a great cloud, with brightness round about it, and fire flashing forth continually," and out of its midst come **four living creatures** (*ḥayyot*), each with four faces (human, lion, ox, eagle) and four wings, their legs straight, their feet "like the sole of a calf's foot," gleaming "like burnished bronze." Beside each creature is a **wheel**, and the text's most-quoted structural detail:
+The book falls into three parts: judgment on Judah and Jerusalem (chapters 1–24), oracles against foreign nations (25–32), and restoration (33–48).{{ <cite id="2" text="[2]" title="Greenberg, Encyclopaedia Judaica" /> }}
 
-> Their appearance and their work was as it were **a wheel in the middle of a wheel**. [...] their rings were so high that they were dreadful; and their rings were **full of eyes** round about.
+### The vision by the Chebar
+
+The first chapter reports that “the skies were opened, and I saw visions of Elohim” ({% <libref book="ezekiel-woh" chapter={1} verse={1}> %}1:1{% </libref> %}).
+*Elohim*, the usual Hebrew word for God, is plural in form.
+
+> I looked, and behold — a stormy wind was coming from the north, a great cloud with flashing fire, and brightness around it; and from the middle of it — like the look of *chashmal*, from the middle of the fire.
 >
-> — {% <libref book="ezekiel-woh" chapter={1} verse={16}> %}Ezekiel 1:16–18{% </libref> %}
+> ({% <libref book="ezekiel-woh" chapter={1} verse={4}> %}Ezekiel 1:4{% </libref> %})
 
-Over the heads of the creatures is spread an **expanse** (*raqia*) "like the colour of the terrible crystal"; above the expanse is "the likeness of a throne, as the appearance of a sapphire stone"; and upon the throne, "a likeness as the appearance of a man." Fire and brightness surround the figure, "like the appearance of the bow that is in the cloud in the day of rain." The vision closes with the phrase the whole tradition has fixed on:
+*Chashmal* occurs only in Ezekiel, and its meaning is uncertain.
+The Greek translators wrote *ēlektron*, amber or an alloy of gold and silver, and an Akkadian word for a brilliant stone, *elmešu*, has been compared.{{ <cite id="17" text="[17]" title="Pullicino 2022, p. 93" /> }}
+Modern Hebrew uses the word for electricity.
 
-> This was **the appearance of the likeness of the glory of YHWH**. And when I saw it, I fell upon my face.
+Out of the fire come four “living creatures” (*ḥayyot*), human in form, with straight legs, hands under their wings, four wings each, and four faces each: human, lion, ox and eagle ({% <libref book="ezekiel-woh" chapter={1} verse={5}> %}1:5–10{% </libref> %}).
+Beside each stands a wheel (*ofan*).
+
+> The appearance of the wheels and their workmanship was like the look of tarshish-stone, and the four of them had one likeness; and their appearance and their workmanship was as if a wheel were within a wheel.
 >
-> — {% <libref book="ezekiel" chapter={1} verse={28}> %}Ezekiel 1:28{% </libref> %}
+> ({% <libref book="ezekiel-woh" chapter={1} verse={16}> %}Ezekiel 1:16{% </libref> %})
 
-The careful hedging of that formula — *appearance* of the *likeness* of the *glory* — is itself a datum: the prophet is describing something for which his language has no direct name, at three removes of approximation.
+Creatures and wheels move together in any direction without turning, and the rims are “full of eyes round about” ({% <libref book="ezekiel-woh" chapter={1} verse={17}> %}1:17–18{% </libref> %}).
+Artists often draw each wheel as two rings crossing at right angles.
+The British Hebraist G. A. Cooke thought this a mistake: the four wheels stood in a square, and a viewer looking at them from an angle would see one within another.{{ <cite id="4" text="[4]" title="Cooke 1936, p. 17" /> }}
 
-### The eating of the scroll (Ezekiel 2–3)
+The wheels rise with the creatures because “the ruach of the living creature was in the wheels” ({% <libref book="ezekiel-woh" chapter={1} verse={20}> %}1:20{% </libref> %}).
+*Ruach* is wind, breath or spirit, and the book uses all three senses.
+Over the creatures stretches a dome (*raqiaʿ*) “like the look of awesome ice”, and over the dome stands a throne of sapphire color, on which sits “the likeness of an appearance like human”, surrounded by fire and a rainbow glow ({% <libref book="ezekiel-woh" chapter={1} verse={22}> %}1:22–28{% </libref> %}).
+Ezekiel closes with a phrase that places three words between himself and God: “This was the appearance of the likeness of the glory of YHWH” ({% <libref book="ezekiel-woh" chapter={1} verse={28}> %}1:28{% </libref> %}).
+“Glory” translates *kavod*, in this book the visible, moving presence of God.
 
-From the throne a voice commissions Ezekiel — addressed throughout the book as "**son of man**" (*ben adam*) — to prophesy to a rebellious Israel. A hand extends to him a **scroll** written "within and without" with "lamentations, and mourning, and woe," and he is told to eat it; in his mouth it is "as honey for sweetness" ({% <libref book="ezekiel" chapter={3} verse={3}> %}3:1–3{% </libref> %}). Then, for the first time, comes the transport formula that will recur throughout the book: "the **spirit lifted me up**, and I heard behind me a voice of a great rushing" ({% <libref book="ezekiel" chapter={3} verse={12}> %}3:12{% </libref> %}), and he is set down among the exiles at Tel-Abib, where he sits "overwhelmed" for seven days.
+### The call
 
-### The sign-acts and the "son of man"
+A voice sends him to a “rebellious house” and gives him a scroll written on both sides with “laments, and mourning, and woe”.
+He eats it, and it is “like honey for sweetness” ({% <libref book="ezekiel-woh" chapter={2} verse={9}> %}2:9–3:3{% </libref> %}).
+Then *ruach* lifts him up and brings him to Tel-abib, where he sits “seven days, stunned” ({% <libref book="ezekiel-woh" chapter={3} verse={12}> %}3:12–15{% </libref> %}).
+He is made a watchman who answers for those he fails to warn, and is struck mute except when God speaks through him ({% <libref book="ezekiel-woh" chapter={3} verse={17}> %}3:17–27{% </libref> %}).
 
-Between the visionary complexes, Ezekiel is commanded to perform a series of **symbolic sign-acts** (*ʾotot*) — enacted prophecies that dramatize his message before the exile community. He engraves a model of besieged Jerusalem on a clay brick and lays siege to it ({% <libref book="ezekiel" chapter={4} verse={1}> %}4:1–3{% </libref> %}); he lies bound on his left side for 390 days and his right for 40, "bearing the iniquity" of Israel and Judah ({% <libref book="ezekiel" chapter={4} verse={4}> %}4:4–8{% </libref> %}); he eats measured rations of bread and water to portray famine under siege; he shaves his head and beard and divides the hair by lot ({% <libref book="ezekiel" chapter={5} verse={1}> %}5:1–4{% </libref> %}); and, most starkly, he is forbidden to mourn the sudden death of his wife, "the desire of thine eyes," as a sign that the exiles will be too stunned to mourn the fall of the Temple ({% <libref book="ezekiel" chapter={24} verse={15}> %}24:15–24{% </libref> %}). These enacted oracles, more elaborate than those of any other prophet, mark Ezekiel's characteristic mode: prophecy as performed demonstration.
+### Signs and judgments
 
-Throughout the book the divine voice addresses the prophet almost exclusively as "**son of man**" (Hebrew *ben adam*, "human one, mortal") — some ninety-three times. In its Ezekielian sense the phrase underscores the gulf between the mortal prophet and the enthroned figure he is shown; the term was later reappropriated, through its Aramaic form in Daniel 7:13, as a messianic and apocalyptic title in Second Temple Judaism and the New Testament Gospels.
+Ezekiel performs his message as well as speaking it.
+He draws Jerusalem on a clay tile and besieges it, lies on one side for 390 days and on the other for forty, cuts off his hair and divides it by weight, and carries an exile's baggage out through a hole in a wall ({% <libref book="ezekiel" chapter={4} verse={1}> %}4:1–5:4{% </libref> %}; {% <libref book="ezekiel" chapter={12} verse={1}> %}12:1–7{% </libref> %}).
+Two long allegories describe Jerusalem and Samaria as unfaithful wives in violent sexual language ({% <libref book="ezekiel" chapter={16} verse={1}> %}16{% </libref> %}; {% <libref book="ezekiel" chapter={23} verse={1}> %}23{% </libref> %}).
 
-### The temple abominations and the departing glory (Ezekiel 8–11)
+Chapter 18 rejects a proverb that children pay for their parents' sins: “The soul that sinneth, it shall die: the son shall not bear the iniquity of the father” ({% <libref book="ezekiel" chapter={18} verse={20}> %}18:20{% </libref> %}).
+The rabbis saw that this differs from Exodus 20:5, and counted it among the rulings of Moses that a later prophet had changed.{{ <cite id="2" text="[2]" title="Greenberg, Encyclopaedia Judaica" /> }}
 
-In the sixth year (592 BCE), while sitting in his house before the elders of Judah, Ezekiel is seized again: "the **spirit lifted me up** between the earth and the heaven, and brought me in the visions of God to Jerusalem" ({% <libref book="ezekiel" chapter={8} verse={3}> %}8:3{% </libref> %}). There he is shown a sequence of cultic "abominations" in the Temple courts. The climactic movement of these chapters is the **departure of the *kavod***: the glory rises from the cherubim, moves to the threshold of the house, mounts up with the cherubim and wheels, and finally "went up from the midst of the city, and stood upon the mountain which is on the east side of the city" ({% <libref book="ezekiel" chapter={11} verse={23}> %}11:23{% </libref> %}). The prophet is then returned to Chaldea, "in the vision by the spirit of God" ({% <libref book="ezekiel" chapter={11} verse={24}> %}11:24{% </libref> %}). The glory that visited the exile by the Chebar has now abandoned the defiled sanctuary — the theological hinge of the book's first half.
+### The glory leaves the temple
 
-### The valley of dry bones (Ezekiel 37)
+In the second great vision a fiery figure takes Ezekiel by the hair, and *ruach* lifts him “between the land and the skies” and brings him to Jerusalem “in visions of Elohim” ({% <libref book="ezekiel-woh" chapter={8} verse={3}> %}8:3{% </libref> %}).
+There he sees an image set up at the gate, women weeping for the Mesopotamian god Tammuz, and men bowing to the sun ({% <libref book="ezekiel-woh" chapter={8} verse={5}> %}8:5–16{% </libref> %}).
+The creatures of the first vision return and are now identified: “I knew that they were cherubim” ({% <libref book="ezekiel-woh" chapter={10} verse={20}> %}10:20{% </libref> %}).
+In this chapter the face of a cherub stands where the first had the face of an ox ({% <libref book="ezekiel-woh" chapter={10} verse={14}> %}10:14{% </libref> %}).
+The glory leaves the temple in stages and halts on the mountain east of the city, while Ezekiel is carried back to Babylonia “in the vision, by the ruach of Elohim” ({% <libref book="ezekiel-woh" chapter={11} verse={22}> %}11:22–24{% </libref> %}).
+Meanwhile God has been “a sanctuary for a little while” to the exiles abroad ({% <libref book="ezekiel-woh" chapter={11} verse={16}> %}11:16{% </libref> %}): his presence is not bound to the building.
 
-Perhaps the book's most famous single tableau: "The hand of YHWH was upon me, and carried me out in the spirit of YHWH, and set me down in the midst of the valley which was full of bones" ({% <libref book="ezekiel-woh" chapter={37} verse={1}> %}37:1{% </libref> %}). Commanded to prophesy, Ezekiel watches a **noise and a shaking**, sinews and flesh coming upon the bones, and finally breath (*ruach*) entering them, so that "they lived, and stood up upon their feet, an exceeding great army." The vision is explicitly interpreted within the text as the promised **restoration of the whole house of Israel** from the "grave" of exile ({% <libref book="ezekiel" chapter={37} verse={11}> %}37:11–14{% </libref> %}) — one of the earliest scriptural images later read in Judaism and Christianity as bodily resurrection.
+### Oracles against the nations
 
-### The oracles against Gog of Magog (Ezekiel 38–39)
+Chapters 25–32 address Judah's neighbors, above all Tyre and Egypt.
+The king of Tyre is lamented as a being who once walked in {% <wiki slug="eden"> %}Eden{% </wiki> %} ({% <libref book="ezekiel" chapter={28} verse={12}> %}28:12–17{% </libref> %}).
+Christian writers from the 3rd century CE on read the passage as the fall of {% <wiki slug="satan"> %}Satan{% </wiki> %}.{{ <cite id="24" text="[24]" title="Origen, On First Principles 1.5.4" /> }}
+The book announces that Nebuchadnezzar will destroy Tyre ({% <libref book="ezekiel" chapter={26} verse={7}> %}26:7–14{% </libref> %}).
+Its last dated oracle admits that he had “no wages” from the siege, and promises him Egypt instead ({% <libref book="ezekiel" chapter={29} verse={17}> %}29:17–20{% </libref> %}).
 
-Chapters 38–39 turn to the future, prophesying an assault on restored Israel by **Gog, of the land of Magog**, "chief prince of Meshech and Tubal," at the head of a coalition of distant nations, and Gog's catastrophic defeat by direct divine intervention. These oracles supplied the vocabulary ("Gog and Magog") for a long apocalyptic afterlife in Second Temple Judaism, the New Testament (Revelation 20:8), and later eschatology. In the comparative-mythological reading, the Gog material is one instance of the Hebrew Bible's recurring **combat-and-inversion pattern**, in which the threatening chaos-power is drawn in only to be annihilated.
+### The dry bones and the restoration
 
-### The visionary temple (Ezekiel 40–48)
+After the fall of the city the tone changes.
+God will replace the bad shepherds of Israel ({% <libref book="ezekiel" chapter={34} verse={1}> %}34{% </libref> %}) and give the people “a new heart” and “a new spirit” ({% <libref book="ezekiel" chapter={36} verse={26}> %}36:26{% </libref> %}).
+In a valley full of bones Ezekiel is told to prophesy, and the bones come together, “bone to its bone”, take on sinews, flesh and skin, and finally breath.
 
-The book closes with its largest single structure: an extended vision, dated to 573 BCE, in which Ezekiel is "brought into the land of Israel, and set upon a very high mountain" ({% <libref book="ezekiel" chapter={40} verse={2}> %}40:2{% </libref> %}) and given a guided tour, by "a man whose appearance was like the appearance of brass," of a **restored temple** measured in exhaustive architectural detail — gates, courts, chambers, and altar. Into this restored sanctuary the **glory of God returns**, from the east, "and his voice was like a noise of many waters: and the earth shined with his glory" ({% <libref book="ezekiel" chapter={43} verse={2}> %}43:2{% </libref> %}). The vision ends with **living water** issuing from beneath the temple threshold, growing into a river that heals even the Dead Sea ({% <libref book="ezekiel" chapter={47} verse={1}> %}47:1–12{% </libref> %}), and with the renaming of the city: "**YHWH is there**" (*YHWH shammah*, {% <libref book="ezekiel" chapter={48} verse={35}> %}48:35{% </libref> %}). This blueprint is the principal scriptural source for the Jewish and Christian expectation of a future **[Third Temple](../third-temple/)**.
+> He said to me, "Son of human, these bones are the whole house of Israel. Behold, they are saying: 'Our bones are dried up, our hope is lost, we are cut off.'"
+>
+> ({% <libref book="ezekiel-woh" chapter={37} verse={11}> %}Ezekiel 37:11{% </libref> %})
 
-### Modern critical scholarship
+The explanation in the text is national: the dead bones are the hopeless exiles, who will return to their land.
+In the second half of the chapter Ezekiel joins two sticks, one marked for Judah and one for Joseph, as a sign that the two kingdoms will be one nation under one king ({% <libref book="ezekiel" chapter={37} verse={15}> %}37:15–28{% </libref> %}).
+Later readers took the scene as a promise that the dead will rise.
+The oldest known example is Pseudo-Ezekiel (4Q385), a Hebrew work from {% <wiki slug="dead-sea-scrolls"> %}Qumran{% </wiki> %} usually placed in the 2nd century BCE, in which the vision answers how the faithful will be rewarded.{{ <cite id="8" text="[8]" title="Evans 2015" /> }}
+The biblical scholar Johannes Tromp disputes so early a date for this understanding and finds bodily resurrection read into the chapter only by Christian theologians from the 2nd century CE.{{ <cite id="3" text="[3]" title="Hiebel 2013, p. 187 n. 57" /> }}
 
-Mainstream biblical scholarship reads Ezekiel 1 as a **theophany** — a literary and religious representation of the divine presence — not as the report of a physical object. The dominant readings account for the vision's imagery through **ancient Near Eastern iconography**: the composite four-faced creatures resemble the *lamassu* and cherub-throne-bearers of Mesopotamian and Levantine art; the storm-cloud, fire, and rainbow draw on a long tradition of storm-god theophany (the wind "out of the north" evoking the mountain of the gods); the wheeled throne adapts the imagery of a divine war-chariot. Moshe Greenberg's Anchor Bible commentary treats the vision as a controlled, priestly literary composition whose hedged language ("likeness," "appearance") is a deliberate theological device for gesturing at the ungraspable, not the stammering of a witness. Critical study also debates the book's composition — how much derives from the prophet himself and how much from a later "school" — and reads the temple vision (40–48) as a program of priestly restoration rather than a builder's plan. The framework registers these readings in their own voice and does not claim mainstream endorsement for its alternative; the disagreement is about what kind of object the text describes, not about the wording of the text, which both readings share.
+### Gog of Magog
 
-### Reception: merkavah mysticism and the Hekhalot literature
+Gog, “the prince of Rosh, Meshech, and Tubal”, leads a coalition from the north against the restored Israel and falls on its mountains ({% <libref book="ezekiel" chapter={38} verse={1}> %}38–39{% </libref> %}).
+His name is probably modeled on Gyges, a king of Lydia in the 7th century BCE, but he is not a historical person.{{ <cite id="2" text="[2]" title="Greenberg, Encyclopaedia Judaica" /> }}
 
-Within Judaism, Ezekiel 1 became the single most consequential — and most dangerous — chapter of the prophetic corpus. Its exposition was called **<span class="hebrew">מַעֲשֵׂה מֶרְכָּבָה</span>** (*ma'aseh merkavah*, "the work of the chariot"), after the wheeled throne, and the Mishnah restricted it severely: "the work of the chariot [may not be expounded] even to one, unless he is a sage who understands on his own" (Mishnah Hagigah 2:1). Out of contemplation of this vision grew **merkavah mysticism** and the later **[Hekhalot literature](../hekhalot-literature/)** — the pre-Kabbalistic corpus describing the mystic's ascent through seven heavenly palaces to the throne-chariot. The measured-body speculation of the **[Shi'ur Qomah](../shiur-qomah/)**, embedded in that literature, extends the enthroned human "likeness" of Ezekiel 1:26 into a full esoteric description of the divine form. The tradition's genealogy from Ezekiel's vision is set out in David Halperin's *The Faces of the Chariot* and in Gershom Scholem's foundational studies. This reception history is treated in the corpus's dedicated [Hekhalot literature](../hekhalot-literature/) and [Kabbalah](../kabbalah/) entries.
+### The new temple
 
-Within Christianity the vision took a different but equally consequential path. The four faces of the living creatures — human, lion, ox, and eagle — were combined with the four creatures around the throne of Revelation 4:6–8 (itself modeled on Ezekiel 1) and read, from Irenaeus in the second century onward, as the **tetramorph**: the emblems of the four evangelists (Matthew the man, Mark the lion, Luke the ox, John the eagle). Through this identification Ezekiel's chariot became one of the most reproduced images in Western sacred art, carved on cathedral portals and painted in illuminated Gospel books across the medieval and Byzantine worlds.
+In 573 BCE Ezekiel is set down “on a very high mountain”, where a man “like the appearance of bronze” measures a temple complex gate by gate ({% <libref book="ezekiel-woh" chapter={40} verse={1}> %}40:1–5{% </libref> %}).
+The glory returns from the east, by the way it had left, and fills the house: “this is the place of my throne and the place of the soles of my feet” ({% <libref book="ezekiel-woh" chapter={43} verse={1}> %}43:1–7{% </libref> %}).
+Laws follow for the altar, the priests, a ruler called the prince, and the division of the land.
+Full priesthood is limited to the sons of Zadok ({% <libref book="ezekiel-woh" chapter={44} verse={15}> %}44:15{% </libref> %}).
+A river flows from the threshold and heals the Dead Sea ({% <libref book="ezekiel" chapter={47} verse={1}> %}47:1–12{% </libref> %}), and the city receives the name “Jehovah is there”, in Hebrew *YHWH shammah* ({% <libref book="ezekiel" chapter={48} verse={35}> %}48:35{% </libref> %}).
+The temple built after the exile, completed around 515 BCE, did not follow this plan, and medieval commentators referred it to the messianic age.{{ <cite id="2" text="[2]" title="Greenberg, Encyclopaedia Judaica" /> }}
 
-## In the Wheel of Heaven framework
+## Text and manuscripts
 
-The framework reads Ezekiel as the Hebrew Bible's premier **technical witness**. The reading is developed directly from the canon: Vorilhon's *The Book Which Tells the Truth* devotes an extended passage of its chapter on the Hebrew prophets to Ezekiel, quoting chapter 1 nearly in full and reading it, phrase by phrase, as an uncomprehending but accurate report of an Elohim landing party and its craft. The framework adopts and systematizes that reading.
+Six fragmentary manuscripts of Ezekiel were found at Qumran and one at Masada.
+They date from the early 1st century BCE to the early 1st century CE and agree closely with the {% <wiki slug="masoretic-text"> %}Masoretic Text{% </wiki> %}, the received Hebrew text.{{ <cite id="6" text="[6]" title="Parchem 2007, pp. 103–105" /> }}
+One of them, 4Q74, preserves parts of the first vision (1:10–24).
 
-### The inaugural vision as an eyewitness craft description
+The Greek translation in the {% <wiki slug="septuagint"> %}Septuagint{% </wiki> %} is shorter in many places.
+Its oldest substantial witness, Papyrus 967, from the 2nd or 3rd century CE, lacks 36:23b–38, the passage on the new heart, and places the dry bones after the war with Gog.
+A Latin manuscript of the 5th century agrees with it.{{ <cite id="3" text="[3]" title="Hiebel 2013, pp. 174–175" /> }}
+Johan Lust, Ashley Crane and others see here an older edition of the book, later expanded in Hebrew.
+Floyd Filson and Daniel Block held that the passage was lost by accident in copying, which Tracy McKenzie, reviewing the debate, finds unlikely.{{ <cite id="5" text="[5]" title="McKenzie 2025, pp. 60–66" /> }}
 
-The canon's treatment introduces the Ezekiel material with a heading — "**Ezekiel's flying saucers**" — and the claim that "it is in Ezekiel that the most interesting description of one of our flying craft is found." Read through this lens, the vision's features resolve into hardware. The **four living creatures**, each "the likeness of a man" with straight legs, burnished-bronze feet, and folding wings, are read as **suited operators** in autonomous flight-gear — the same six-thruster flight-suit the canon reads behind Isaiah's seraphim, here seen in greater detail. The recurring "**four faces**" are read as four **portholes** in a helmet or hull. The **wheels** whose "rings were full of eyes" are read as a **disc-craft** whose habitable outer ring carries a band of viewing-ports, "because," in the canon's gloss, the visitors "had not yet found the means of seeing through metallic walls." The **expanse** "as the colour of the terrible crystal" stretched above the creatures' heads is read as a **larger interplanetary vessel** holding station overhead; the smaller craft that "ran and returned as the appearance of a flash of lightning" are read as short-range shuttles, "a bit like service LEMs." And the enthroned figure "as the appearance of a man," from which "the appearance of the likeness of the glory of YHWH" radiates, is read as a **commander** observed at the moment of a landing.
+## Authorship and composition
 
-The framework treats the vision's most-quoted phrase — "a wheel in the middle of a wheel" ({% <libref book="ezekiel-woh" chapter={1} verse={16}> %}1:16{% </libref> %}) — as the anchoring image, and the wiki's own name, [Wheel of Heaven](../wheel-of-heaven/), carries this Ezekielian resonance as a secondary meaning alongside its primary sense (the precessional cycle). The dedicated {% <wiki slug="dhorme-bible-translation"> %}Dhorme{% </wiki> %} and {% <wiki slug="biglino-method"> %}Biglino{% </wiki> %} translational apparatus, and the corpus's own [Wheel of Heaven translation of Ezekiel](/library/ezekiel-woh/), are used to handle the *merkavah* vocabulary afresh rather than resting on the received English.
+Until the 20th century the book was regarded as an unusually unified work.
+Critical analysis began in earnest with Gustav Hölscher in 1924, and in 1930 Charles Cutler Torrey denied that it came from the 6th century at all.{{ <cite id="3" text="[3]" title="Hiebel 2013, pp. 15, 18" /> }}
+Three positions have shaped the debate since:
 
-### The kavod as a physical object
+- **A school of disciples.** The Swiss scholar Walther Zimmerli, author of the most influential modern commentary (1955–69), held that Ezekiel edited his own oracles and that a circle of followers expanded them, mostly during the exile.
+- **Late redaction.** Jörg Garscha and Karl-Friedrich Pohlmann assign large parts to later and competing editors, so that the historical prophet is hard to recover.
+- **A unified book.** Moshe Greenberg, a scholar of the Hebrew Bible, read the received text as a deliberate whole.{{ <cite id="3" text="[3]" title="Hiebel 2013, pp. 18–22" /> }}
 
-The framework's reading depends on treating the ***kavod*** (Hebrew *kāvōd*, conventionally "glory") as a **concrete referent** rather than a metaphor of majesty. The decisive evidence, on this reading, is that the *kavod* **moves through space on a trajectory**: in chapters 8–11 it lifts from the cherubim, crosses to the threshold of the Temple, rises above the city, and comes to rest "upon the mountain which is on the east side of the city" ({% <libref book="ezekiel" chapter={11} verse={23}> %}11:23{% </libref> %}); in chapter 43 it returns "from the way of the east," its "voice like a noise of many waters," and enters the restored sanctuary ({% <libref book="ezekiel" chapter={43} verse={2}> %}43:2{% </libref> %}). A metaphor of divine majesty does not depart a building by the east gate, hover over a ridgeline, and later fly back in from the same bearing. The framework reads these as the tracked movements of the same craft the prophet described in chapter 1 — and reads the mountain "on the east side" alongside the corpus's broader case (developed in [Ancient builders](../ancient-builders/)) that the Elohim sited their terrestrial installations on high ground "to avoid disturbance from humans." The [Yahweh](../yahweh/) and [Elohim home planet](../elohim-home-planet/) entries treat the *kavod* and the throne-vision tradition as a class; this entry supplies its most detailed single instance.
+Greenberg's main argument was historical.
+The book knows nothing of events after 571 BCE, such as the fall of Babylon to Cyrus in 539, and it left the failed prophecy against Tyre standing.
+He found no evidence for a circle of disciples.{{ <cite id="2" text="[2]" title="Greenberg, Encyclopaedia Judaica" /> }}
+Many scholars take a middle course: a core from Ezekiel in the 6th century, with additions in his style.{{ <cite id="3" text="[3]" title="Hiebel 2013, pp. 15–16, 20" /> }}{{ <cite id="16" text="[16]" title="Cook 2012, p. 227" /> }}
 
-### The prophet's transports
+## Background of the opening vision
 
-Five times the book reports that Ezekiel was physically **lifted and conveyed** by the *ruach* — "the spirit lifted me up." The framework reads *ruach* here in its concrete register (as the corpus reads it across the contact-narratives) and treats each occurrence as an instance of **craft-borne transport**:
+The vision uses older Israelite images of God.
+Isaiah saw the Lord on a throne attended by six-winged seraphim ({% <libref book="isaiah" chapter={6} verse={1}> %}Isaiah 6:1–2{% </libref> %}).
+Moses and the elders saw a pavement like sapphire under God's feet ({% <libref book="exodus" chapter={24} verse={10}> %}Exodus 24:10{% </libref> %}).
+A psalm says that he “rode upon a cherub, and did fly” ({% <libref book="psalms" chapter={18} verse={10}> %}Psalm 18:10{% </libref> %}), and two carved cherubim spread their wings over the ark in Solomon's temple ({% <libref book="1-kings" chapter={6} verse={23}> %}1 Kings 6:23–28{% </libref> %}; {% <libref book="1-kings" chapter={8} verse={6}> %}8:6–7{% </libref> %}).
 
-- {% <libref book="ezekiel" chapter={3} verse={12}> %}3:12–14{% </libref> %} — lifted from the throne-vision site and set down among the exiles at Tel-Abib, accompanied by "a voice of a great rushing."
-- {% <libref book="ezekiel" chapter={8} verse={3}> %}8:3{% </libref> %} — lifted "between the earth and the heaven" and carried from Babylonia to Jerusalem.
-- {% <libref book="ezekiel" chapter={11} verse={1}> %}11:1{% </libref> %}, {% <libref book="ezekiel" chapter={11} verse={24}> %}11:24{% </libref> %} — moved within the Jerusalem vision and then returned to Chaldea.
-- {% <libref book="ezekiel" chapter={37} verse={1}> %}37:1{% </libref> %} — "carried out in the spirit" and set down in the valley of the bones.
-- {% <libref book="ezekiel" chapter={40} verse={2}> %}40:2{% </libref> %} — "brought into the land of Israel" and set "upon a very high mountain" for the temple vision.
+Babylonian influence is also widely accepted.
+The Assyriologist Laurie Pearce points to Akkadian loanwords in the book, to echoes of the *Epic of Gilgamesh* and to knowledge of Babylonian cosmology.{{ <cite id="7" text="[7]" title="Pearce 2017" /> }}
+Othmar Keel, a biblical scholar who worked from ancient Near Eastern images, argued that the four creatures resemble the winged sky-bearers of Mesopotamian art, which hold up the heavens beneath a god.
+Cherubim, by contrast, are four-footed beasts in that art, which would make their identification in chapter 10 a later interpretation.{{ <cite id="3" text="[3]" title="Hiebel 2013, p. 112" /> }}
+Zimmerli thought instead that the cherubim of the temple stood behind both chapters.{{ <cite id="3" text="[3]" title="Hiebel 2013, p. 113 n. 141" /> }}
 
-The canon's own gloss on these is blunt: "So many journeys for Ezekiel in one of the creators' flying craft." The framework reads the transport pattern as continuous with the [Elijah](../elijah/) chariot-ascension and the broader translation-and-conveyance pattern the corpus tracks across the prophetic record, catalogued in the [List of close encounters](../list-of-close-encounters/) (where the Ezekiel vision is registered as a 593 BCE encounter "with substantial occupant description").
+No ancient image matches the whole description.
+Cooke noted in 1936 that nothing quite like the four faces had been found, and Hiebel concludes that the author combined elements of different origin.{{ <cite id="4" text="[4]" title="Cooke 1936, p. 12" /> }}{{ <cite id="3" text="[3]" title="Hiebel 2013, p. 112" /> }}
+Christoph Uehlinger and Susanne Müller Trufaut, who compared the chapter with Babylonian star lore, date the creatures, dome and throne to the 6th century and regard the wheels, the eyes and the four faces as additions.{{ <cite id="3" text="[3]" title="Hiebel 2013, p. 30" /> }}
 
-### The valley of dry bones
+In the common scholarly view, then, the vision shows a mobile throne: the God of Jerusalem appears in Babylonia, above all the powers of the sky, and is not left behind with his temple.{{ <cite id="3" text="[3]" title="Hiebel 2013, pp. 112–113" /> }}
 
-The framework reads the dry-bones tableau of chapter 37 with a lighter touch than the craft-observation passages, and is careful not to over-claim. The vision is explicitly self-interpreted in the text as a **metaphor for national restoration** from the "grave" of exile ({% <libref book="ezekiel" chapter={37} verse={11}> %}37:11–14{% </libref> %}), and the framework accepts that reading as primary. What it registers as operationally suggestive is the vision's **physical vocabulary**: the "noise" and "shaking" (Hebrew *raʿash*) that precede the reassembly, the staged re-formation of sinew, flesh, and skin, and the entry of *ruach* to animate the bodies — a description the corpus reads as consonant with its broader interest in the Elohim's [life-engineering](../life-engineering/) capability, without asserting that Ezekiel 37 records a literal reanimation event. The corpus treats the tableau as a case where the metaphorical and the operational readings coexist, and declines to force the passage into the eyewitness-report category that the chapter-1 and transport material more clearly supports.
+## Reception
 
-### The visionary temple as the reception residence
+### Judaism
 
-The framework reads the temple vision of chapters 40–48 with the **[Third Temple](../third-temple/) / [Embassy](../embassy/)** line. On the canon's reading, the "temple" Ezekiel is shown, and the priestly regulations attached to it, describe the **residence prepared for the creators** on their return — down to details the corpus reads as **biosafety protocol**: the priests must change their garments before leaving the inner court "that they sanctify not the people with their garments" ({% <libref book="ezekiel" chapter={44} verse={19}> %}44:19{% </libref> %}), read as decontamination discipline protecting personnel who "must be protected from human germs." The east gate through which the glory returns "shall be shut... because YHWH, the God of Israel, hath entered in by it" ({% <libref book="ezekiel" chapter={44} verse={2}> %}44:2{% </libref> %}) is read as a dedicated craft entry. The corpus identifies this restored-temple blueprint with the Embassy specified in the same 1974 source text — the residence "where we will officially land," the endpoint of a single line running from the Tabernacle through Solomon's Temple to the Aquarian-age reception house.
+The chapter itself never uses the word chariot.
+Ben Sira does so about 180 BCE, praising Ezekiel “who saw the glorious vision, which was shewed him upon the chariot of the cherubims”.{{ <cite id="9" text="[9]" title="Ben Sira 49:8" /> }}
+Throne visions with wheels of fire follow in {% <wiki slug="book-of-enoch"> %}1 Enoch{% </wiki> %} ({% <libref book="book-of-enoch-woh" chapter={14} verse={18}> %}14:18–20{% </libref> %}), in a section usually dated to the 3rd century BCE, and in Daniel, completed about 164 BCE ({% <libref book="daniel" chapter={7} verse={9}> %}Daniel 7:9–10{% </libref> %}).
 
-### The Ezekiel river made institutional
+The rabbis were cautious with the book.
+In the 1st century CE its withdrawal was considered, because its temple laws contradict the Torah (for the new moon {% <libref book="ezekiel" chapter={46} verse={6}> %}Ezekiel 46:6{% </libref> %} asks for one bullock and six lambs, {% <libref book="numbers" chapter={28} verse={11}> %}Numbers 28:11{% </libref> %} for two and seven), until Hananiah ben Hezekiah reconciled them with the help of three hundred jars of oil.{{ <cite id="2" text="[2]" title="Greenberg, Encyclopaedia Judaica" /> }}{{ <cite id="10" text="[10]" title="Babylonian Talmud, Hagigah 13a" /> }}
+The Talmud also tells of a child who understood *chashmal* and was consumed by fire.{{ <cite id="10" text="[10]" title="Babylonian Talmud, Hagigah 13a" /> }}
+The Mishnah, around 200 CE, forbids teaching “the chariot” even to a single student, unless he is a sage who “understands of his own knowledge”.{{ <cite id="10" text="[10]" title="Mishnah Hagigah 2:1, Soncino translation" /> }}
+Even so, Ezekiel 1 became the synagogue reading for the first day of Shavuot, the feast of the revelation at Sinai.{{ <cite id="2" text="[2]" title="Greenberg, Encyclopaedia Judaica" /> }}
 
-The **living water** issuing from the temple threshold ({% <libref book="ezekiel" chapter={47} verse={1}> %}47:1–2{% </libref> %}) — growing into a river that heals the Dead Sea — is read by the corpus as the prophetic image of what the reception house is *for*. The [New Jerusalem](../new-jerusalem/) entry develops this as "the Ezekiel river made institutional": the Embassy as the operational center from which Aquarian-age understanding "flows outward across the planet," restoring what had been dead. The image the prophet was shown is read as the same future the canon projects, "recorded in his book in the vocabulary available to him."
+Speculation on the chariot is already found in apocalyptic writings and at Qumran, and grew into the {% <wiki slug="hekhalot-literature"> %}Hekhalot literature{% </wiki> %}, on the ascent to the divine throne.{{ <cite id="11" text="[11]" title="Parchem 2023, pp. 60, 70" /> }}
+The American scholar David Halperin suggested that the vision's power lay in its link with Sinai: it let hearers picture the glory that had appeared there.{{ <cite id="halperin-faces-of-the-chariot" text="[12]" title="Halperin 1988, p. 447" /> }}
+The philosopher Maimonides, in the 12th century, saw in the creatures the heavenly spheres.{{ <cite id="17" text="[17]" title="Pullicino 2022, p. 43" /> }}
 
-### Merkavah reception and the Shi'ur Qomah
+The Talmud disputes whether the dry bones really rose.
+One rabbi says that they stood up, sang and died; another that they went to the land of Israel and had children; a third calls the story a parable.{{ <cite id="10" text="[10]" title="Babylonian Talmud, Sanhedrin 92b" /> }}
+The scene fills a wall painting in the 3rd-century synagogue of Dura-Europos in Syria.{{ <cite id="2" text="[2]" title="Encyclopaedia Judaica, Ezekiel in the arts" /> }}
 
-The framework reads the **merkavah tradition** that grew from Ezekiel 1 as late-antique reception of the vision in mystical register, not a preservation of the observation itself: a throne borne on a wheeled vehicle, surrounded by named powers, approached through a graded celestial architecture — consonant with the corpus's [Plurality of Gods](../plurality-of-gods/) reading of the "divine" as an organized civilization rather than a monad. The [Hekhalot literature](../hekhalot-literature/) and its embedded [Shi'ur Qomah](../shiur-qomah/) — the measured description of the enthroned "likeness of a man" that Ezekiel 1:26 first named — carry, on the corpus's reading, the astronomical figures the framework ties to the [Elohim home planet](../elohim-home-planet/). Ezekiel's vision thus stands at the head of a reception history that runs through the merkavah mystics into the medieval [Kabbalah](../kabbalah/); that theology is the mystics' own.
+### Christianity
 
-### The ancient-astronaut reception (Blumrich)
+The New Testament does not name Ezekiel, but the {% <wiki slug="apocalypse"> %}Book of Revelation{% </wiki> %}, from the end of the 1st century CE, borrows from him throughout: four living creatures full of eyes, a scroll that is eaten, Gog and Magog, and a river flowing from the divine throne.{{ <cite id="13" text="[13]" title="Revelation 4:6–8; 10:9–10; 20:8; 22:1–2" /> }}
+It gives each creature one face instead of four, and its {% <wiki slug="new-jerusalem"> %}New Jerusalem{% </wiki> %} has no temple.
 
-The most concrete modern engagement with the framework's kind of reading is **Josef F. Blumrich's *The Spaceships of Ezekiel* (1974)**. Blumrich, an Austrian-American engineer who worked on the Saturn V and Skylab programs at NASA's Marshall Space Flight Center, set out — by his own account — to *disprove* {% <wiki slug="erich-von-daniken"> %}Erich von Däniken{% </wiki> %}'s claim that Ezekiel had seen a spacecraft, and reported that he found himself persuaded instead. He reconstructed the vision as a **reusable landing module**: the four "living creatures" as helicopter-like rotor assemblies with fairings, the wheels as an omnidirectional wheeled undercarriage for ground movement, the "expanse" as the body of a lander descending from an orbiting mother-ship, and even filed a patent-style engineering description of the proposed craft. Blumrich's analysis is the notable ancient-astronaut treatment of the text and remains the reference point for the field; it appeared, as the project's library notes, in the very years of the 1973–74 contact that produced *The Book Which Tells the Truth*.
+About 180 CE Irenaeus of Lyon matched the four creatures with the four Gospels: the lion with John, the ox with Luke, the man with Matthew, the eagle with Mark.{{ <cite id="14" text="[14]" title="Irenaeus, Against Heresies 3.11.8" /> }}
+The arrangement that prevailed in art, with the lion for Mark and the eagle for John, is that of Jerome.{{ <cite id="4" text="[4]" title="Cooke 1936, p. 14" /> }}
+Jerome also reports that Jews did not study the beginning and end of the book before the age of thirty.{{ <cite id="15" text="[15]" title="Jerome, Letter 53.8" /> }}
+Michelangelo painted Ezekiel on the Sistine ceiling (1508–10), and African American spirituals sing of his wheel and his dry bones.{{ <cite id="2" text="[2]" title="Encyclopaedia Judaica, Ezekiel in the arts" /> }}
 
-Mainstream scholarship rejects Blumrich's reading, and does so in its own terms: exegetes point out that his reconstruction requires selecting and re-ordering the vision's details to fit an engineering schematic, that it disregards the text's stated genre as prophetic theophany and its dense debt to Mesopotamian throne-and-storm iconography, and that the "hardware" resolution dissolves the very hedges ("likeness," "appearance") the text is built from. The framework registers Blumrich as a serious and good-faith engagement while acknowledging that no professional biblical scholar accepts the spacecraft reconstruction; the corpus's own position rests on the canon's reading of the text as an uncomprehending eyewitness report, not on Blumrich's specific mechanical reconstruction, which it treats as suggestive rather than established.
+### Islam
 
-### Connections to the broader operational record
+The Qur'an, from the 7th century, does not name Ezekiel.
+Muslim tradition knows him as Ḥizqīl and connects him with the people whom God let die and then revived ({% <libref book="quran" chapter={2} verse={243}> %}Qur'an 2:243{% </libref> %}).
+He is also one of the prophets identified with Dhū al-Kifl, whom the Qur'an names twice among the patient and the good ({% <libref book="quran" chapter={21} verse={85}> %}21:85{% </libref> %}; {% <libref book="quran" chapter={38} verse={48}> %}38:48{% </libref> %}).
+His reputed tomb at al-Kifl, south of Hilla in Iraq, is attested from the 10th century; it was a place of Jewish pilgrimage, and Muslims have claimed it too.{{ <cite id="2" text="[2]" title="Hirschberg and Ben-Yaacob, Encyclopaedia Judaica" /> }}
 
-- **The close-encounters catalogue.** The 593 BCE Chebar vision is one of the principal antiquity entries in the [List of close encounters](../list-of-close-encounters/), registered as an encounter "with substantial occupant description" and paired there with the [Elijah](../elijah/) ascension (c. 850 BCE) as the two most detailed aerial-craft accounts in the canonical Hebrew text.
-- **The Elijah–Ezekiel pairing.** The framework reads Elijah and Ezekiel together: an external, brief account of an ascending vehicle in the ninth century, and a close, sustained account of a landed vehicle and its crew in the sixth — separated by ~250 years and by region (the Jordan; the Chebar canal), but preserving the same class of operational content.
-- **The temple lineage.** The Ezekiel 40–48 temple, read with the [Third Temple](../third-temple/), [Embassy](../embassy/), and [New Jerusalem](../new-jerusalem/) entries, places the prophet at the pivot of the corpus's reading of the Tabernacle-to-Embassy reception-house sequence.
-- **The prophetic-contact tradition.** Ezekiel sits within the framework's broader reading of the Hebrew prophetic office as a channel of Elohim contact, developed in the [Moses](../moses/), [Elijah](../elijah/), [Prophet](../prophet/), and [List of prophets and religions](../list-of-prophets-and-religions/) entries.
+## Modern interpretations
 
-## Open questions
+### Psychological readings
 
-- **The kavod as object versus theophany.** The framework's reading turns on treating the *kavod* as a physical craft. The strongest evidence is the object's tracked motion through space; the strongest counter-reading is the text's own theophanic genre and hedged vocabulary. The corpus registers the disagreement as substantive and unresolved by the wording alone, which both readings share.
-- **The status of Blumrich's reconstruction.** The framework treats Blumrich's engineering analysis as a serious engagement but not as established; the specific mechanical reconstruction (rotor assemblies, undercarriage, lander geometry) is one hypothesis among possible ones, and the corpus does not commit to it.
-- **The direction and destination of the transports.** The book reports Ezekiel carried between Babylonia and Jerusalem and to unnamed valleys and mountains, but the operational specifics — where the "very high mountain" of 40:2 is, whether a fixed installation is implied — are left open.
-- **The temple blueprint's referent.** The framework reads chapters 40–48 as the reception-residence specification, but the relationship between Ezekiel's measured plan and the Embassy's architectural specifications in the 1974 source is a correspondence of type, not of measurement; the corpus does not claim the two blueprints coincide in detail.
-- **The composition question.** The framework's reading assumes the vision reports a real observation by the prophet. The mainstream debate over how much of the book derives from Ezekiel himself and how much from a later school bears on that assumption and is treated as separable from, but relevant to, the operational reading.
+The visions, the muteness and the months of lying still have led to medical explanations.
+In 1946 E. C. Broome, writing in the *Journal of Biblical Literature*, found signs of catatonia and hallucinations and diagnosed a psychosis; others have proposed schizophrenia, stroke or the effects of trauma.{{ <cite id="16" text="[16]" title="Cook 2012, p. 228" /> }}{{ <cite id="17" text="[17]" title="Pullicino 2022, pp. 19–21" /> }}
+David Halperin, in *Seeking Ezekiel* (1993), read the book in psychoanalytic terms and found in it a fear of female sexuality.{{ <cite id="16" text="[16]" title="Cook 2012, p. 228" /> }}
+The psychiatrist and theologian Christopher Cook examined the passages used for schizophrenia and found the evidence “entirely lacking”: several had been misread, and the sign-acts belong to the known practice of prophets.
+Zimmerli had already judged that the literary form of the book does not let us recover the experiences behind it.{{ <cite id="16" text="[16]" title="Cook 2012, pp. 226–228" /> }}
 
-## See also
+### Spacecraft readings
 
-- [Elijah](../elijah/)
-- [Moses](../moses/)
-- [Yahweh](../yahweh/)
-- [Elohim](../elohim/)
-- [Council of the Eternals](../council-of-the-eternals/)
-- [Third Temple](../third-temple/)
-- [Embassy](../embassy/)
-- [New Jerusalem](../new-jerusalem/)
-- [Hekhalot literature](../hekhalot-literature/)
-- [Shi'ur Qomah](../shiur-qomah/)
-- [Kabbalah](../kabbalah/)
-- [Elohim home planet](../elohim-home-planet/)
-- [Plurality of Gods](../plurality-of-gods/)
-- [Ancient builders](../ancient-builders/)
-- [Ancient astronaut hypothesis](../ancient-astronaut-hypothesis/)
-- [Wheel of Heaven](../wheel-of-heaven/)
-- [Prophet](../prophet/)
-- [Dhorme Bible translation](../dhorme-bible-translation/)
-- [Biglino method](../biglino-method/)
-- [List of close encounters](../list-of-close-encounters/)
-- [List of exegetic readings](../list-of-exegetic-readings/)
-- [List of prophets and religions](../list-of-prophets-and-religions/)
-- [The Book Which Tells the Truth](/library/the-book-which-tells-the-truth/) (library) and the [Wheel of Heaven translation of Ezekiel](/library/ezekiel-woh/)
+In *Chariots of the Gods?* (1968) the Swiss author {% <wiki slug="erich-von-daniken"> %}Erich von Däniken{% </wiki> %} presented the vision as the landing of a vehicle, and it became a standard example of the {% <wiki slug="ancient-astronaut-hypothesis"> %}ancient astronaut hypothesis{% </wiki> %}.{{ <cite id="chariots-of-the-gods" text="[18]" title="von Däniken 1968" /> }}{{ <cite id="20" text="[20]" title="Grünschloß 2006, p. 11" /> }}
+Josef F. Blumrich, an Austrian-born engineer at NASA, set out to refute him and changed his mind: “Seldom has a total defeat been so rewarding, so fascinating, and so delightful!”
+His book *The Spaceships of Ezekiel* (German 1973, English 1974) reconstructs a landing craft with a central body, four helicopter units with legs and wheels, and a crew capsule on top.
+The four faces are for him the irregular housings above the rotors.
+He argued that earlier interpreters could only think of religion because no one before the 20th century had seen a flying machine.{{ <cite id="the-spaceships-of-ezekiel" text="[19]" title="Blumrich 1974, pp. vii, 3, 22, 57" /> }}
 
-## External links
+Critics answer that the ancient reader did not need such a machine.
+Michael Heiser, a scholar of the Hebrew Bible, held that a throne carried by winged beings was a familiar image in Babylonia and Israel, preserved in surviving art, and that the text names the *ruach* as what moves it.{{ <cite id="21" text="[21]" title="Heiser 2016" /> }}
+Blumrich himself states that he left aside the parts “unrelated to the technical interpretation”, which are the prophecies that the vision introduces.{{ <cite id="the-spaceships-of-ezekiel" text="[19]" title="Blumrich 1974, p. 21" /> }}
+The scholar of religion Andreas Grünschloß classes such readings as a modern form of euhemerism, the theory that the gods were originally human beings.{{ <cite id="20" text="[20]" title="Grünschloß 2006, p. 9" /> }}
 
-- [Ezekiel | Wikipedia](https://en.wikipedia.org/wiki/Ezekiel)
-- [Book of Ezekiel | Wikipedia](https://en.wikipedia.org/wiki/Book_of_Ezekiel)
-- [Ezekiel (Hebrew prophet) | Britannica](https://www.britannica.com/biography/Ezekiel)
-- [Merkabah mysticism | Wikipedia](https://en.wikipedia.org/wiki/Merkabah_mysticism)
-- [The Spaceships of Ezekiel | Wikipedia](https://en.wikipedia.org/wiki/The_Spaceships_of_Ezekiel)
+## In Wheel of Heaven
 
-## References
+*The Book Which Tells the Truth* calls Ezekiel's vision “the most interesting description of one of our flying craft” ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={158}> %}3:158{% </libref> %}).
+It explains the four creatures as four of the {% <wiki slug="elohim"> %}Elohim{% </wiki> %} in metallic suits, the faces as the portholes of their helmets, the wheels as small craft, and the throne as part of a large ship above them ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={163}> %}3:163–166{% </libref> %}).
+The journeys by *ruach* are flights ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={182}> %}3:182{% </libref> %}), the dry bones a body rebuilt from a single particle ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={184}> %}3:184–186{% </libref> %}), and the temple the creators' “terrestrial residence” ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={190}> %}3:190{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[22]" title="The Book Which Tells the Truth 3:157–206" /> }}
+In the second book Yahweh recalls the bones, showing Raël a machine that builds a biological robot ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={71}> %}*Extraterrestrials Took Me to Their Planet* 2:71–73{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[23]" title="Extraterrestrials Took Me to Their Planet 2:70–74" /> }}
 
-The Hebrew Bible. *The Book of Ezekiel* (48 chapters). Principal source for the prophet's biography, the inaugural vision (chapter 1), the eating of the scroll (2–3), the temple abominations and departing glory (8–11), the dry bones (37), the Gog oracles (38–39), and the visionary temple with the returning glory (40–48). Quotations follow the King James rendering except where the corpus's own [Wheel of Heaven translation of Ezekiel](/library/ezekiel-woh/) is cited.
-
-Greenberg, Moshe. *Ezekiel 1–20: A New Translation with Introduction and Commentary*. Anchor Bible 22. Doubleday, 1983. [The mainstream critical anchor for the composition and theophanic reading of the inaugural vision and the first half of the book.]
-
-Halperin, David J. *The Faces of the Chariot: Early Jewish Responses to Ezekiel's Vision*. Texts and Studies in Ancient Judaism 16. Mohr Siebeck, 1988. [The standard study of the reception of Ezekiel 1 as the fountainhead of merkavah exegesis and mysticism.]
-
-Scholem, Gershom. *Major Trends in Jewish Mysticism* and *Jewish Gnosticism, Merkabah Mysticism, and Talmudic Tradition*. Jewish Theological Seminary, 1960. [The foundational modern treatment of the merkavah / Hekhalot tradition growing from Ezekiel's chariot-vision.]
-
-Vorilhon, Claude (Raël). *Le Livre qui dit la vérité* (1974), in *Intelligent Design: Message from the Designers* (Raëlian Foundation, current English edition). [Primary source for the framework reading of Ezekiel. Its chapter on the Hebrew prophets reads Ezekiel 1 ("Ezekiel's flying saucers"), the *ruach*-transports, and the temple vision as observation of Elohim craft and their reception residence.]
-
-Blumrich, Josef F. *The Spaceships of Ezekiel*. Bantam Books, 1974. [The NASA engineer's engineering reconstruction of the Ezekiel 1 vision as a reusable landing craft — the notable ancient-astronaut engagement with the text, rejected by mainstream biblical scholarship.]
-
-von Däniken, Erich. *Chariots of the Gods? Unsolved Mysteries of the Past*. Souvenir Press, 1969. [The popularization of the ancient-astronaut reading of Ezekiel among other cases; the immediate context Blumrich responded to.]
-
-Vallée, Jacques, and Chris Aubeck. *Wonders in the Sky: Unexplained Aerial Objects from Antiquity to Modern Times*. Tarcher/Penguin, 2009. [Catalogue of pre-modern aerial encounters registering the Ezekiel vision among the antiquity cases.]
-
-Sendy, Jean. *La Lune, clé de la Bible*. Julliard, 1968, and *Ces dieux qui firent le ciel et la terre* (1969; English *Those Gods Who Made Heaven and Earth*, 1972). [The early philological-historiographic reading of the Hebrew Bible's operational vocabulary, engaging the prophetic-contact tradition.]
-
-Biglino, Mauro. *The Naked Bible*. [The strict-literal translational reading of the Hebrew Bible, including the Ezekiel temple-vision material.]
-
-Wallis, Paul Anthony. *Escaping from Eden: Does Genesis Teach That the Human Race Was Created by God or Engineered by ETs?* 6th Books, 2020. [The comparative reading of the Hebrew contact-narratives within the broader ancient-astronaut framework.]
-
-Dhorme, Édouard. *La Bible: L'Ancien Testament*. Paris: Gallimard, Bibliothèque de la Pléiade, 1956–1959. [The philologically rigorous French translation preserving the operational vocabulary of the Ezekiel text.]
-
-"Ezekiel." *Wikipedia*. <https://en.wikipedia.org/wiki/Ezekiel>
-
-"Book of Ezekiel." *Wikipedia*. <https://en.wikipedia.org/wiki/Book_of_Ezekiel>
-
-"Merkabah mysticism." *Wikipedia*. <https://en.wikipedia.org/wiki/Merkabah_mysticism>
+{% <claim type="framework" id="woh-claim-0063"> %}Wheel of Heaven reads the first chapter as a close eyewitness description of a craft of the Elohim and its crew{% </claim> %}, and the moving glory of chapters 8–11 and 43 as the same kind of object.
+Biblical scholarship sees a throne of God in a vision.
+The reading differs from Blumrich's too, for whom the creatures and wheels are parts of one machine.
+The site also reads the four faces as the four corners of the sky in the age of the Bull: Water-Bearer, Lion, Bull, and an eagle for the Scorpion.
