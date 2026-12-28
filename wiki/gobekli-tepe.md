@@ -195,4 +195,4 @@ The Wheel of Heaven timeline counts world ages of 2,160 years and places the mak
 By that count the oldest enclosures belong to the last centuries of Leo and the later ones to the Age of Cancer (8,850–6,690 BCE).
 The timeline therefore reads the builders as early generations of humankind, and it offers as a conjecture that the central pillars with arms and belts portray their makers.
 This departs from archaeology and genetics, which date the human species to about 300,000 years ago.
-{% <claim type="inferred" id="woh-claim-0058"> %}Wheel of Heaven does not count the site as evidence for its chronology, and it treats the astronomical reading of Pillar 43 as unproven{% </claim> %}.
+{% <claim type="inferred" id="woh-claim-0058"> %}Wheel of Heaven treats the astronomical reading of Pillar 43 as unproven{% </claim> %}.
