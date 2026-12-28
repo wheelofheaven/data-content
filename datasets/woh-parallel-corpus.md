@@ -1,18 +1,18 @@
 +++
 title = "Wheel of Heaven Parallel Corpus"
-description = "15,292 verse-aligned rows across 75 ancient texts, from Hebrew, Greek and Akkadian to Hittite, Sanskrit and Egyptian, beside new English translations. Free."
+description = "15,416 verse-aligned rows across 75 ancient texts, from Hebrew, Greek and Akkadian to Hittite, Sanskrit and Egyptian, beside new English translations. Free."
 template = "dataset-page.html"
 
 [extra]
 dataset_name = "Wheel of Heaven Parallel Corpus"
-dataset_version = "1.25"
+dataset_version = "1.26"
 license = "CC-BY-SA-4.0"
 license_url = "https://creativecommons.org/licenses/by-sa/4.0/"
-updated = "2026-12-24"
+updated = "2026-12-28"
 keywords = ["parallel corpus", "ancient languages dataset", "biblical Hebrew parallel text", "Koine Greek", "Ge'ez", "Coptic", "Akkadian", "cuneiform", "Ugaritic", "Avestan", "Hittite", "Latin", "Classical Chinese", "Japanese", "Prakrit", "Pāli", "Vedic Sanskrit", "Middle Egyptian", "Aramaic", "machine translation", "transliteration", "religious texts dataset", "Hugging Face", "open data"]
 
 stats = [
-    { label = "Rows", value = "15,292" },
+    { label = "Rows", value = "15,416" },
     { label = "Books", value = "75" },
     { label = "Source languages", value = "19" },
     { label = "License", value = "CC BY-SA 4.0" },
@@ -23,12 +23,12 @@ downloads = [
     { label = "Kaggle", url = "https://www.kaggle.com/datasets/zarazinsfuss/woh-parallel-corpus", format = "application/jsonl", note = "The same files as a single Kaggle download." },
 ]
 
-citation_text = "Zinsfuss, Zara. Wheel of Heaven Parallel Corpus, version 1.25. Wheel of Heaven, 2026. CC BY-SA 4.0. https://www.wheelofheaven.world/datasets/woh-parallel-corpus/"
+citation_text = "Zinsfuss, Zara. Wheel of Heaven Parallel Corpus, version 1.26. Wheel of Heaven, 2026. CC BY-SA 4.0. https://www.wheelofheaven.world/datasets/woh-parallel-corpus/"
 citation_bibtex = '''@misc{woh-parallel-corpus,
   title  = {Wheel of Heaven Parallel Corpus},
   author = {Zinsfuss, Zara},
   year   = {2026},
-  note   = {Version 1.25; CC BY-SA 4.0, per-row source licences},
+  note   = {Version 1.26; CC BY-SA 4.0, per-row source licences},
   url    = {https://www.wheelofheaven.world/datasets/woh-parallel-corpus/}
 }'''
 +++
@@ -83,6 +83,9 @@ Version 1.24 replaces Jubilees 1–12 with a new transcription and translation
 from the manuscript EAP286/1/1/409 (Provisional).
 Version 1.25 replaces 1 Enoch 1–36 and 72–82 with a new transcription and
 translation from the Codex Panopolitanus and Gunda Gunde 151 (Provisional).
+Version 1.26 replaces Gilgamesh XI, Atrahasis (except Tablet III) and Adapa
+with new translations made from the oldest tablets that are free to use. No
+Assyriologist has checked them yet.
 
 ## What each row holds
 
