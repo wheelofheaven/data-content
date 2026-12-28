@@ -226,7 +226,7 @@ Oannes and the later beings from the sea are the *apkallu*, the seven sages of B
 | What the numbers count | Years of life | Years of rule | Years of rule |
 | Largest number | 969 | 43,200 | 64,800 |
 | Whole period | 1,656 years | 241,200 years | 432,000 years |
-| Seventh | Enoch, taken by God | Enmendurana of Sippar | Edoranchus |
+| Seventh | Enoch, taken by God | Enmendurana of Sippar | Euedorachos, or Edoranchus |
 | Last | Noah, who survives the Flood | Ubara-Tutu; no survivor is named | Xisouthros, who survives the flood |
 | Afterward | Lives shrink, from 600 years for Shem to 205 for Terah | Reigns shrink, to 1,200 years for the first king of Kish | A new line of kings |
 
