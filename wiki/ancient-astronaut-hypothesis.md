@@ -13,7 +13,7 @@ core_claim_ids = ["woh-claim-0001", "woh-claim-0068"]
 core_versions = { woh-claim-0001 = "1.0.0", woh-claim-0068 = "0.1.0" }
 same_as = ["https://www.wikidata.org/wiki/Q646988", "https://en.wikipedia.org/wiki/Ancient_astronauts"]
 editorial_pass = "2026-12"
-timeline = ["age-of-aquarius"]
+timeline = ["aquarius"]
 summary = "The ancient astronaut hypothesis is the claim that intelligent beings from other worlds visited Earth in the remote past and left traces in myths, scriptures and monuments. It grew out of occult writing and science fiction, was discussed by a few scientists around 1960, and became famous through Erich von Däniken's Chariots of the Gods? (1968). Archaeologists and historians reject it, and scholars of religion study it as a modern myth."
 alternative_names = ["Ancient astronaut theory", "Paleocontact hypothesis", "Paleo-SETI", "Ancient aliens (popular)"]
 see_also = [

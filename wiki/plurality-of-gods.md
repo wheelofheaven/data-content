@@ -14,7 +14,6 @@ editorial_pass = "2026-12"
 entry_type = "concept"
 summary = "The plurality of gods is the idea that more than one divine being exists. The phrase is used for the passages of the Hebrew Bible that place other divine beings beside the God of Israel, such as Psalm 82 and Deuteronomy 32:8–9, and for a doctrine preached by Joseph Smith in 1844. Historians debate how the religion of Israel moved from a world of many gods to the belief in one."
 alternative_names = ["Plurality of the gods", "Divine plurality", "Many gods"]
-timeline = ["all-ages"]
 see_also = [
     { title = "Elohim", path = "/wiki/elohim/", description = "The Hebrew word, plural in form, that means both God and gods." },
     { title = "Monotheism", path = "/wiki/monotheism/", description = "The belief in one God and the history of how it arose." },

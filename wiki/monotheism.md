@@ -15,7 +15,6 @@ core_versions = { woh-claim-0011 = "0.1.0" }
 editorial_pass = "2026-12"
 summary = "Monotheism is the belief that only one God exists. The word was coined in England in 1660 and is applied above all to Judaism, Christianity and Islam. Historians trace the idea through ancient Egypt, Israel, Iran and Greece, and debate how well the word fits the ancient sources."
 alternative_names = ["Belief in one God"]
-timeline = ["multi-age"]
 see_also = [
     { title = "Plurality of Gods", path = "/wiki/plurality-of-gods/", description = "The other divine beings in the Hebrew Bible and the debate about them." },
     { title = "Yahweh", path = "/wiki/yahweh/", description = "The God of Israel: name, origins and history." },

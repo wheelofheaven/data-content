@@ -15,7 +15,6 @@ core_versions = { woh-claim-0011 = "0.1.0" }
 editorial_pass = "2026-12"
 summary = "Idolatry is the worship of images, or of gods other than the one God, as Judaism, Christianity and Islam condemn it. The idea comes from the Hebrew Bible, whose prophets mock idols as wood and metal. The people who used cult images understood them differently: in Mesopotamia a statue became a god's living presence only through ritual."
 alternative_names = ["Idol worship", "Image worship"]
-timeline = ["multi-age"]
 see_also = [
     { title = "Monotheism", path = "/wiki/monotheism/", description = "The belief in one God, with which the ban on idols is closely linked." },
     { title = "Plurality of Gods", path = "/wiki/plurality-of-gods/", description = "Other divine beings in the Hebrew Bible." },

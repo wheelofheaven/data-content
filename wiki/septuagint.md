@@ -13,7 +13,6 @@ claim_type = "direct"
 core_claim_ids = ["woh-claim-0009", "woh-claim-0011"]
 core_versions = { woh-claim-0009 = "0.1.1", woh-claim-0011 = "0.1.0" }
 editorial_pass = "2026-12"
-timeline = ["multi-age"]
 summary = "The Septuagint is the Greek translation of the Hebrew scriptures, begun with the Torah in Alexandria in the third century BCE and extended to the other books over the next two centuries. It is the oldest translation of the Bible, and in several books it reflects a Hebrew text different from the Masoretic Text, as the Dead Sea Scrolls have confirmed. It was the Bible of Greek-speaking Jews and of the early church, and it remains the Old Testament of the Orthodox churches."
 alternative_names = ["LXX", "Greek Old Testament", "Old Greek", "the Seventy"]
 see_also = [

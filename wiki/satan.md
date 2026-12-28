@@ -17,7 +17,6 @@ summary = "Satan is a figure of Jewish, Christian and Islamic tradition whose na
 tldr = "Satan is the adversary of the Hebrew Bible, a role in the heavenly court that later became the name of the devil."
 keywords = ["Satan", "ha-satan", "the devil", "the accuser", "Mastema", "Belial", "Samael", "Iblis", "Satan in the book of Job"]
 alternative_names = ["Ha-satan (Hebrew)", "The Adversary", "The Accuser", "The Devil", "Shaytan (Arabic)"]
-timeline = ["all-ages"]
 portrait_id = "satan"
 image = "https://assets.wheelofheaven.world/images/wiki/satan-adversary-v2.webp"
 image_avif = "https://assets.wheelofheaven.world/images/wiki/satan-adversary-v2.avif"

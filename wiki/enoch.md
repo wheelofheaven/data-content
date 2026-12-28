@@ -13,7 +13,6 @@ claim_type = "direct"
 core_claim_ids = ["woh-claim-0012"]
 core_versions = { woh-claim-0012 = "0.1.0" }
 editorial_pass = "2026-12"
-timeline = ["multi-age"]
 summary = "Enoch (Hebrew Chanoch) is the seventh patriarch from Adam in Genesis 5, who walked with God, lived 365 years and was taken without a report of his death. Second Temple Jewish writers made him the first scribe, the astronomer of the 364-day year, the messenger between the Watchers and heaven, and the witness who records human deeds. Later traditions identify him with the angel Metatron and the prophet Idris."
 alternative_names = ["Chanoch, Hanokh (Hebrew חֲנוֹךְ)", "Henoch", "Ενώχ (Greek)", "Hēnok (Ge'ez)", "the scribe of righteousness"]
 see_also = [

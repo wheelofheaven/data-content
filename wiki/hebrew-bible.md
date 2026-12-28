@@ -10,7 +10,6 @@ same_as = ["https://www.wikidata.org/wiki/Q83367", "https://en.wikipedia.org/wik
 category = "Texts & Sources"
 entry_type = "text"
 claim_type = "direct"
-timeline = ["multi-age"]
 core_claim_ids = ["woh-claim-0053", "woh-claim-0076"]
 core_versions = { woh-claim-0053 = "0.1.0", woh-claim-0076 = "0.1.2" }
 editorial_pass = "2026-12"

@@ -13,7 +13,6 @@ claim_type = "speculative"
 core_claim_ids = ["woh-claim-0044"]
 core_versions = { woh-claim-0044 = "0.1.0" }
 alternative_names = ["Doubled-signature principle", "Rule of opposite signs", "Règle des signes opposés"]
-timeline = ["all-ages"]
 summary = "The doubled signature is a term used by Wheel of Heaven for the idea that the religious symbols of a world age name two signs of the zodiac: the sign of the spring equinox and the sign opposite it, as in the fish and the virgin of Christianity. The pairing was made by the astrologer Max Heindel (1918) and by Jean Sendy in his rule of opposite signs (1970), and it builds on the reading of myth as astronomy in Hamlet's Mill (1969). Historians of astronomy date the discovery of precession to Hipparchus and do not accept the idea, which the site itself labels speculative."
 see_also = [
     { title = "Hamlet's Mill", path = "/wiki/hamlets-mill/", description = "The 1969 book that reads myth as a record of precession." },

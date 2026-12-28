@@ -13,7 +13,6 @@ category = "Elohim"
 entry_type = "civilization"
 claim_type = "direct"
 editorial_pass = "2026-12"
-timeline = ["multi-age"]
 summary = "The Anunnaki, in Sumerian Anuna or Anunna, are the great gods of ancient Mesopotamia spoken of as a group. They are named from the third millennium BCE until the last centuries of cuneiform writing, as the gods who decide destinies, as the masters of the laboring Igigi, and as judges of the underworld. How many they were and how they differ from the Igigi varies from text to text."
 tldr = "The collective name of the great gods of Sumer and Babylonia, who decide destinies in their assembly."
 keywords = ["Anunnaki", "Anunna", "Anuna", "Igigi", "Sumerian gods", "Mesopotamian religion", "Atrahasis", "Enuma Elish", "assembly of the gods", "Zecharia Sitchin", "meaning of Anunnaki"]
