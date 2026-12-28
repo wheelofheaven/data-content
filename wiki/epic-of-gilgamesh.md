@@ -93,7 +93,7 @@ An Old Babylonian version was called *Surpassing all kings*, and the later stand
 
 It is not known whether Gilgamesh ever lived.
 By the middle of the third millennium BCE he was honoured as a god.{{ <cite id="2" text="[2]" title="Electronic Babylonian Library, introduction" /> }}
-The {% <wiki slug="sumerian-king-list"> %}Sumerian King List{% </wiki> %} places him in the first dynasty of Uruk, gives him a reign of 126 years and says that his father was perhaps “a phantom”.{{ <cite id="5" text="[5]" title="Sumerian King List, lines 95–133" /> }}
+The {% <wiki slug="sumerian-king-list"> %}Sumerian King List{% </wiki> %} places him in the first dynasty of Uruk, gives him a reign of 126 years and says that his father was “a phantom”.{{ <cite id="5" text="[5]" title="Sumerian King List, lines 95–133" /> }}
 If a real king stands behind the legend, he would have ruled Uruk in the early third millennium.
 
 ## The growth of the poem
