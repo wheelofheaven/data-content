@@ -78,6 +78,7 @@ references = [
     { id = "extraterrestrials-took-me-to-their-planet", locator = "3:235", note = "From The Keys, Raël's own text, which he presents as dictated." },
     { title = "The Church and the Homosexual: An Historical Perspective", author = "John Boswell", date = "1979", url = "https://sourcebooks.fordham.edu/pwh/1979boswell.asp", note = "Read directly, in the excerpts of the Fordham University sourcebook." },
     { title = "Hydrologic and Topographic Change during and after Early Bronze Occupation at Bab edh-Dhra and Numeira, Studies in the History and Archaeology of Jordan 2", author = "Jack Donahue", date = "1985", locator = "pp. 131–139", note = "Read directly." },
+    { title = "The Case of the Evil Wind: Climate Study Corroborates Sumer's Nuclear Fate", author = "Zecharia Sitchin", date = "2001-11", url = "https://www.sitchin.com/evilwind.htm", note = "Read directly. His own summary of the reading he published in The Wars of Gods and Men (1985)." },
 ]
 
 [extra.infobox]
@@ -279,6 +280,7 @@ Josephus already claimed to have seen the pillar; Skinner thought that the name 
 
 In February 1960 the Soviet news agency Tass reported an article by the mathematician Matest Agrest, who proposed that visitors from space had destroyed the cities in a nuclear explosion.{{ <cite id="48" text="[48]" title="Jewish Telegraphic Agency, 11 February 1960" /> }}
 The destruction of Sodom is often cited in the {% <wiki slug="ancient-astronaut-hypothesis"> %}ancient astronaut{% </wiki> %} literature that followed.
+{% <wiki slug="zecharia-sitchin"> %}Zecharia Sitchin{% </wiki> %} argued in *The Wars of Gods and Men* (1985) that the gods of Mesopotamia had destroyed the cities with nuclear weapons in 2024 BCE, and that the cloud then drifted east and killed the people of Sumer.{{ <cite id="53" text="[53]" title="Sitchin, The Case of the Evil Wind, 2001" /> }}
 
 ## In Wheel of Heaven
 
@@ -292,4 +294,4 @@ The plotters were scientists who meant to reach the creators' planet ({% <libref
 The Wheel of Heaven timeline traces the motive to the Flood.
 It sets the event near the end of the {% <wiki slug="world-age"> %}world age{% </wiki> %} of Taurus, before 2,370 BCE, a date the books do not give, close to the end of Bab edh-Dhra and Numeira and some three centuries earlier than the biblical count.
 It reads the strike as an explosion in the air, which digs no crater.
-The far older Dead Sea basin is its setting, never evidence.
+The Dead Sea basin in which the cities stood is far older.
