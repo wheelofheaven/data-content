@@ -80,7 +80,7 @@ Nicolaus Copernicus ascribed the motion to Earth's axis in 1543, Isaac Newton de
 Precession makes the year of the seasons about twenty minutes shorter than the year measured against the stars, and it is the reason every star catalog carries a date.{{ <cite id="11" text="[11]" title="Astronomical Almanac Online, Glossary" /> }}
 It also changes the constellation behind the Sun at the March equinox, and since the late eighteenth century writers have divided history into “ages” named for that constellation, the Age of Aquarius among them, though no dates for such ages are agreed.{{ <cite id="15" text="[15]" title="Campion, Prophecy, Cosmology and the New Age Movement, ch. 3" /> }}
 Whether anyone knew of precession before Hipparchus is an old question, and the book *Hamlet's Mill* (1969) added the claim that ancient myths record it.
-Historians of astronomy have found no text older than Hipparchus that states it.{{ <cite id="myth-and-science-hamlet-s-mill-journal-for-the-history-of-astronomy-3-pp-206-211" text="[18]" title="Payne-Gaposchkin, Myth and Science, p. 210" /> }}
+Historians of science such as George Sarton and Otto Neugebauer recognize no knowledge of it before Hipparchus.{{ <cite id="myth-and-science-hamlet-s-mill-journal-for-the-history-of-astronomy-3-pp-206-211" text="[18]" title="Payne-Gaposchkin, Myth and Science, p. 210" /> }}
 
 ## Name
 
