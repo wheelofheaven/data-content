@@ -162,7 +162,7 @@ Families gave them offerings at burials, beside those for the ghost of the dead 
 The laws of Hammurabi, king of Babylon in the eighteenth century BCE, open with “the lofty Anu, king of the Anunnaki”.
 Anu and Enlil give the rule over humankind to Marduk, the god of Babylon, and make him “great among the Igigi”.{{ <cite id="6" text="[6]" title="Harper 1904, Prologue" /> }}
 
-The oldest version of the *Etana* story begins before there were kings:
+The oldest version of the {% <wiki slug="etana"> %}*Etana*{% </wiki> %} story begins before there were kings:
 
 > “The great Anunna, who decree destiny,\
 > sat down and took counsel about the land”\
