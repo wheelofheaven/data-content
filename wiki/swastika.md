@@ -1,343 +1,286 @@
 +++
 title = "Swastika"
 slug = "swastika"
-description = "The swastika is one of the oldest religious symbols, with archaeological evidence extending back at least 12,000 years to Paleolithic Europe. It is a cross with arms bent at right angles, in either right-facing (clockwise) or left-facing (counter-clockwise) orientation. Its cross-cultural reach is wide: a principal auspicious symbol in Hindu tradition (Sanskrit *svastika*, 'well-being' or 'good fortune'), present in nearly all Buddhist temples, one of the eight auspicious symbols (*ashtamangala*) in Jain tradition, and in pre-Nazi use across European, Mesopotamian, Mediterranean, Native American, and other traditions. In the Wheel of Heaven framework it is the central element of the original Raëlian Symbol of Infinity — the form Yahweh delivered at the December 13, 1973 contact, still used in Asian Raëlian branches — representing the temporal dimension of infinity through the cyclic-eternal principle. The Nazi appropriation (1920-1945) produced the post-1945 complications that shape the symbol's contemporary Western reception."
+description = "The swastika is a cross with bent arms, a sacred sign in Hinduism, Buddhism and Jainism and the emblem of Nazi Germany, which murdered six million Jews."
 template = "wiki-page.html"
 toc = true
 
 [extra]
 same_as = ["https://www.wikidata.org/wiki/Q45513", "https://en.wikipedia.org/wiki/Swastika", "https://www.britannica.com/topic/swastika"]
 category = "Symbolism & Motifs"
-editorial_pass = "2026-07"
 entry_type = "concept"
-claim_type = "framework"
+claim_type = "direct"
 core_claim_ids = ["woh-claim-0043"]
 core_versions = { woh-claim-0043 = "0.1.0" }
-alternative_names = ["svastika", "sauvastika", "manji (卍)", "Hakenkreuz (Nazi-specific tilted form)", "fylfot", "gammadion", "sun cross", "tetraskelion", "whirling logs (Navajo)"]
-timeline = ["all-ages"]
+editorial_pass = "2026-12"
+summary = "The swastika is a cross with four arms bent at right angles. It has been in use for seven thousand years or more and is a sacred sign of good fortune for Hindus, Buddhists and Jains. The National Socialists made it their emblem in 1920 and murdered six million Jews and millions of others under it, and several countries now forbid its display as a Nazi symbol."
+alternative_names = ["स्वस्तिक", "Svastika", "Gammadion", "Fylfot", "Hakenkreuz", "Manji", "Wàn"]
 see_also = [
-    { title = "Raëlian Symbol of Infinity", path = "wiki/raelian-symbol-of-infinity", description = "The composite emblem in which the swastika is the central element." },
-    { title = "Star of David", path = "wiki/star-of-david", description = "The other principal component of the same composite emblem." },
-    { title = "Infinity", path = "wiki/infinity", description = "The broader concept the swastika encodes in its temporal, cyclic-eternal dimension." },
-    { title = "Mass Effect", path = "wiki/mass-effect", description = "The temporal-cyclic framework the swastika's everything-is-cyclic meaning aligns with." },
-    { title = "Cosmic Chain", path = "wiki/cosmic-chain", description = "The nested-cycle cosmology the top-becomes-bottom reading participates in." },
-    { title = "Raëlism", path = "wiki/raelism", description = "The movement whose Asian branches retain the original swastika-centered emblem." },
-    { title = "The Mill That Grinds the Ages", path = "articles/the-mill-that-grinds-the-ages", description = "The swastika as the turning wheel of the ages — Yahweh's gloss of the emblem as infinity in time." },
+    { title = "Raëlian Symbol of Infinity", path = "/wiki/raelian-symbol-of-infinity/", description = "The movement's emblem, a six-pointed star with a swastika, and its changes." },
+    { title = "Star of David", path = "/wiki/star-of-david/", description = "The six-pointed star, emblem of Judaism and of the State of Israel." },
+    { title = "Buddha", path = "/wiki/buddha/", description = "Siddhārtha Gautama, whose footprints are marked with the sign." },
+    { title = "Saṃsāra", path = "/wiki/samsara/", description = "The cycle of birth, death and rebirth in the religions of India." },
+    { title = "Sacred Geometry", path = "/wiki/sacred-geometry/", description = "The religious or cosmic meaning given to shapes, numbers and proportions." },
+    { title = "Precession", path = "/wiki/precession/", description = "The slow turning of the Earth's axis, which changes the pole star." },
+    { title = "The Mill That Grinds the Ages", path = "/articles/the-mill-that-grinds-the-ages/", description = "An article on the turning sky in myth and symbol." },
+]
+references = [
+    { title = "The Swastika: Use and Abuse of a Sacred Symbol", author = "Hindu American Foundation, American Jewish Committee and InterFaith Council of Metropolitan Washington", date = "2021", url = "https://ifcmw.org/wp-content/uploads/2021/10/SwastikaBrochure.10.07.21.pdf", note = "Read directly. Contains the declaration of the Second Hindu-Jewish Leadership Summit, February 2008." },
+    { title = "How the Global Religious Landscape Changed From 2010 to 2020", author = "Pew Research Center", date = "2025", url = "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/", note = "Read directly. Jains are not counted separately." },
+    { title = "History of the Swastika, in Holocaust Encyclopedia", author = "United States Holocaust Memorial Museum", url = "https://encyclopedia.ushmm.org/content/en/article/history-of-the-swastika", note = "Read directly." },
+    { title = "How Many People did the Nazis Murder?, in Holocaust Encyclopedia", author = "United States Holocaust Memorial Museum", url = "https://encyclopedia.ushmm.org/content/en/article/documenting-numbers-of-victims-of-the-holocaust-and-nazi-persecution", note = "Read directly." },
+    { title = "Ilios: The City and Country of the Trojans", author = "Heinrich Schliemann", date = "1880", locator = "pp. 345–349, with a letter by Friedrich Max Müller", url = "https://archive.org/details/ilioscitycountry00schl_0", note = "Read directly in the scanned text. Edward Thomas is cited through Müller." },
+    { title = "A Sanskrit-English Dictionary", author = "Monier Monier-Williams", date = "1899", locator = "p. 1283, svastika", url = "https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=svastika&input=slp1&output=iast", note = "Read directly in the Cologne digital edition. Cunningham is cited through it." },
+    { title = "The Swastika: The Earliest Known Symbol, and Its Migrations", author = "Thomas Wilson", date = "1896", locator = "Report of the U.S. National Museum for 1894", url = "https://www.gutenberg.org/ebooks/40812", note = "Read directly in parts. Burnouf and March are cited through it." },
+    { title = "Svastika (Yungdrung) Main Page", author = "Himalayan Art Resources", url = "https://www.himalayanart.org/search/set.cfm?setID=3276", note = "Read directly, with the related page setID=6792." },
+    { title = "The Migration of Symbols", author = "Eugène Goblet d'Alviella", date = "1894", locator = "pp. 32–82", url = "https://archive.org/details/dli.ministry.04428", note = "Read directly in the scanned text. Birdwood is cited through it." },
+    { title = "Square dish with swastika (2005.1-00921)", author = "Asian Civilisations Museum, Singapore", url = "https://www.roots.gov.sg/Collection-Landing/listing/1313780", note = "Read directly." },
+    { title = "Japan Finalizes Foreigner-Friendly Pictograms, Leaves Manji Symbol Unchanged, in Spoon & Tamago", date = "2016", locator = "March 31, 2016", url = "https://spoon-tamago.com/japan-finalizes-foreigner-friendly-pictograms-leaves-manji-symbol-%e5%8d%8d-unchanged/", note = "Read directly." },
+    { title = "Internal structure of Mammoth ivory inspired the design of Mizyn (Ukraine) Upper Palaeolithic figurines, in npj Heritage Science", author = "Simon Radchenko and others", date = "2026", url = "https://doi.org/10.1038/s40494-026-02988-5", note = "Read in the open-access version." },
+    { title = "Painted bowl from Samarra", author = "Vorderasiatisches Museum, Staatliche Museen zu Berlin", url = "https://artsandculture.google.com/asset/painted-bowl-unknown/mQFYcTG6PDvHHw", note = "Museum record, read directly." },
+    { title = "Swastika Symbol on Bharhut Stone Railing: A Case Study, in Ancient Asia 2", author = "Rita Dutta", date = "2010", locator = "pp. 147–150", url = "https://doi.org/10.5334/aa.10211", note = "Read in the open-access version. Huntington and other excavation reports are cited through it." },
+    { title = "Indus Civilization, in Encyclopedia of Archaeology (ed. Deborah M. Pearsall)", author = "Jonathan Mark Kenoyer", date = "2008", locator = "p. 715", url = "https://southasiaoutreach.wisc.edu/wp-content/uploads/sites/757/2015/02/Kenoyer2008_Indus-Civilization.pdf", note = "Read directly, for the dates of the Indus cities." },
+    { title = "Aegean Prehistoric Archaeology, Lesson 7", author = "Jeremy B. Rutter, Dartmouth College", url = "https://sites.dartmouth.edu/aegean-prehistory/lessons/lesson-7-narrative/", note = "Read directly, for the dates of Troy II to V. That the city Schliemann called the third is the last phase of Troy II is stated by Carl W. Blegen, Annual of the British School at Athens 37 (1937), p. 8." },
+    { title = "Geometric Pitcher: Swans (1924.259)", author = "Cleveland Museum of Art", url = "https://clevelandart.org/art/1924.259", note = "Museum record, read directly." },
+    { title = "Hopewell Mound Group", author = "U.S. National Park Service", url = "https://www.nps.gov/hocu/learn/historyculture/hopewell-mound-group.htm", note = "Read directly, for the dates." },
+    { title = "Ein Gedi", author = "Jewish Virtual Library", url = "https://www.jewishvirtuallibrary.org/ein-gedi", note = "Read directly." },
+    { title = "The Fifth Century, in Internet Archaeology 41", author = "Diana Briscoe", url = "https://intarch.ac.uk/journal/issue41/2/5.html", note = "Read directly." },
+    { title = "Research Pitfalls as a Result of the Restoration of Museum Specimens, in Annals of the New York Academy of Sciences 376", author = "Stanley A. Freed", date = "1981", locator = "pp. 229–245", url = "https://doi.org/10.1111/j.1749-6632.1981.tb28170.x", note = "Not opened. Cited through the description of a photograph of the bowl on Wikimedia Commons (File:Samarra bowl.jpg)." },
+    { title = "Seals, Seal Impressions, and Copper Tablets, in Mohenjo-daro and the Indus Civilization, vol. 2 (ed. John Marshall)", author = "Ernest J. H. Mackay", date = "1931", locator = "p. 374", url = "https://archive.org/details/dli.ernet.11683", note = "Read directly in the scanned text." },
+    { title = "The Tibetan Book of the Dead", author = "W. Y. Evans-Wentz (ed.)", date = "1927", locator = "descriptions of the illustrations and emblems", url = "https://archive.org/details/tibetan-book-of-the-dead-1927-anamnesis-edition", note = "Searched in a digital edition. The word stands only in the editor's notes." },
+    { title = "Holy symbols", author = "Jainpedia", url = "https://jainpedia.org/themes/principles/holy-symbols/", note = "Read directly." },
+    { title = "Candlestick (1951.539)", author = "Cleveland Museum of Art", url = "https://clevelandart.org/art/1951.539", note = "Museum record, read directly." },
+    { title = "A Brief History of the Swastika Symbol and Its Use in Navajo Weaving", author = "Millicent Rogers Museum, Taos", url = "https://millicentrogers.org/pages/a-brief-history-of-the-swastika-symbol-and-its-use-in-navajo-weaving-with-author-dennis-agner", note = "Read directly." },
+    { title = "Southwest Indians renounced swastika, in Newspaper Rock", date = "2011", url = "https://newspaperrock.bluecorncomics.com/2011/02/southwest-indians-renounced-swastika.html", note = "Read directly, for the text of the decree of 1940. The original document was not seen." },
+    { title = "Das Hakenkreuz, in Lebendiges Museum Online", author = "Deutsches Historisches Museum, Berlin", url = "https://www.dhm.de/lemo/kapitel/ns-regime/innenpolitik/das-hakenkreuz", note = "Read directly, in German." },
+    { title = "Die Entwicklung des Hakenkreuzes zum todbringenden Symbol des Nationalsozialismus, in Austria-Forum", author = "Peter Diem", url = "https://austria-forum.org/af/AEIOU/Hakenkreuz", note = "Read directly, in German. Franz-Willing's account of the party flag is cited through it." },
+    { title = "Mein Kampf", author = "Adolf Hitler, trans. James Murphy", date = "1939", locator = "vol. 2, chapter VII", url = "http://gutenberg.net.au/ebooks02/0200601h.html", note = "Read directly, as evidence for what the party meant by the sign." },
+    { title = "Strafgesetzbuch, sections 86 and 86a", author = "Federal Republic of Germany", url = "https://www.gesetze-im-internet.de/stgb/__86a.html", note = "Read directly, in German." },
+    { title = "Counter-Terrorism Legislation Amendment (Prohibited Hate Symbols and Other Measures) Act 2023", author = "Parliament of Australia", date = "2023", locator = "Criminal Code, sections 80.2E and 80.2H", url = "https://www.legislation.gov.au/C2023A00113/asmade/2023-12-11/text/1/pdf", note = "Read directly." },
+    { title = "Combatting Hate Act (Bill C-9), Statutes of Canada 2026, chapter 15", author = "Parliament of Canada", date = "2026", locator = "Criminal Code, section 319(2.2)", url = "https://www.parl.ca/documentviewer/en/45-1/bill/C-9/royal-assent", note = "Read directly." },
+    { title = "Keine Nazisymbole mehr in der Öffentlichkeit, press release", author = "Swiss Federal Council", date = "2026", locator = "June 19, 2026", url = "https://www.bj.admin.ch/de/newnsb/Q6S2sVbgfJ73", note = "Read directly, in German." },
+    { title = "Ministers shelve plans for EU-wide ban of Nazi symbols", author = "World Jewish Congress", date = "2005", locator = "February 25, 2005", url = "https://www.worldjewishcongress.org/en/news/ministers-shelve-plans-for-eu-wide-ban-of-nazi-symbols", note = "Read directly." },
+    { title = "Is the swastika a symbol of hate or peaceful icon? Faith groups try to save reviled emblem, in USA Today", author = "Marc Ramirez", date = "2022", locator = "September 19, 2022", url = "https://ca.news.yahoo.com/swastika-symbol-hate-peaceful-icon-100009665.html", note = "Read directly in the Yahoo News reprint." },
+    { title = "Buddhist, Hindu and Jain Organizations Endorse B'nai Brith Canada's Call to Ban Nazi Symbols", author = "B'nai Brith Canada", date = "2025", url = "https://bnaibrith.ca/buddhist-hindu-and-jain-organizations-endorse-bnai-brith-canadas-call-to-ban-nazi-symbols/", note = "Read directly." },
+    { title = "My guilty obsession with swastikas, in Salon", author = "Steven Heller", date = "2011", locator = "July 21, 2011", url = "https://salon.com/2011/07/21/swastika_fascination_imprint", note = "Read directly. Heller's book *The Swastika: Symbol Beyond Redemption?* (2000) was not opened." },
+    { title = "South Asian Americans face a complicated relationship with the swastika, in NBC News", date = "2022", locator = "March 25, 2022", url = "https://www.nbcnews.com/news/asian-america/south-asian-americans-complicated-relationship-swastika-rcna18599", note = "Read directly." },
+    { title = "The Fundamental Principles of Old and New World Civilizations", author = "Zelia Nuttall", date = "1901", locator = "opening chapter", url = "https://www.gutenberg.org/ebooks/32066", note = "Read directly in parts." },
+    { title = "Observations Relative to the Origin of the Fylfot or Swastika, in American Anthropologist 9", author = "Frank Hamilton Cushing", date = "1907", locator = "pp. 334–337", url = "https://archive.org/details/jstor-659592", note = "Read directly." },
+    { id = "the-book-which-tells-the-truth", locator = "3:288; 3:305", note = "3:288 is dictated Message; 3:305 is an editor's caption." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "2:24–25; 2:35", note = "Chapter 2 is dictated Message." },
+    { title = "International Raëlian Movement, in Critical Dictionary of Apocalyptic and Millenarian Movements", author = "Robert Pearson Flaherty", date = "2021", url = "https://www.cdamm.org/articles/international-raelian-movement", note = "Read directly." },
+    { title = "Verbotene Symbole, leaflet", author = "Landesamt Staatsschutz und Extremismusbekämpfung, Austria", url = "https://www.wko.at/wien/handel/altwarenhandel/symbole.pdf", note = "Read directly, in German, at the Vienna Chamber of Commerce." },
+    { title = "Austria tightens law banning Nazi, extremist symbols", author = "Agence France-Presse, in Arab News", date = "2023", locator = "December 15, 2023", url = "https://www.arabnews.com/node/2426336/world", note = "Read directly." },
+    { title = "Meet The Alien Acolytes Who Want To Bring Back The Swastika, Talking Points Memo", author = "Hunter Walker", date = "2013", locator = "July 24, 2013", url = "https://talkingpointsmemo.com/dc/meet-the-alien-acolytes-who-want-to-bring-back-the-swastika", note = "Read directly." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Religious symbol; one of the oldest known, with cross-cultural distribution across most major religious traditions"],
-    ["basic_form", "Cross with four arms bent at right angles, typically rotated 90 degrees between successive arms; principal orientations are right-facing (clockwise, *svastika* proper) and left-facing (counter-clockwise, *sauvastika*)"],
-    ["sanskrit_etymology", "*Svastika* (सुस्तिक) from *sv-* (good, well) and *asti* (to be) plus the *-ka* suffix; principal meaning 'well-being,' 'good fortune,' 'auspiciousness'"],
-    ["oldest_known_usage", "Approximately 10,000 BCE; Mezin culture (Ukraine), carved-mammoth-ivory bracelet"],
-    ["principal_traditional_meanings", "Auspiciousness, good fortune, well-being (Hindu); cyclic cosmic time (Buddhist, Jain); eternity, infinity in time, and the choice between progress and regression (Raëlian framework)"],
-    ["principal_cross_cultural_traditions", "Hindu (svastika), Buddhist (Buddhapada, manji 卍), Jain (ashtamangala), Paleolithic and Neolithic European (Mezin, Cucuteni-Trypillian, Vinča), Bronze Age and Iron Age European (Greek geometric pottery, Etruscan, Roman, Celtic-Germanic-Slavic-Baltic), Mesopotamian, ancient Mediterranean, Native American (Navajo, Hopi), various indigenous traditions"],
-    ["position_in_raelian_framework", "Central element of the original Raëlian Symbol of Infinity (1973–present, still used in Asian Raëlian branches); modified to a galaxy-spiral in Western branches (1990); represents the temporal dimension of infinity through the cyclic-eternal principle"],
-    ["post_1945_situation", "Nazi appropriation (1920-1945) produced cultural-political complications in post-Holocaust Europe and North America; legal restrictions vary by jurisdiction (Germany's StGB §86 prohibits Nazi-specific usage; other European countries have similar laws); post-1945 reclamation efforts in Hindu-Buddhist diaspora communities work to distinguish the pre-Nazi religious usage from the Nazi appropriation"],
-    ["distinguished_from", "The Star of David (the emblem's other component, separate entry); the Raëlian Symbol of Infinity as composite emblem (separate entry); the Nazi *Hakenkreuz* (the tilted-clockwise form adopted as NSDAP symbol in 1920); the broader sun-cross category (which includes non-swastika cross-with-arms forms)"],
-    ["status_in_source_material", "Well documented; the Yahweh-delivered passages establish both the symbol's Raëlian-framework meaning and its identification with cross-cultural traditional usage"],
-    ["principal_text", "*The Book Which Tells the Truth* (1974), 'Watching Over the Chosen People' content (the principal Yahweh passage on the emblem); *Extra-Terrestrials Took Me to Their Planet* (1975), 'Buddhism' / 'Devils' section (the swastika as cycle); *Extra-Terrestrials Took Me to Their Planet* (1975), 'Neither God nor Soul' section (the Bardo Thodol cross-reference)"],
+    ["type", "Religious symbol and ornament"],
+    ["form", "Cross with four arms bent the same way, 卐 or 卍"],
+    ["name", "Sanskrit *svastika*, from *svasti*, “well-being”"],
+    ["early_examples", "Samarra, Iraq, about 6200–5800 BCE (center reportedly restored); Indus cities, about 2600–1900 BCE"],
+    ["living_use", "Hinduism, Buddhism, Jainism, Bon"],
+    ["nazi_use", "Party emblem from 1920; German national flag, 1935–1945"],
+    ["legal_status", "Display as a Nazi symbol is restricted by law in several countries"],
 ]
 +++
 
-The **swastika** is one of the oldest religious symbols, with archaeological evidence extending back at least 12,000 years to Paleolithic Europe. It is a **cross with four arms bent at right angles**, typically rotated 90 degrees between successive arms, in a right-facing (clockwise, *svastika* proper in Hindu tradition) or left-facing (counter-clockwise, *sauvastika*) orientation. Its cross-cultural reach spans most major traditions: it is a principal auspicious symbol in Hindu tradition (Sanskrit *svastika*, "well-being" or "good fortune"); appears in nearly all Buddhist temples, notably on the Buddhapada (Buddha's footprint) and in the Chinese 卍 (*manji*) form; is one of the eight auspicious symbols (*ashtamangala*) in Jain tradition; and had pre-Nazi use across European, Mesopotamian, Mediterranean, Native American, and other traditions. Its meaning varies by tradition but consistently carries auspicious, protective, and cosmic-cyclic content.
+The **swastika** (Sanskrit *svastika*) is a cross with four equal arms, each bent at a right angle in the same direction.
+It is a living religious sign.
+Hindus, Buddhists and Jains mark temples, doorways, holy books and offerings with it as a token of good fortune, and Hindus and Buddhists alone numbered about 1.5 billion people in 2020.{{ <cite id="1" text="[1]" title="The Swastika: Use and Abuse of a Sacred Symbol" /> }}{{ <cite id="2" text="[2]" title="Pew Research Center 2025" /> }}
+
+It is also the sign of National Socialism.
+The Nazi party adopted it in 1920 and made it the sole national flag of Germany in 1935.{{ <cite id="3" text="[3]" title="USHMM, History of the Swastika" /> }}
+Under that flag the Nazi regime and its allies and collaborators murdered six million Jews and millions of other people, among them Soviet prisoners of war, non-Jewish Poles, Roma and people with disabilities.{{ <cite id="4" text="[4]" title="USHMM, Numbers of Victims" /> }}
+Several countries forbid its display as a Nazi symbol, and Hindu, Buddhist, Jain and Jewish organizations discuss whether and how the older sign can be told apart from it.
 
-Within the Wheel of Heaven framework, the swastika is the **central element of the original Raëlian Symbol of Infinity** — the form Yahweh delivered to Raël at the December 13, 1973 contact at Puy-de-Lassolas, engraved on the alliance craft and on Yahweh's suit. Its Raëlian meaning is the **temporal dimension of infinity** through the cyclic-eternal principle. Yahweh's gloss: *"the swastika, which means that everything is cyclic, the top becoming the bottom, and the bottom in turn becoming the top."* A later passage extends it: *"That is why we can find the swastika in our symbol, as in numerous ancient writings, which signifies 'the cycle'. It is the choice between paradise, which the peaceful use of science makes possible, and the hell of returning to the primitive stage."* The original form remains in use in Asian Raëlian branches; in 1990, at Raël's suggestion, the Elohim authorized replacing the central element with a galaxy-shaped spiral for Western branches, in response to the post-Holocaust complications around the symbol.
+The oldest example usually cited is a painted bowl from Samarra in Mesopotamia, of about 6200–5800 BCE, whose center has reportedly been restored.
+The sign appears later in the Indus cities, at Troy, in Greece, across Asia and in North America.
+Its origin is unknown.
+It has been explained as the wheel of the sun, the turning of the sky, a fire drill and a simple ornament.
+
+## Name and form
+
+*Svastika* comes from *svasti*, “well-being”, which joins *su*, “good” or “well”, to a form of the verb “to be”.{{ <cite id="3" text="[3]" title="USHMM, History of the Swastika" /> }}{{ <cite id="5" text="[5]" title="Schliemann, Ilios, pp. 346–349" /> }}
+The Sanskrit dictionary of Monier Monier-Williams (1899) defines it as “any lucky or auspicious object”, above all a mark “made on persons and things to denote good luck”.{{ <cite id="6" text="[6]" title="Monier-Williams, svastika" /> }}
+The word is attested early.
+The philologist Friedrich Max Müller pointed out that the grammar of Pāṇini, which he placed in the fourth century BCE, lists it among the signs cut into the ears of cattle.{{ <cite id="5" text="[5]" title="Schliemann, Ilios, pp. 346–349" /> }}
+
+The arms can turn to the right (卐) or to the left (卍).
+Müller kept *svastika* for the first form and called the second *sauvastika*.
+Thomas Wilson of the U.S. National Museum, author of a long survey published in 1896, found no justification for two names except in the work of the French scholar Eugène Burnouf.{{ <cite id="7" text="[7]" title="Wilson, The Swastika" /> }}
+Buddhists treat both directions as equal, while the Tibetan religion of Bon uses only the left-turning form, *yungdrung*.{{ <cite id="8" text="[8]" title="Himalayan Art Resources, Svastika" /> }}
+
+In Europe the sign was called *gammadion*, after the four Greek capital gammas that it seems to contain, and in English *fylfot*.{{ <cite id="9" text="[9]" title="Goblet d'Alviella, The Migration of Symbols, pp. 32, 37" /> }}
+The German name is *Hakenkreuz*, “hooked cross”.
+In 693 CE the Chinese empress Wu Zetian decreed that it be called *wàn*, “ten thousand”, and in Japan it is known as *manji*.{{ <cite id="10" text="[10]" title="Asian Civilisations Museum, Square dish" /> }}{{ <cite id="11" text="[11]" title="Spoon & Tamago, March 31, 2016" /> }}
+
+## Finds and dates
 
-The Nazi appropriation (1920-1945) — with the tilted-clockwise *Hakenkreuz* adopted as the NSDAP symbol in 1920 and the German national flag from 1933-1945 — produced the post-1945 complications that shape the symbol's contemporary Western reception. Various European jurisdictions restrict its display, with exceptions for religious and educational use, while reception in post-Holocaust Europe and North America remains fraught. Post-1945 reclamation efforts — within Hindu-Buddhist diaspora communities, the World Hindu Council, and scholarly and journalistic work (notably Mukti Jain Campion's 2014 BBC documentary *The Swastika: A Symbol Beyond Redemption?*) — have sought to distinguish the pre-Nazi religious usage from the Nazi appropriation. This entry treats the swastika as a symbol in its cross-cultural and historical context; the composite emblem in which it sits is covered in the [Raëlian Symbol of Infinity](../raelian-symbol-of-infinity/) entry.
+Popular lists often give the swastika an age of 10,000 years or more.
+Their usual evidence is carved mammoth ivory from Mezine (Mizyn), an Ice Age site in northern Ukraine, which one interfaith brochure dates to “10,000-13,000 BCE” and describes as bearing “a recognizable armed cross symbol”.{{ <cite id="1" text="[1]" title="The Swastika: Use and Abuse of a Sacred Symbol" /> }}
+The pieces are in fact older.
+A study of 2026 by the archaeologist Simon Radchenko and colleagues dates the 18 figurines to about 18,800–17,400 years ago.
+It describes their patterns as meanders and zigzags that echo the natural lines of the ivory, and it does not speak of a swastika.{{ <cite id="12" text="[12]" title="Radchenko et al. 2026" /> }}
+On that description the pattern is a continuous meander, in which a hooked cross can be picked out only by isolating a part.
+
+The following examples are free-standing signs with an archaeological or museum date.
 
-## Etymology and naming
+| Date | Place | Object |
+|---|---|---|
+| About 6200–5800 BCE | Samarra, Iraq | Painted bowl with the sign at the center, ringed by four birds with fish in their beaks{{ <cite id="13" text="[13]" title="Vorderasiatisches Museum, Painted bowl" /> }} |
+| About 2600–1900 BCE | Mohenjo-daro, Pakistan | Small square seals{{ <cite id="14" text="[14]" title="Dutta 2010" /> }}{{ <cite id="15" text="[15]" title="Kenoyer 2008" /> }} |
+| About 2550–1850 BCE | Troy, Turkey | Clay spindle whorls from the third to fifth cities in Schliemann's count, now late Troy II to Troy V{{ <cite id="7" text="[7]" title="Wilson, The Swastika" /> }}{{ <cite id="16" text="[16]" title="Rutter, Aegean Prehistoric Archaeology" /> }} |
+| About 740–730 BCE | Athens, Greece | Pitcher painted with swans and swastikas{{ <cite id="17" text="[17]" title="Cleveland Museum of Art, Geometric Pitcher" /> }} |
+| 3rd century BCE | Piprahwa, India | Stamped gold leaves in a crystal casket from a Buddhist stupa{{ <cite id="14" text="[14]" title="Dutta 2010" /> }} |
+| About 1–400 CE | Hopewell Mound, Ohio | Five crosses of thin copper{{ <cite id="7" text="[7]" title="Wilson, The Swastika" /> }}{{ <cite id="18" text="[18]" title="National Park Service, Hopewell Mound Group" /> }} |
+| Early 3rd century CE | Ein Gedi, Israel | Black pattern in the white mosaic floor of a synagogue{{ <cite id="19" text="[19]" title="Jewish Virtual Library, Ein Gedi" /> }} |
+| 5th century CE | Cambridge area, England | Stamps on pots from Anglo-Saxon cemeteries{{ <cite id="20" text="[20]" title="Briscoe, The Fifth Century" /> }} |
 
-### Sanskrit "svastika" as etymological anchor
+The Samarra bowl needs a caution.
+A crack ran through its middle, and the central design with the swastika is reported to have been restored; the report cites a paper of 1981 by the anthropologist Stanley A. Freed on the restoration of museum pieces.{{ <cite id="21" text="[21]" title="Freed 1981" /> }}
+The Holocaust Memorial Museum in Washington gives a more cautious date for the first use, “as early as 7,000 years ago”.{{ <cite id="3" text="[3]" title="USHMM, History of the Swastika" /> }}
 
-The Sanskrit **svastika** (सुस्तिक; also *swastika* or *suastika*) anchors the symbol's modern international name. It combines:
+At Mohenjo-daro the sign is the commonest design on a class of small square “button seals” without writing.
+Ernest Mackay, who published them in 1931, wrote that it was “quite impossible to determine the country of its origin”.
+He noted the “impartiality with which the arms were turned in either direction” there, although later Indian custom held the left-turning form to be unlucky.{{ <cite id="22" text="[22]" title="Mackay, in Mohenjo-daro and the Indus Civilization, p. 374" /> }}
+Nothing on these seals explains what the sign meant there, so its link with the later Hindu sign is unproved.
 
-- **sv-** (सु-): "good," "well," "auspicious"
-- **asti** (अस्ति): "is" / "exists," from the verb *as-* (to be)
-- **-ka** (-क): a nominal suffix
+The spread is wide but uneven.
+Mackay knew of no example from Babylonia or Egypt, and the Belgian historian of religions Eugène Goblet d'Alviella had noted the same gap in 1894.{{ <cite id="22" text="[22]" title="Mackay, in Mohenjo-daro and the Indus Civilization, p. 374" /> }}{{ <cite id="9" text="[9]" title="Goblet d'Alviella, The Migration of Symbols, pp. 73, 81–82" /> }}
 
-*Sv-asti-ka* thus reads as "that which is good" or "the auspicious." The term was adopted into French, English, German, and other European scholarship in the late nineteenth century and has anchored international usage since.
+## Religious use
 
-### Cross-cultural designations
+### Hinduism
 
-- **Hindi/Sanskrit**: *svastika* (सुस्तिक) — the principal designation
-- **Chinese**: 卍 (*wàn*) or 萬字 (*wànzì*, "ten-thousand character"), both religious symbol and written character
-- **Japanese**: 卍 (*manji*)
-- **Korean**: 만 (*man*)
-- **Tibetan**: གཡུང་དྲུང་ (*g.yung-drung*, "eternal," "permanent")
-- **Greek**: τετρασκελής (*tetraskelis*) or γαμμάδιον (*gammadion*, from four gammas)
-- **Latin**: *crux gammata* (again, four gammas)
-- **Old Norse**: *fylfot* ("four-foot")
-- **Basque**: *lauburu* ("four-head")
-- **Finnish**: *hakaristi* ("hook-cross")
-- **Latvian**: *ugunskrusts* ("fire-cross") and *pērkonkrusts* ("thunder-cross")
-- **Lithuanian**: *swastika* and *šuolinis kryžius*
-- **Armenian**: *arevakhach* (արևախաչ, "sun-cross")
-- **Georgian**: *borjgali* (ბორჯღალი)
-- **Sami**: *mursunsydän* ("walrus-heart")
+Hindus draw the sign on thresholds, altars and account books, and at weddings and the opening of a house or business.
+It is read in many ways: as the four Vedas, the four aims of life, the four directions, the four {% <wiki slug="world-age"> %}world ages{% </wiki> %}, the sun, or the god Ganesha.{{ <cite id="1" text="[1]" title="The Swastika: Use and Abuse of a Sacred Symbol" /> }}
+George Birdwood, a British official who wrote on Indian art, reported in 1891 that the right-turning form stood for Ganesha, the day and life, and the left-turning form for the goddess Kali, night and death.{{ <cite id="9" text="[9]" title="Goblet d'Alviella, The Migration of Symbols, p. 68" /> }}
 
-### "Hakenkreuz" — the Nazi-specific designation
+### Buddhism
 
-The German **Hakenkreuz** ("hook-cross") emerged in the late nineteenth century. The Nazi regime used it for the tilted-clockwise form (rotated 45 degrees from the horizontal-vertical axis) in NSDAP and state contexts, and post-1945 German usage retains the term chiefly for that Nazi-specific form.
+The sign is carved on the railing of the stupa at Bharhut in central India, of the second century BCE.
+The Chinese pilgrim Xuanzang, in the seventh century CE, described it on the toes of a footprint of the {% <wiki slug="buddha"> %}Buddha{% </wiki> %} at Pataliputra.{{ <cite id="14" text="[14]" title="Dutta 2010" /> }}
+Buddhist art still counts it among the marks on his soles, and Chinese images often show it on his chest.{{ <cite id="8" text="[8]" title="Himalayan Art Resources, Svastika" /> }}
+On Japanese maps 卍 marks a temple.
+The national mapping agency considered changing it for foreign visitors in 2016 and kept it.{{ <cite id="11" text="[11]" title="Spoon & Tamago, March 31, 2016" /> }}
 
-### Post-1945 designation conventions
+One reading connects it with the cycle of existence.
+W. Y. Evans-Wentz, editor of the English *Tibetan Book of the Dead* (1927), wrote that the svastika at the center of the Buddhist wheel symbolizes {% <wiki slug="samsara"> %}saṃsāra{% </wiki> %}, “ceaseless change”.{{ <cite id="23" text="[23]" title="Evans-Wentz, The Tibetan Book of the Dead" /> }}
 
-Post-1945 scholarship has variously distinguished the pre-Nazi symbol from the Nazi appropriation:
+### Jainism
 
-- many distinguish **swastika** (the broader symbol) from **Hakenkreuz** or **Nazi swastika**
-- some reserve **manji** for Buddhist usage, **svastika** for Hindu usage, and **swastika** for the broader Western-language term
-- Hindu-Buddhist diaspora communities often advocate the regional names (svastika, manji) precisely to register the distinction
+The sign is the emblem of Suparshva, the seventh of the 24 Jinas, the teachers whom Jains revere.
+Its four arms stand for the four states into which a soul can be born, as a heavenly being, a human being, an animal or a being in hell, or for the fourfold community of monks, nuns, laymen and laywomen.
+Three dots above it are the three jewels of the path, and a crescent is the abode of the liberated.{{ <cite id="24" text="[24]" title="Jainpedia, Holy symbols" /> }}
+Worshippers lay it out in rice at the beginning and end of ceremonies.{{ <cite id="1" text="[1]" title="The Swastika: Use and Abuse of a Sacred Symbol" /> }}
+It appears on Jain votive tablets from Mathura of about the first century CE.{{ <cite id="14" text="[14]" title="Dutta 2010" /> }}
 
-The Wheel of Heaven corpus uses **swastika** as its principal designation, deploying the regional names where they are operationally clearer, and works within these post-1945 conventions.
+### Europe and the Mediterranean
 
-## Conventional understanding
+The sign is frequent on Greek pottery of the eighth century BCE, “without any clear meaning”, in the words of the Cleveland Museum of Art.{{ <cite id="17" text="[17]" title="Cleveland Museum of Art, Geometric Pitcher" /> }}
+Goblet d'Alviella traced it from there to coins of Corinth and Syracuse, to Etruscan and Roman ornament, and to the Christian catacombs of Rome.{{ <cite id="9" text="[9]" title="Goblet d'Alviella, The Migration of Symbols, pp. 33–37" /> }}
+At Ein Gedi it has been taken as an ornament or a good-luck sign.{{ <cite id="19" text="[19]" title="Jewish Virtual Library, Ein Gedi" /> }}
+Muslim metalworkers of the thirteenth and fourteenth centuries used it as a background pattern.{{ <cite id="25" text="[25]" title="Cleveland Museum of Art, Candlestick" /> }}
 
-### The archaeological record
+### North America
 
-Systematic scholarship on the swastika dates from the late nineteenth century. **Thomas Wilson**'s *The Swastika: The Earliest Known Symbol, and Its Migrations; with Observations on the Migration of Certain Industries in Prehistoric Times* (Smithsonian Institution Annual Report, 1894) is the foundational treatment. Wilson found the swastika to be one of the oldest religious symbols, with evidence going back 10,000-12,000 years; distributed across nearly all major traditions; varying in meaning but consistently auspicious, protective, or cosmic-cyclic; and anchored etymologically in the Sanskrit *svastika*. Later archaeology (Joseph Campbell's comparative mythology, Marija Gimbutas on Neolithic European symbolism, and others) confirmed and extended these findings.
+Navajo weavers and silversmiths used a similar figure, the whirling log, which recalls the four seasons, the four directions and the four sacred mountains.{{ <cite id="26" text="[26]" title="Millicent Rogers Museum" /> }}
+In 1940 Navajo, Apache, Tohono O'odham and Hopi representatives renounced it because it had been “desecrated recently by another nation of peoples”.{{ <cite id="27" text="[27]" title="Text of the 1940 decree" /> }}
+Navajo artists have taken it up again in recent decades.{{ <cite id="26" text="[26]" title="Millicent Rogers Museum" /> }}
 
-### Cross-cultural meanings
+## Nationalism and National Socialism
 
-Comparative-religion scholarship records consistent patterns beneath the variation:
+In the 1870s the excavator Heinrich Schliemann found the sign on hundreds of objects at Troy.
+He linked it with pottery from Germany and called it a “significant religious symbol of our remote ancestors”.{{ <cite id="3" text="[3]" title="USHMM, History of the Swastika" /> }}{{ <cite id="5" text="[5]" title="Schliemann, Ilios, pp. 345–346" /> }}
+Müller warned him in a letter against using the Indian word outside India, because the public would “at once jump to the conclusion that they all come from India”.{{ <cite id="5" text="[5]" title="Schliemann, Ilios, pp. 346–349" /> }}
+Other writers made it the badge of an “Aryan” people, a notion that racist groups took over from the study of languages.{{ <cite id="3" text="[3]" title="USHMM, History of the Swastika" /> }}
+Goblet d'Alviella himself thought the sign nearly confined to peoples of Indo-European speech, but he called the theories that made it a legacy of the first Aryans “conjectures with no foundation in history”.{{ <cite id="9" text="[9]" title="Goblet d'Alviella, The Migration of Symbols, pp. 73–75" /> }}
 
-- **Auspiciousness and good fortune** — the Hindu, Buddhist, and Jain baseline: the Sanskrit *svastika* (well-being), Buddhist use on the Buddhapada and in temple iconography, Jain inclusion among the *ashtamangala*.
-- **Cyclic cosmic time** — especially in Buddhist and broader Asian traditions; the four arms rotating about a center render cyclic-rotational content directly.
-- **Solar associations** — in Indo-European and European traditions; the "sun-cross" names (Armenian *arevakhach*, others) register this.
-- **Protective / apotropaic use** — in domestic, ritual, and broader contexts.
+The Austrian writer Guido von List promoted the sign as a mark of “purity of blood”, and nationalist and antisemitic groups in Germany and Austria took it up in the early twentieth century.{{ <cite id="28" text="[28]" title="Deutsches Historisches Museum, Das Hakenkreuz" /> }}{{ <cite id="29" text="[29]" title="Diem, Die Entwicklung des Hakenkreuzes" /> }}
+Members of the Freikorps, right-wing volunteer units, wore it on their helmets in the Baltic in 1918–1919 and during the Kapp Putsch of March 1920.{{ <cite id="28" text="[28]" title="Deutsches Historisches Museum, Das Hakenkreuz" /> }}
+In the same years it was widely used in Europe simply for good luck.{{ <cite id="3" text="[3]" title="USHMM, History of the Swastika" /> }}
 
-## In primary sources
+The Nazi party adopted it in 1920.
+In *Mein Kampf* Adolf Hitler claimed the final design, a black swastika on a white disc in a red field, and admitted that a dentist from Starnberg had submitted one much like it.
+He also stated what it meant: “the struggle for the victory of Aryan mankind” and an ideal of creative work that “always will be anti-Semitic”.{{ <cite id="30" text="[30]" title="Hitler, Mein Kampf (trans. Murphy)" /> }}
+Later accounts name the dentist as Friedrich Krohn, who wanted the left-turning form; Hitler chose the right-turning one.{{ <cite id="29" text="[29]" title="Diem, Die Entwicklung des Hakenkreuzes" /> }}
 
-The framework's primary material on the swastika lies in Yahweh-delivered passages across the Raëlian books.
+On March 12, 1933, a decree ordered the swastika flag to be flown beside the old imperial flag.
+On September 15, 1935, the Reich Flag Law made it the only national flag.
+A second law of the same day forbade marriage and sexual relations between Jews and other Germans, and forbade Jews to raise the flag.{{ <cite id="3" text="[3]" title="USHMM, History of the Swastika" /> }}
+The persecution that followed ended in the murder of six million Jews, about 2.7 million of them in killing centers and about 2 million in mass shootings.{{ <cite id="4" text="[4]" title="USHMM, Numbers of Victims" /> }}
+The Allies outlawed the Nazi organizations and their symbols in 1945.{{ <cite id="3" text="[3]" title="USHMM, History of the Swastika" /> }}
 
-### The "as above, so below" passage in *The Book Which Tells the Truth*
+Extremist groups still use the sign to promote hate.{{ <cite id="3" text="[3]" title="USHMM, History of the Swastika" /> }}
 
-The founding passage appears in *The Book Which Tells the Truth* (1974), in the "Watching Over the Chosen People" section:
+## Laws
 
-> *"The emblem you see engraved on this machine and on my suit represents the truth. It is also the emblem of the Jewish people, the Star of David, which means: 'That which is above is like that which is below', and in its center is the swastika, which means that everything is cyclic, the top becoming the bottom, and the bottom in turn becoming the top. The origins and destiny of the creators and human beings are similar and linked."*
+- **Germany:** Section 86a of the Criminal Code punishes the public use of symbols of unconstitutional organizations with up to three years in prison or a fine. Art, science, teaching, reporting and civic education are exempt.{{ <cite id="31" text="[31]" title="German Criminal Code, sections 86 and 86a" /> }}
+- **Austria:** The emblem of the Nazi party is forbidden under the Prohibition Act of 1947, except where the display clearly expresses opposition to National Socialism. In December 2023 parliament set fines of up to 20,000 euros for wearing Nazi insignia.{{ <cite id="45" text="[45]" title="Verbotene Symbole, leaflet" /> }}{{ <cite id="46" text="[46]" title="AFP, December 15, 2023" /> }}
+- **Australia:** Since January 8, 2024, federal law has forbidden the public display of “the Nazi hakenkreuz” in defined circumstances, with an exception for religious, educational, artistic and similar purposes.{{ <cite id="32" text="[32]" title="Australia, Act No. 113, 2023" /> }}
+- **Canada:** The Combatting Hate Act, in force since July 18, 2026, makes it a crime to promote hatred willfully by displaying “the Nazi Hakenkreuz” in public.{{ <cite id="33" text="[33]" title="Canada, Combatting Hate Act" /> }}
+- **Switzerland:** The government proposed a ban in June 2026, with fines of 200 francs. Existing religious symbols would not be covered.{{ <cite id="34" text="[34]" title="Swiss Federal Council, June 19, 2026" /> }}
 
-It fixes four points: the **cyclic principle** (*"everything is cyclic"*); the **reversal-and-return** pattern (*"the top becoming the bottom, and the bottom in turn becoming the top"*), cosmic and civilizational scales recurring by alternation rather than pure linear progression; the swastika's placement "in the center" of the Star of David, marking it as the emblem's temporal component (the composite is treated in the [Raëlian Symbol of Infinity](../raelian-symbol-of-infinity/) entry); and the **cosmic-civilizational link** (*"The origins and destiny of the creators and human beings are similar and linked"*), placing the Elohim and humanity within one cyclic structure.
+A ban for the whole European Union failed in February 2005, when several governments objected that it could curb freedom of expression.{{ <cite id="35" text="[35]" title="World Jewish Congress, February 25, 2005" /> }}
+In the United States display is legal.{{ <cite id="3" text="[3]" title="USHMM, History of the Swastika" /> }}
 
-A parallel passage adds that the Star of David "represents infinity in space" and the swastika "infinity in time," and calls it *"certainly the most ancient symbol that has appeared on our planet."* On the framework's reading the swastika is old because it is not native: it is the [Elohim's](../elohim/) own emblem, the sign of the civilization that ran the Earth project, and its worldwide association with good fortune is the residue of its association with the teachers. This is a framework claim — explicit in the canon, endorsed by no mainstream discipline. The corpus's long-form reading is in *The Mill That Grinds the Ages*.
+## The debate on reclaiming the sign
 
-### The "the cycle" passage in *Extra-Terrestrials Took Me to Their Planet*
+In February 2008 Hindu and Jewish leaders meeting in Jerusalem declared together:
 
-The next passage appears in *Extra-Terrestrials Took Me to Their Planet* (1975), in the "Buddhism" section:
+> The svastika is an ancient and greatly auspicious symbol of the Hindu tradition. It is inscribed on Hindu temples, ritual altars, entrances, and even account books. A distorted version of this sacred symbol was misappropriated by the Third Reich in Germany, and abused as an emblem under which heinous crimes were perpetrated against humanity, particularly the Jewish people.{{ <cite id="1" text="[1]" title="The Swastika: Use and Abuse of a Sacred Symbol" /> }}
 
-> *"That is why we can find the swastika in our symbol, as in numerous ancient writings, which signifies 'the cycle'. It is the choice between paradise, which the peaceful use of science makes possible, and the hell of returning to the primitive stage where humanity submits to nature instead of dominating and benefiting from it."*
+Many Asian organizations now ask that the Nazi emblem be called *Hakenkreuz* and the word *swastika* be kept for the religious sign.{{ <cite id="36" text="[36]" title="Ramirez, USA Today" /> }}{{ <cite id="37" text="[37]" title="B'nai Brith Canada, March 20, 2025" /> }}
 
-It names the swastika "the cycle" — the recurring pattern of cosmic-civilizational development — appearing "in numerous ancient writings." The canon reports that occurrence; it does not argue from it. And it casts the cycle as a **choice**: each civilization either progresses toward "paradise" (the Golden Age of scientific civilization) or regresses to "the primitive stage." Development is a recurring decision, not a guaranteed trajectory. The surrounding "Buddhism" section frames this against the "devils" (aggression toward fellow humans or nature) and the "state of bliss through awakening."
+- **Hindu:** Pushpita Prasad of the Coalition of Hindus of North America said in 2022: “When you use the word 'swastika' in the context of hate symbols, that's really impacting our religious freedom.”{{ <cite id="36" text="[36]" title="Ramirez, USA Today" /> }}
+- **Buddhist:** The priest T. K. Nakagaki, author of a book on the subject, said: “For a lot of Asian people, this is the most important symbol. It's a representation of noble truth, or even Buddha himself.”{{ <cite id="36" text="[36]" title="Ramirez, USA Today" /> }}
+- **Jain:** Vijay Jain, president of Vishwa Jain Sangathan Canada, said in 2025 that by education “we will surely be able to disassociate [the word Swastika] from the Nazis”.{{ <cite id="37" text="[37]" title="B'nai Brith Canada, March 20, 2025" /> }}
 
-### The Bardo Thodol cross-reference in *Extra-Terrestrials Took Me to Their Planet*
+Jewish voices differ.
+A brochure published jointly by Hindu and Jewish organizations says: “In the Jewish experience, there is no more devastating and hurtful symbol than the Nazi symbol.”{{ <cite id="1" text="[1]" title="The Swastika: Use and Abuse of a Sacred Symbol" /> }}
+B'nai Brith Canada, a Jewish organization, supports the distinction, and its research director Richard Robertson speaks of “the sacred Swastika and vile Nazi iconography”.{{ <cite id="37" text="[37]" title="B'nai Brith Canada, March 20, 2025" /> }}
+Kendall Kosai of the Anti-Defamation League, an American Jewish organization, recognizes the sign as a positive one throughout East Asia and adds that “for many it remains hurtful and intimidating”.{{ <cite id="36" text="[36]" title="Ramirez, USA Today" /> }}
+Greta Elbogen, a Holocaust survivor born in 1938, learned from Nakagaki to see the sign differently, and said of the fear that others have of it: “I know what other people feel, and I feel bad that they feel that way. But I refuse to.”{{ <cite id="36" text="[36]" title="Ramirez, USA Today" /> }}
+The American design writer Steven Heller, whose Jewish family lost members at Auschwitz, grants that people “for whom the swastika has spiritual import have a right to this symbol”.
+He argues against reviving it in Western culture, where he will not accept it “as anything other than an icon of evil”.{{ <cite id="38" text="[38]" title="Heller, Salon" /> }}
 
-The same book, in "Neither God nor Soul":
+The {% <wiki slug="raelism"> %}Raëlian Movement{% </wiki> %}, whose emblem contains the sign, has held a yearly “Swastika Rehabilitation Day” since about 2010.{{ <cite id="47" text="[47]" title="Walker, Talking Points Memo" /> }}
+In 2013 the director of the Anti-Defamation League, Abraham Foxman, called the symbol “so fraught with pain and so disturbing to many people — especially Jews”, and said that he saw no antisemitic intent.{{ <cite id="47" text="[47]" title="Walker, Talking Points Memo" /> }}
 
-> *"It is the same for the infinite levels of life. That is what the second part of our emblem represents. The Star of David, which is composed of two intertwined triangles, means 'as above, so below.' With the swastika, which signifies that everything is cyclic, in the middle of a six-pointed star, you have our emblem, which contains all the wisdom in the world. You can also find the two symbols together in ancient writings like the Bardo Thodol or Tibetan Book of the Dead, and in many other writings as well."*
+The two uses cannot be separated by direction alone, since the right-turning form is common to Hindu practice and to the Nazi flag.
+The Nazi version usually stands on its corner, and Hindu versions often carry dots.{{ <cite id="39" text="[39]" title="NBC News, March 25, 2022" /> }}
+The name does not settle the matter either, because German uses *Hakenkreuz* for the ancient sign as well as for the Nazi one.{{ <cite id="28" text="[28]" title="Deutsches Historisches Museum, Das Hakenkreuz" /> }}
 
-Two points: the combined emblem is framed as compressing "all the wisdom in the world" (treated in the [Raëlian Symbol of Infinity](../raelian-symbol-of-infinity/) entry); and the explicit cross-reference to the Bardo Thodol (Tibetan Book of the Dead), with "many other writings," grounds the wider cross-cultural preservation (see *Comparative observations* below).
+## Theories of origin
 
-### The 1990 modification
+**The sun.** Müller, following the numismatist Edward Thomas, took the sign for a sun wheel in motion.
+Thomas had observed that it replaces the sun on some Indian coins, and that the sun is missing from the emblems of the Jinas while the seventh bears a svastika.{{ <cite id="5" text="[5]" title="Schliemann, Ilios, pp. 346–349" /> }}
+Goblet d'Alviella supported the theory from Greek examples.
+Against it stands the large number of left-turning signs, which run opposite to the sun; he answered that direction was secondary.{{ <cite id="9" text="[9]" title="Goblet d'Alviella, The Migration of Symbols, pp. 51–69" /> }}
+The archaeologist Alexander Cunningham denied any link with the sun and read the sign as a monogram of the letters *su* and *asti*.{{ <cite id="6" text="[6]" title="Monier-Williams, svastika" /> }}
 
-The 1990 change for Western branches is documented in the *Message from the Designers* foreword:
+**The turning sky.** The American archaeologist Zelia Nuttall proposed in 1901 that the sign records the Great Bear or the Little Bear in its four positions around the pole star.{{ <cite id="40" text="[40]" title="Nuttall, Fundamental Principles" /> }}
+The antiquary H. Colley March had already seen in it the axis of the heavens.{{ <cite id="7" text="[7]" title="Wilson, The Swastika" /> }}
+Nuttall held that it could not have been adopted before about 4000 BCE, when the Great Bear came to circle the pole through {% <wiki slug="precession"> %}precession{% </wiki> %}.{{ <cite id="40" text="[40]" title="Nuttall, Fundamental Principles" /> }}
+The Samarra bowl, if its center was restored correctly, is some two thousand years older than that.
 
-> *"Already, in 1990, as a sign of their special feelings towards the people of Israel, the Elohim agreed to my suggestion to modify their original Symbol of Infinity when used by Raelian Movement branches in the West. The central swastika, which means 'well-being' in Sanskrit and also represents infinity in time, was replaced with a galaxy-shaped swirl. This change was made in an effort to help the negotiations for building the embassy of the Elohim in Israel and also out of respect for the sensitivities of the victims who suffered and died under the Nazi swastika during the Second World War."*
+**A fire drill.** Émile Burnouf derived the sign from the wooden sticks used to light the Vedic altar fire.
+Goblet d'Alviella and others found no evidence that such a device had this shape.{{ <cite id="7" text="[7]" title="Wilson, The Swastika" /> }}
 
-The passage acknowledges the Sanskrit "well-being" etymology, names the swastika's meaning as "infinity in time," and gives the modification two reasons: aiding the Israeli embassy negotiations and respecting Holocaust victims' sensitivities. It adds that in Asia the original symbol is not a problem: *"In Asia, where the swastika can be found in most Buddhist temples and where it represents infinity in time, the original symbol is not a problem."* The original form therefore continues in Asian branches; the full modification account is in the [Raëlian Symbol of Infinity](../raelian-symbol-of-infinity/) entry.
+**One origin or many.** Wilson thought that migration from the Old World to America was far more probable than independent invention, though he admitted that there was “no direct evidence”.{{ <cite id="7" text="[7]" title="Wilson, The Swastika" /> }}
+Müller held that “what was possible in one place was possible also in other places”.{{ <cite id="5" text="[5]" title="Schliemann, Ilios, pp. 346–349" /> }}
+Frank Hamilton Cushing, an ethnologist who lived among the Zuni, explained the American form from the signs for the four winds in the Southwest and Mexico.{{ <cite id="41" text="[41]" title="Cushing 1907" /> }}
 
-### Related framework material
+## In Wheel of Heaven
 
-The swastika threads through several entries: the composite [Raëlian Symbol of Infinity](../raelian-symbol-of-infinity/); the {% <wiki slug="mass-effect"> %}Mass Effect{% </wiki> %} time-scaling it partly represents; the [Cosmic Chain](../cosmic-chain/) recursive-creation cycle it figures; and the [Infinity](../infinity/) framework whose temporal dimension it encodes.
+Raël says that he saw the sign on the craft of the {% <wiki slug="elohim"> %}Elohim{% </wiki> %} in 1973, at the center of a {% <wiki slug="star-of-david"> %}Star of David{% </wiki> %}.
+{% <claim type="framework" id="woh-claim-0043"> %}In the first Message the visitor says that it “means that everything is cyclical, the high becoming low and the low becoming high”{% </claim> %} ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={288}> %}*The Book Which Tells the Truth* 3:288{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[42]" title="The Book Which Tells the Truth 3:288" /> }}
+The second Message says that it “signifies the cycle”, humanity's choice between a peaceful use of science and a return to the primitive stage ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={24}> %}*Extraterrestrials Took Me to Their Planet* 2:24{% </libref> %}; also {% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={35}> %}2:35{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[43]" title="Extraterrestrials Took Me to Their Planet 2:24" /> }}
+“Infinity in time” and “the most ancient symbol” come from an editor's caption, which is not part of the Message ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={305}> %}3:305{% </libref> %}).
 
-## The concept's content
+These passages do not mention the Nazi use.
+By its own account out of regard for the victims, and to ease its request to Israel, the Raëlian Movement replaced the sign in its Western {% <wiki slug="raelian-symbol-of-infinity"> %}emblem{% </wiki> %} in the early 1990s, and it restored the original in 2007.{{ <cite id="44" text="[44]" title="Flaherty, International Raëlian Movement" /> }}
 
-### Geometric forms
-
-**Right-facing (clockwise)**. The classical *svastika*: arms bend clockwise (upper arm to the right, right arm down, lower arm to the left, left arm up). Hindu tradition ties it to Vishnu, the day, the male principle, and the sun. The Nazi *Hakenkreuz* uses this orientation.
-
-**Left-facing (counter-clockwise)**. The *sauvastika*, the mirror image; Hindu tradition ties it to Kali, the night, the female principle, and the moon. It is common in Buddhist temple contexts.
-
-**Tilted forms**. The Nazi *Hakenkreuz* specifically used a 45-degree tilt, turning the cross into an X- rather than +-shape — one feature distinguishing it from most traditional usages.
-
-**Variant forms**. The Greek meander, the Chinese 卍 (*manji*), medallion integrations, the Navajo "whirling logs," and other regional variations. The central swastika of the original Raëlian Symbol of Infinity draws on the Asian-Buddhist form, not the Nazi one.
-
-### Semantic content and operational status
-
-{% <claim type="framework" id="woh-claim-0043"> %}Within the framework the swastika carries the cyclic-eternal principle (*"everything is cyclic, the top becoming the bottom, and the bottom in turn becoming the top"*), representing infinity's temporal dimension against the Star of David's spatial one{% </claim> %}; the "cycle" as the recurring choice between civilizational progress and regression; and, via the Sanskrit etymology the corpus explicitly accepts, "well-being." As the element Yahweh delivered at the December 13, 1973 contact, it is alliance-attributed rather than a movement creation. The original form remains in operational use in Asian Raëlian branches (Japan, South Korea, Taiwan, and others); the 1990 galaxy-spiral replaces it in the West while preserving the same cyclic-temporal meaning.
-
-## Application across the corpus
-
-The swastika recurs as an iconographic element across related entries:
-
-- [Raëlian Symbol of Infinity](../raelian-symbol-of-infinity/) — the composite emblem it centers, where it represents the temporal dimension
-- [Infinity](../infinity/) — the broader framework whose temporal dimension it encodes, complementing the Star of David's spatial one
-- [Mass Effect](../mass-effect/) — the time-scaling content its cyclic-temporal meaning connects to
-- [Cosmic Chain](../cosmic-chain/) — the recursive-creation cycle its cyclic-recursive content figures
-- [Cosmic Competition](../cosmic-competition/) — the evaluation-and-inheritance process its progress-vs-regression content connects to
-- [Raëlism](../raelism/) — the movement whose institutional emblem it is
-
-## Distinguishing from adjacent concepts
-
-**vs. the Raëlian Symbol of Infinity**. The Symbol of Infinity is the composite emblem — the Star of David plus a central element (swastika in the original, galaxy-spiral in the modified Western form). The swastika is that central component, not the whole.
-
-**vs. the Star of David**. The [Star of David](../star-of-david/) is the emblem's other component, encoding the spatial dimension where the swastika encodes the temporal; the two are complementary.
-
-**vs. the Nazi Hakenkreuz**. The *Hakenkreuz* is the tilted-clockwise form used as the NSDAP and German-state symbol from 1920-1945 — one twelve-year appropriation, set against at least 12,000 years of pre-Nazi religious use and continuing non-Western use. The framework registers the appropriation's reality without conflating it with the broader symbol.
-
-**vs. the sun-cross category**. The broader sun-cross category also includes non-swastika forms (the Celtic cross, circle-cross and radiating-cross variants); the swastika is the subset defined by bent arms.
-
-## Modern reinterpretations
-
-### The nineteenth-century "Aryan" appropriation
-
-Late-nineteenth-century European scholarship set up the conditions for the Nazi appropriation.
-
-**Friedrich Max Müller** (1823-1900), whose *Lectures on the Science of Language* (1861-1864) framed the era's understanding of Indo-European links, popularized the term **"Aryan"** (from Sanskrit *ārya*, originally a self-designation of the Indo-Iranian-language-speaking peoples). The term was increasingly conflated with racial-political identity, with grave later consequences; Müller himself, in his later work, explicitly cautioned against conflating linguistic and racial categories, but the conflation continued.
-
-**Heinrich Schliemann** (1822-1890) found many swastika artifacts at Troy in the 1870s; his *Trojanische Alterthümer* (1875) popularized the symbol in European archaeology, and his identification of it as "Aryan" fed the later nationalist appropriation.
-
-**The Theosophical Society** (founded 1875 by Helena Blavatsky and Henry Steel Olcott) placed the swastika in its seal alongside the Star of David, the Ouroboros, the Ankh, and the Aum. Blavatsky's *The Secret Doctrine* (1888) read the swastika as "the continual motion and revolution of the invisible Kosmos of Forces… the rotation in the cycles of Time of the world's axes," adding that "the cross is equivalent to the circle of the year" — a reading the corpus files as reception history, but one that anticipates almost exactly the cyclic-time content the framework reads in the symbol.
-
-Together with European nationalist-romantic currents (in Germany, Austria, and Scandinavia), these channels carried the swastika into early-twentieth-century politics.
-
-### The Nazi appropriation (1920-1945)
-
-**Adolf Hitler**, in *Mein Kampf* (1925), describes the NSDAP symbol: the tilted-clockwise *Hakenkreuz* (rotated 45 degrees), black on a white circle within a red field. Adopted as the party symbol in 1920, it became, after the 1933 accession, the symbol of the German state — on the national flag (1935-1945), military uniforms, government buildings, and official documents. Its Nazi-era uses ran from the NSDAP party flag and national flag through Wehrmacht and SS iconography (with variations including the SS-runes), the Hitler Youth, propaganda materials, and concentration-camp contexts. Twelve years of state use bound the symbol to the regime's actions — the Holocaust and the systematic violence against Jews, Roma, disabled persons, political opponents, and other targeted groups.
-
-### Post-1945 legal frameworks
-
-Post-Holocaust law restricts the symbol's display. In Germany, **Strafgesetzbuch §86** ("Dissemination of propaganda materials of unconstitutional and terrorist organizations") and **§86a** ("Use of symbols of unconstitutional and terrorist organizations") prohibit Nazi symbols including the *Hakenkreuz*, with exceptions for educational, scholarly, journalistic, and counter-propaganda use. Austria's *Verbotsgesetz 1947* does likewise, and France, Hungary, the Czech Republic, Slovakia, Poland, and other jurisdictions have their own provisions. These frameworks generally distinguish the Nazi *Hakenkreuz* from the broader swastika, exempting religious and educational contexts. In North America, the US First Amendment and Canadian religious-freedom protections preserve display rights, though reception remains largely negative absent legal prohibition.
-
-### Post-1945 reclamation efforts
-
-Efforts to separate the pre-Nazi religious usage from the Nazi appropriation include public-education campaigns, formal statements from Hindu and Buddhist organizations, and legal-political engagement by diaspora communities. **The World Hindu Council (Vishva Hindu Parishad)** has pressed the case across the period. **Mukti Jain Campion's** BBC documentary *The Swastika: A Symbol Beyond Redemption?* (2014) became a prominent articulation of the reclamation discourse, alongside book-length treatments — **Steven Heller's** *The Swastika: Symbol Beyond Redemption?* (Allworth Press, 2000) and **Malcolm Quinn's** *The Swastika: Constructing the Symbol* (Routledge, 1994). The situation stays split: the pre-Nazi content thrives in Hindu-Buddhist-Jain diaspora communities, while Western reception remains shaped by the Nazi legacy.
-
-### The 1990 Raëlian modification in context
-
-The framework's response sits within this history. In 1990, at Raël's suggestion, the Elohim authorized replacing the central swastika with a galaxy-shaped spiral in Western branches — for two reasons, aiding the Israeli embassy negotiations and respecting Holocaust victims' sensitivities — while preserving the original form in Asian branches. The corpus positions its treatment as aligned with mainstream archaeology and comparative religion at the historical level, distinct from the "Aryan" and Nazi appropriations, respectful of Holocaust sensitivities through the modification, and aligned with reclamation efforts through its explicit acknowledgment of the Sanskrit "well-being" etymology.
-
-## Comparative observations
-
-The swastika's presence across nearly all major traditions warrants comparative attention.
-
-### Hindu svastika
-
-The Hindu tradition supplies the etymology and much of the symbol's religious foundation. The Sanskrit *svastika* (सुस्तिक), from *sv-* (good, well) and *asti* (to be) plus *-ka*, means "well-being," "good fortune," "auspiciousness." The symbol predates the Vedic period: it appears in Indus Valley artifacts (c. 3,300-1,300 BCE) at Harappa, Mohenjo-daro, and other sites, suggesting depth beyond the Indo-Aryan migration. Vedic and post-Vedic texts carry it as a principal auspicious sign, and classical Hindu practice uses it widely — temple architecture, household markings, Diwali rangoli, weddings, and Vishnu iconography. Hindu tradition distinguishes the right-facing *svastika* (Vishnu, day, male principle) from the left-facing *sauvastika* (Kali, night, female principle), and the symbol remains in extensive contemporary use, untouched by the Western complications.
-
-### Buddhist usage
-
-Buddhist tradition offers one of the fullest articulations. The swastika appears on the **Buddhapada** (Buddha's footprint), typically at the heel or center. The Chinese Buddhist **卍 (*manji*)** is both symbol and written character, carrying "ten thousand years," "infinity," "eternity" (encoded as Unicode U+5350 for left-facing 卐 and U+534D for right-facing 卍). Japanese Buddhism uses both forms, and Japanese maps mark temples with the symbol; a 2016 government proposal to drop it from maps for visitors to the 2020 Tokyo Olympics was withdrawn after domestic opposition citing its religious meaning. Tibetan tradition uses it as *g.yung-drung* (གཡུང་དྲུང་, "eternal"), and the Bardo Thodol (Tibetan Book of the Dead, eighth century, Padmasambhava and Yeshe Tsogyal) — which the source cross-references — carries it. The post-1945 Asian context preserves this usage without the Western complications, and the symbol still appears in nearly all Buddhist temples.
-
-### Jain ashtamangala usage
-
-In Jain tradition the swastika is one of the eight auspicious symbols (*ashtamangala*), alongside the *Shrivatsa*, *Nandavarta*, *Vardhmanaka*, *Bhadrasana*, *Kalasha*, *Minayugma*, and *Darpana*. It represents the seventh Tirthankara, **Suparshva**, and its four arms figure the four states of existence in Jain cosmology — heavenly beings (*deva*), humans (*manushya*), animals (*tiryancha*), and hellish beings (*naraka*) — mapping the symbol's rotation onto the rebirth cycle. Jains draw it in rice at the start of ceremonies.
-
-### Pre-Nazi European traditions
-
-**Mezin culture (Ukraine, c. 10,000 BCE)**. A carved-mammoth-ivory bracelet from the Mezin site preserves the earliest claimed swastika. The reading is contested — the pattern is a continuous diagonal meander only resembling linked swastikas, and its Paleolithic dating is broad — so the safer statement is the one the United States Holocaust Memorial Museum uses: the motif appears across Eurasia *"as early as 7,000 years ago, perhaps representing the movement of the sun through the sky,"* and remains auspicious in Hinduism, Buddhism, and Jainism to the present.
-
-**Cucuteni-Trypillian culture (Ukraine-Romania-Moldova, c. 5,000-3,000 BCE)** and **Vinča culture (Serbia, c. 5,500-4,500 BCE)** preserve swastika usage on pottery and ritual objects. **Greek geometric pottery** (c. 900-700 BCE) features it heavily, giving the Greek *gammadion* (four gammas). **Etruscan** (c. 800-100 BCE) and **Roman** usage follows. Various **Celtic, Germanic, Slavic, and Baltic** traditions carry it — Germanic with Thor's-hammer associations in some readings, Latvian as *ugunskrusts* (fire-cross) and *pērkonkrusts* (thunder-cross), tied to the thunder-god Pērkons (parallel to the Indo-European thunder-god tradition). Together these register substantial pre-Nazi European usage across distinct cultures.
-
-### Native American and indigenous variants
-
-The **Navajo** used the swastika as a sacred symbol in the *whirling logs* tradition, including in healing sand-paintings. In 1940, in response to the Nazi appropriation, the Navajo Nation formally renounced it: *"Because the above ornament which has been a symbol of friendship among our forefathers for many centuries has been desecrated recently by another nation of peoples, therefore, it is resolved that henceforth from this date on and forever more our tribes renounce the use of the emblem commonly known today as the swastika..."* The **Hopi** used both forms in ceremony, and other Native American traditions preserve parallel usage.
-
-### Mesopotamian, Mediterranean, and Egyptian usage
-
-Various Mesopotamian traditions carry the swastika across long spans, as do the ancient Mediterranean cultures treated above (Greek, Etruscan, Roman). Ancient Egypt used it only marginally, working mostly through other symbolic frameworks.
-
-### The convergence
-
-The swastika's global reach — across nearly all major traditions, with 12,000+ years of archaeological depth and recurring meanings (auspiciousness, cyclic cosmic time, well-being, protection) — is well documented. A simple rotational form recurs easily, and independent invention plus cultural diffusion is the default explanation for its spread; the corpus carries that explanation and does not treat the distribution as evidence for the canon's reading. What the canon adds is a meaning, not a proof: Yahweh's statement that *"we can find the swastika in our symbol, as in numerous ancient writings, which signifies 'the cycle'."*
-
-The Nazi appropriation (1920–1945) made the swastika the emblem of a regime that waged genocidal war and carried out the Holocaust. That history is now the reception context any use of the symbol carries, in the West above all, and the 1990 modification of the Raëlian emblem is a response to it.
-
-## See also
-
-- [Raëlian Symbol of Infinity](../raelian-symbol-of-infinity/)
-- [Star of David](../star-of-david/)
-- [Infinity](../infinity/)
-- [Mass Effect](../mass-effect/)
-- [Fractal Cosmology](../fractal-cosmology/)
-- [Cosmic Chain](../cosmic-chain/)
-- [Cosmic Competition](../cosmic-competition/)
-- [Doubled Signature](../doubled-signature/)
-- [Four Levels](../four-levels/)
-- [Elohim](../elohim/)
-- [Yahweh](../yahweh/)
-- [The Alliance](../the-alliance/)
-- [Raël](../rael/)
-- [Raëlism](../raelism/)
-- [Council of the Eternals](../council-of-the-eternals/)
-- [Tree of Life](../tree-of-life/)
-
-## References
-
-Vorilhon, Claude (Raël). *The Book Which Tells the Truth* (1974); collected in *Message from the Designers*. The "Watching Over the Chosen People" content includes the principal initial Yahweh passage establishing the swastika's specific Raëlian-framework semantic content.
-
-Vorilhon, Claude (Raël). *Extra-Terrestrials Took Me to Their Planet* (1975); collected in *Message from the Designers*. The "Buddhism" section includes the "the cycle" passage; the "Neither God nor Soul" section includes the Bardo Thodol cross-reference and the "all the wisdom in the world" framing.
-
-Vorilhon, Claude (Raël). *Message from the Designers*. Tagman Press, 2005. The foreword includes the principal documentation of the 1990 modification.
-
-Sendy, Jean. *Ces dieux qui firent le ciel et la terre*. Robert Laffont, 1969.
-
-Sendy, Jean. *L'ère du Verseau*. Robert Laffont, 1970.
-
-Wilson, Thomas. *The Swastika: The Earliest Known Symbol, and Its Migrations; with Observations on the Migration of Certain Industries in Prehistoric Times*. Smithsonian Institution Annual Report, 1894.
-
-Müller, Friedrich Max. *Lectures on the Science of Language*. Longmans, Green, and Co., 1861-1864.
-
-Schliemann, Heinrich. *Trojanische Alterthümer*. Brockhaus, 1875.
-
-Blavatsky, Helena Petrovna. *The Secret Doctrine*. Theosophical Publishing Company, 1888.
-
-Hitler, Adolf. *Mein Kampf*. Eher Verlag, 1925-1926.
-
-Quinn, Malcolm. *The Swastika: Constructing the Symbol*. Routledge, 1994.
-
-Heller, Steven. *The Swastika: Symbol Beyond Redemption?*. Allworth Press, 2000.
-
-Campion, Mukti Jain. *The Swastika: A Symbol Beyond Redemption?*. BBC, 2014.
-
-Loewen, James W. *Sundown Towns: A Hidden Dimension of American Racism*. The New Press, 2005.
-
-Strzygowski, Josef. *Origin of Christian Church Art*. Clarendon Press, 1923.
-
-Gimbutas, Marija. *The Goddesses and Gods of Old Europe*. Thames and Hudson, 1974.
-
-Gimbutas, Marija. *The Civilization of the Goddess*. Harper San Francisco, 1991.
-
-Sergent, Bernard. *Genèse de l'Inde*. Payot, 1997.
-
-Doniger, Wendy. *Hindu Myths: A Sourcebook*. Penguin Classics, 1975.
-
-Doniger, Wendy. *The Hindus: An Alternative History*. Penguin Press, 2009.
-
-Williams, Paul. *Mahāyāna Buddhism: The Doctrinal Foundations*. Routledge, 2nd ed., 2008.
-
-Buswell, Robert E., Jr., and Donald S. Lopez Jr. *The Princeton Dictionary of Buddhism*. Princeton University Press, 2014.
-
-Dundas, Paul. *The Jains*. Routledge, 2nd ed., 2002.
-
-Padmasambhava and Karma Lingpa. *The Tibetan Book of the Dead: The Great Liberation by Hearing in the Intermediate States*. Trans. Gyurme Dorje. Penguin, 2005.
-
-Campbell, Joseph. *The Hero with a Thousand Faces*. Pantheon, 1949.
-
-Campbell, Joseph. *The Masks of God*. 4 vols. Viking, 1959-1968.
-
-Eliade, Mircea. *Patterns in Comparative Religion*. Sheed & Ward, 1958.
-
-Beckwith, Christopher I. *Empires of the Silk Road: A History of Central Eurasia from the Bronze Age to the Present*. Princeton University Press, 2009.
-
-Anthony, David W. *The Horse, the Wheel, and Language: How Bronze-Age Riders from the Eurasian Steppes Shaped the Modern World*. Princeton University Press, 2007.
-
-Mallory, J. P. *In Search of the Indo-Europeans: Language, Archaeology and Myth*. Thames and Hudson, 1989.
-
-International Raëlian Movement. <https://www.rael.org>
-
-"Swastika." *Encyclopaedia Britannica*. <https://www.britannica.com/topic/swastika>
-
-"Swastika." *Wikipedia*. <https://en.wikipedia.org/wiki/Swastika>
-
-"Hakenkreuz." *Encyclopaedia Britannica*. <https://www.britannica.com/topic/Hakenkreuz>
-
-"Strafgesetzbuch §86a." German Criminal Code, Federal Republic of Germany.
+The Timeline adds that the sign carries a cyclic meaning in Asia to this day, as in the Buddhist reading above.
