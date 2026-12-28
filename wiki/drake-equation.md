@@ -183,7 +183,7 @@ Only a small part of the possible signals has been looked for: a study of 2018 c
 ## In Wheel of Heaven
 
 Two passages dictated to Raël touch on the last terms of the equation.
-In the first, {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %} mentions the radio searches: “Certain researchers want to contact us by radio”, but the {% <wiki slug="elohim"> %}Elohim{% </wiki> %} do not answer, so that their planet cannot be located, and they use waves that instruments on Earth cannot perceive ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={57}> %}*The Book Which Tells the Truth* 5:57{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[25]" title="The Book Which Tells the Truth 5:57" /> }}
+In the first, the visitor from the Elohim mentions the radio searches: “Certain researchers want to contact us by radio”, but the {% <wiki slug="elohim"> %}Elohim{% </wiki> %} do not answer, so that their planet cannot be located, and they use waves that instruments on Earth cannot perceive ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={57}> %}*The Book Which Tells the Truth* 5:57{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[25]" title="The Book Which Tells the Truth 5:57" /> }}
 On this account a civilization can exist, know of us and still not be counted in N.
 
 The second concerns L.
