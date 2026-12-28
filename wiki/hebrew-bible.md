@@ -1,459 +1,321 @@
 +++
 title = "Hebrew Bible"
 slug = "hebrew-bible"
-description = "The Hebrew Bible (Hebrew: תָּנָ״ךְ, *Tanakh*) is the twenty-four-book Hebrew-language scriptural corpus — Torah, Nevi'im, and Ketuvim — composed across roughly twelve centuries and preserved through the Masoretic tradition. In the Wheel of Heaven framework it is the primary source the corpus reads: not religious myth but a historical record of the Elohim's interventions, kept most closely by the Eden lineage whose descendants produced the text. The framework's reading turns on the original Hebrew — the plural *Elohim*, the *malakhim* as messengers, the *nachash* of the Lucifer faction — behind the singular 'God' of the later translation tradition."
+description = "The Hebrew Bible, or Tanakh, is the collection of 24 books sacred to Judaism: its contents, composition, canon, manuscripts and place in the Christian Bible."
 template = "wiki-page.html"
 toc = true
 
 [extra]
-seo_description = "The Hebrew Bible and its textual tradition, with an introduction to how Wheel of Heaven reads its accounts of the Elohim alongside the Raëlian account."
 same_as = ["https://www.wikidata.org/wiki/Q83367", "https://en.wikipedia.org/wiki/Tanakh", "https://www.britannica.com/topic/Tanakh", "https://viaf.org/viaf/8394148997616159870005"]
 category = "Texts & Sources"
-editorial_pass = "2026-07"
 entry_type = "text"
-claim_type = "framework"
+claim_type = "direct"
+timeline = ["multi-age"]
 core_claim_ids = ["woh-claim-0053", "woh-claim-0076"]
 core_versions = { woh-claim-0053 = "0.1.0", woh-claim-0076 = "0.1.2" }
-alternative_names = ["Tanakh (Hebrew: תָּנָ״ךְ)", "the Hebrew Scriptures", "the Jewish Bible", "Mikra (Hebrew: מִקְרָא, 'reading')", "the Old Testament (Christian-tradition designation)", "the Hebrew Old Testament", "the canonical Hebrew Scriptures"]
-timeline = ["multi-age"]
-
+editorial_pass = "2026-12"
+summary = "The Hebrew Bible, or Tanakh, is the collection of twenty-four books that Judaism holds sacred, written in Hebrew with some passages in Aramaic. The same writings, counted and arranged differently, form the Old Testament of the Christian Bible. They were written, revised and collected over many centuries, and the list of books was settled in all but its details by the end of the first century CE."
+alternative_names = ["Tanakh", "Mikra", "Hebrew Scriptures"]
 see_also = [
-    { title = "Bible", path = "/wiki/bible/", description = "The broader textual tradition within which the Hebrew Bible sits." },
-    { title = "Genesis", path = "/wiki/genesis/", description = "The principal primeval-history book engaged across the framework." },
-    { title = "Elohim", path = "/wiki/elohim/", description = "The Hebrew designation read as the alliance civilisation, central to the corpus's interpretive frame." },
-    { title = "Yahweh", path = "/wiki/yahweh/", description = "The Tetragrammaton, read as a specific Eloha individual rather than supernatural deity." },
-    { title = "Eden", path = "/wiki/eden/", description = "The originary alliance laboratory; textual anchor of the framework's Hebrew Bible reading." },
-    { title = "Great Flood", path = "/wiki/great-flood/", description = "The Age-of-Gemini event central to the Hebrew Bible's primeval history." },
-    { title = "Moses", path = "/wiki/moses/", description = "The principal post-flood prophet whose mission produced the Torah corpus." },
-    { title = "Abraham", path = "/wiki/abraham/", description = "The patriarchal-period reconstruction figure central to the Hebrew Bible narrative." },
-    { title = "Doubled Signature", path = "/wiki/doubled-signature/", description = "The corpus principle by which the Hebrew text preserves an underlying historical reality." },
-    { title = "Reference Corpus of the Raëlian Canon", path = "/wiki/reference-corpus-of-the-raelian-canon/", description = "The Raëlian source corpus that serves as the canonical reading lens." },
-    { title = "The Archdeacon and the Dragon", path = "/articles/the-archdeacon-and-the-dragon/", description = "The redaction / monotheizing-edit thread the article develops, from Hezekiah to Ezra." },
-    { title = "The Mill That Grinds the Ages", path = "/articles/the-mill-that-grinds-the-ages/", description = "The Mazzaroth of Job 38 and the mazzalot of 2 Kings 23 read as the Hebrew line's own zodiacal vocabulary." },
-    { title = "Mazzaroth", path = "/wiki/mazzaroth/", description = "The dedicated entry on the Job 38 hapax and the 2 Kings mazzalot." },
+    { title = "Genesis", path = "/wiki/genesis/", description = "The first book of the Torah, from the creation to the death of Joseph." },
+    { title = "Masoretic Text", path = "/wiki/masoretic-text/", description = "The Hebrew text of the medieval codices, with its vowel signs and notes." },
+    { title = "Dead Sea Scrolls", path = "/wiki/dead-sea-scrolls/", description = "The oldest surviving copies of the biblical books." },
+    { title = "Septuagint", path = "/wiki/septuagint/", description = "The ancient Greek translation, the Old Testament of the early Church." },
+    { title = "Moses", path = "/wiki/moses/", description = "The prophet to whom tradition ascribes the Torah." },
+    { title = "Book of Jubilees", path = "/wiki/book-of-jubilees/", description = "A Jewish work that stayed outside the Hebrew canon and entered the Ethiopian one." },
+    { title = "Reference corpus of the Raëlian canon", path = "/wiki/reference-corpus-of-the-raelian-canon/", description = "The biblical books and other texts that the Raëlian books quote." },
 ]
-
-footnotes = [
-    { content = "The Hebrew name *Tanakh* (תָּנָ״ךְ) is an acronym formed from the initial letters of the three canonical sections: Torah (תּוֹרָה, 'Instruction'), Nevi'im (נְבִיאִים, 'Prophets'), and Ketuvim (כְּתוּבִים, 'Writings'). The acronym is a medieval Jewish formation; the corpus was earlier known by other names — *Mikra* (מִקְרָא, 'reading' or 'what is read'), *Kitvei ha-Kodesh* (כִּתְבֵי הַקֹּדֶשׁ, 'Holy Writings'), or simply *ha-Sefarim* (הַסְּפָרִים, 'the Books'). The Christian name 'Old Testament' is a reception the corpus avoids in favour of *Tanakh* / *Hebrew Bible*, since 'Old' presupposes the supersessionist theology the corpus does not endorse." },
-    { content = "The Documentary Hypothesis (J, E, D, P) — formulated principally by Julius Wellhausen in *Prolegomena zur Geschichte Israels* (1878) — remains the mainstream historical-critical framework for Pentateuchal composition despite much subsequent refinement. Richard Friedman's *Who Wrote the Bible?* (1987) and *The Bible with Sources Revealed* (2003) provide accessible contemporary articulations. The framework does not reject the documentary hypothesis; it operates orthogonally to it, reading the preserved text as a record of actual events regardless of which source layer preserved a given passage. The J/E/D/P distinctions remain useful for textual criticism but do not determine the framework's interpretive position." },
-    { content = "The corpus's position on textual privilege — treating the Hebrew Bible as the most accurate of the surviving ancient records of the Elohim civilization's work on Earth — is grounded in the Raëlian source material's account of the people of Israel as the humans made by the Israel team and, through the unions of the sons of Elohim with the daughters of men, the creators' 'direct descendants' (the canon makes no genetic claim). The privilege is therefore one of lineage rather than theology: the text's accuracy derives from the continuous tradition of the lineage that encountered the alliance most closely, not from any inherent doctrinal authority. The parallel ancient Near Eastern texts (Atra-ḫasīs, Gilgamesh, the Sumerian flood-and-creation corpus) preserve fragmentary memory of the same underlying events, but through lineages whose post-Flood transmission decayed faster than the Hebrew one." },
-    { content = "The four Christian-tradition translation moves that obscure the Hebrew content — *Elohim* → 'God' (singular), *taninim* → 'whales' (rather than 'great reptiles/dragons'), *malakhim* → 'angels' (supernatural overlay rather than 'messengers'/'envoys'), *nachash* → 'serpent' (a mere reptile rather than the operational designation for the Lucifer-faction agent) — result not from deliberate deception but from post-Septuagint theological assimilation across more than two millennia of reading. Biglino's strict-translational method (*The Naked Bible*, 2022) reverses these moves and reads the Hebrew word-for-word, accepting the resulting concrete content rather than allegorising it into theological abstraction. The corpus adopts Biglino's method while applying its own interpretive overlay to the recovered Hebrew." },
-    { content = "The textual-witness landscape — Masoretic Text (the Tiberian vocalised text, principally the Aleppo Codex c. 930 CE and Leningrad Codex 1008 CE), Dead Sea Scrolls (the 2nd-century-BCE through 1st-century-CE manuscript evidence from Qumran and adjacent sites), Septuagint (the 3rd–2nd-century-BCE Greek translation), and Samaritan Pentateuch (the Samaritan-tradition recension of the Torah) — shows variation in detail (orthography, word order, occasional verse-level variants) but broad structural unity across the text. Tov's *Textual Criticism of the Hebrew Bible* (3rd ed. 2012) is the standard synthesis. The framework's reading does not depend on any specific variant; the preserved content is robust across the surviving witnesses." },
-    { content = "The Dead Sea Scrolls discoveries (1947–1956) provided first-millennium-BCE manuscript evidence confirming the stability of the Hebrew Bible's transmission across more than a millennium. The Great Isaiah Scroll (1QIsaᵃ, c. 125 BCE) matches the Masoretic Isaiah closely across more than 1,000 years of copying. For the framework's reading the implication is that the text was largely fixed by the late Second Temple period and transmitted with high fidelity thereafter. VanderKam & Flint, *The Meaning of the Dead Sea Scrolls* (2002), is the standard accessible treatment." },
+references = [
+    { id = "tanakh", locator = "passages as linked", note = "Read in the English editions of the library, mostly the American Standard Version of 1901." },
+    { title = "A Short Introduction to the Hebrew Bible, third edition", author = "John J. Collins", date = "2018", locator = "pp. 1–13, 33–42, 117–118, 255, 287, 361–369, 389–391", url = "https://www.jstor.org/stable/j.ctt1w6tb3r", note = "The pages cited were read in a course copy." },
+    { title = "Biblical Literature: Hebrew Scriptures, in Encyclopedia of Religion", author = "Nahum M. Sarna", date = "1987", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/biblical-literature-hebrew-scriptures", note = "Read directly in the online reprint." },
+    { title = "How was the Canon formed?, The Expository Times 133/9", author = "Timothy H. Lim", date = "2022", locator = "pp. 357–369", url = "https://doi.org/10.1177/00145246221088365", note = "Read in the open-access version, whose own page numbers (1–13) are cited." },
+    { title = "The Christian Question in Jamnia Academy at the End of the 1st Century AD?, Verbum Vitae 41/2", author = "Mariusz Rosik", date = "2023", locator = "pp. 293–295", url = "https://dlibra.kul.pl//Content/69107/document-145.pdf", note = "Read in the open-access version. Quotes Mishnah Yadayim 3:5 and cites Jack P. Lewis, What Do We Mean by Jabneh? (1964), which was not opened." },
+    { title = "Genesis, Exodus, and the Composition of the Torah, TheTorah.com", author = "Konrad Schmid", date = "2021", url = "https://www.thetorah.com/article/genesis-exodus-and-the-composition-of-the-torah", note = "Read directly." },
+    { title = "Pentateuch, Linguistic Layers in the, in Encyclopedia of Hebrew Language and Linguistics, volume 3", author = "Gary A. Rendsburg", date = "2013", locator = "pp. 60–63", url = "https://jewishstudies.rutgers.edu/images/documents/faculty/Rendsburg/ehll-pentateuch-linguistic-layers.pdf", note = "Read directly." },
+    { title = "Diachronic Diversity in Classical Biblical Hebrew", author = "Aaron D. Hornkohl", date = "2024", locator = "pp. 1–2, 12–14, 19–20, 203–207", url = "https://doi.org/10.11647/OBP.0433", note = "The pages cited were read in the open-access version. The studies of Avi Hurvitz and of Ian Young, Robert Rezetko and Martin Ehrensvärd are cited through it." },
+    { title = "The Current Discussion on the so-called Deuteronomistic History, Humanities: Christianity and Culture 46", author = "Thomas C. Römer", date = "2015", locator = "pp. 43–56", url = "https://icu.repo.nii.ac.jp/record/4035/files/04-R%C3%B6mer.pdf", note = "Read directly. The text of a lecture given in Tokyo in 2014." },
+    { title = "How Old Is the Song of Deborah?, Bible Odyssey", author = "Serge Frolov", date = "2014", url = "https://www.bibleodyssey.org/people/related-articles/how-old-is-the-song-of-deborah", note = "Read directly." },
+    { title = "The Quest for the Historical Israel: Debating Archaeology and the History of Early Israel", author = "Israel Finkelstein and Amihai Mazar, ed. Brian B. Schmidt", date = "2007", locator = "pp. 14, 29–30", url = "https://www.sbl-site.org/wp-content/uploads/2024/12/FinkelsteinMazar.pdf", note = "Read in the open-access version." },
+    { title = "Understanding the Text of the Bible 65 Years after the Discovery of the Dead Sea Scrolls, Open Theology 1", author = "Emanuel Tov", date = "2014", locator = "pp. 89–96", url = "https://doi.org/10.2478/opth-2014-0007", note = "Read directly. Open access." },
+    { title = "The Tiberian Pronunciation Tradition of Biblical Hebrew, volume I", author = "Geoffrey Khan", date = "2020", locator = "pp. 6–10, 14–15, 25–27", url = "https://doi.org/10.11647/OBP.0163", note = "The pages cited were read in the open-access version." },
+    { title = "The Samaritan Pentateuch: An English Translation with a Parallel Annotated Hebrew Text", author = "Moshe Florentin and Abraham Tal", date = "2024", locator = "pp. 1–14", url = "https://doi.org/10.11647/OBP.0415", note = "The pages of the introduction cited were read in the open-access version." },
+    { title = "Silver Scroll Amulets from Ketef Hinnom, c. 600 BCE", author = "Center for Online Judaic Studies", url = "https://cojs.org/silver_scroll_amulets_from_ketef_hinnom-_c-_600_bce/", note = "Read directly." },
+    { title = "Biblia Hebraica Stuttgartensia (BHS)", author = "German Bible Society", url = "https://www.die-bibel.de/en/biblia-hebraica-stuttgartensia", note = "The publisher's description of the edition, read directly." },
+    { title = "Babylonian Talmud, Bava Batra 14b–15a", url = "https://www.come-and-hear.com/bababathra/bababathra_14.html", note = "Read directly in the Soncino translation." },
+    { title = "Against Apion, in The Works of Flavius Josephus", author = "Flavius Josephus, translated by William Whiston", date = "1737", locator = "1.38–41", url = "https://www.gutenberg.org/ebooks/2849", note = "Read directly." },
+    { title = "The Wisdom of Jesus the Son of Sirach, prologue", date = "1611", url = "https://en.wikisource.org/wiki/Bible_(King_James)/Wisdom_of_Sirach", note = "Read directly in the King James Version." },
+    { title = "Theologico-Political Treatise, chapter 8", author = "Baruch Spinoza", date = "1670", url = "https://www.gutenberg.org/ebooks/990", note = "Read directly in a public-domain English translation." },
+    { title = "Festal Letter 39", author = "Athanasius of Alexandria", date = "367", locator = "sections 4–7", url = "https://www.newadvent.org/fathers/2806039.htm", note = "Read directly in English translation." },
+    { title = "The Bible: The Canonical Books", author = "Ethiopian Orthodox Tewahedo Church", url = "https://www.ethiopianorthodox.org/english/canonical/books.html", note = "The church's own list, read directly." },
+    { id = "the-qur-an", locator = "4:163; 5:44", note = "Read in the Arabic text of the library." },
+    { id = "the-book-which-tells-the-truth", locator = "2:2–5, 2:43; chapter 3; 5:25", note = "The first Raëlian book, with its commentary on passages of the Bible." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "2:124", note = "From the second dictated Message." },
+    { id = "tov-textual-criticism", note = "The standard handbook on the subject. Not read for this page." },
+    { title = "The Aleppo Codex", author = "Ben-Zvi Institute, Jerusalem", url = "https://ybz.org.il/research-en/databases/the-aleppo-codex/", note = "Read directly. Counts 294 surviving leaves of a probable 487." },
+    { title = "Genesis' Two Creation Accounts Compiled and Interpreted as One, TheTorah.com", author = "Konrad Schmid", date = "2023", locator = "note 9", url = "https://www.thetorah.com/article/genesis-two-creation-accounts-compiled-and-interpreted-as-one", note = "Read directly." },
+    { title = "The Sequence of the Hagiographa (Part 1), Our Beans", date = "2012", url = "https://sanctushieronymus.blogspot.com/2012/04/sequence-of-hagiographa-part-1.html", note = "Read directly. Reports the lists of manuscripts in Roger T. Beckwith, The Old Testament Canon of the New Testament Church, pp. 450–464, which was not opened." },
 ]
-
-[[extra.references]]
-id = "tanakh"
-note = "Canonical Jewish-tradition framing of the Hebrew Bible."
-
-[[extra.references]]
-id = "sefaria"
-note = "Primary digital access point for Hebrew Bible texts and related Jewish source traditions."
-
-[[extra.references]]
-id = "genesis"
-note = "Principal primeval-history text engaged across the Wheel of Heaven framework."
-
-[[extra.references]]
-id = "the-book-which-tells-the-truth"
-note = "Foundational Raelian source for the framework's reading of Hebrew Bible creation material."
-
-[[extra.references]]
-id = "those-gods-who-made-heaven-and-earth"
-note = "Jean Sendy's source-textual antecedent for the corpus's extraterrestrial reading."
-
-[[extra.references]]
-id = "the-naked-bible"
-note = "Mauro Biglino and Giorgio Cattaneo's strict-translational alternative-history reading."
-
-[[extra.references]]
-id = "escaping-from-eden"
-note = "Paul Anthony Wallis's Genesis-focused comparative reading."
-
-[[extra.references]]
-id = "intelligent-design-message-from-the-designers"
-note = "Collected canonical edition of the three Raëlian source-material books."
-
-[[extra.references]]
-id = "lets-welcome-the-extraterrestrials"
-note = "Vorilhon (Raël, 1979); broader Council political-institutional framework engaged across the Hebrew Bible reading."
-
-[[extra.references]]
-id = "sendy-ces-dieux"
-note = "Sendy (1969); foundational French articulation of the Hebrew-Bible-as-extraterrestrial-record framework."
-
-[[extra.references]]
-id = "sendy-ere-du-verseau"
-note = "Sendy (1970); the Aquarian-age inheritance threshold framework engaging Hebrew Bible eschatology."
-
-[[extra.references]]
-id = "sendy-cahiers-moise"
-note = "Sendy (1974); the Mosaic-period framework with detailed Pentateuchal exegesis."
-
-[[extra.references]]
-id = "biglino-il-libro"
-note = "Biglino (2010); first principal articulation of the strict-literal Hebrew Bible reading."
-
-[[extra.references]]
-id = "biglino-bibbia-non-parla"
-note = "Biglino (2015); articulation of the argument that mainstream translation obscures the Hebrew Bible's original content."
-
-[[extra.references]]
-id = "wallis-eden-conspiracy"
-note = "Wallis (2024); contemporary engagement with the Genesis primeval history as historical record."
-
-[[extra.references]]
-id = "wellhausen-prolegomena"
-note = "Wellhausen (1878); the foundational articulation of the documentary hypothesis (J, E, D, P sources)."
-
-[[extra.references]]
-id = "friedman-who-wrote-bible"
-note = "Friedman (1987); the principal accessible articulation of the documentary hypothesis for general readers."
-
-[[extra.references]]
-id = "friedman-bible-sources-revealed"
-note = "Friedman (2003); source-tagged presentation of the Pentateuch text."
-
-[[extra.references]]
-id = "alter-art-biblical-narrative"
-note = "Alter (1981); the principal articulation of the literary-critical reading of biblical narrative."
-
-[[extra.references]]
-id = "alter-hebrew-bible"
-note = "Alter (2018); three-volume English translation of the Hebrew Bible with extensive scholarly commentary."
-
-[[extra.references]]
-id = "westermann-genesis-1-11"
-note = "Westermann (1994); continental commentary on Genesis 1-11; foundational critical commentary on the primeval history."
-
-[[extra.references]]
-id = "sarna-genesis-jps"
-note = "Sarna (1989); JPS Torah Commentary on Genesis."
-
-[[extra.references]]
-id = "cassuto-genesis"
-note = "Cassuto (1961); Jewish-scholarly commentary opposing the documentary-hypothesis fragmentation."
-
-[[extra.references]]
-id = "kugel-how-to-read-bible"
-note = "Kugel (2007); articulation of the contrast between ancient interpretive and modern critical readings."
-
-[[extra.references]]
-id = "cross-canaanite-myth"
-note = "Cross (1973); foundational articulation of Canaanite-Israelite religious continuity; El-Yahweh historical development."
-
-[[extra.references]]
-id = "smith-early-history-god"
-note = "Smith (1990); the early development of Israelite religion within the broader Canaanite-Levantine context."
-
-[[extra.references]]
-id = "finkelstein-bible-unearthed"
-note = "Finkelstein & Silberman (2001); the principal contemporary articulation of the archaeological reading of the Hebrew Bible."
-
-[[extra.references]]
-id = "tov-textual-criticism"
-note = "Tov (3rd ed. 2012); the principal contemporary reference for the textual criticism of the Hebrew Bible."
-
-[[extra.references]]
-id = "vermes-dead-sea-scrolls"
-note = "Vermes (rev. ed. 2004); accessible English translation of the Dead Sea Scrolls corpus."
-
-[[extra.references]]
-id = "vanderkam-dss-today"
-note = "VanderKam (2nd ed. 2010); accessible introduction to the Dead Sea Scrolls."
-
-[[extra.references]]
-id = "pritchard-anet"
-note = "Pritchard (1969); principal English-language reference for ancient Near Eastern texts parallel to the Hebrew Bible."
-
-[[extra.references]]
-id = "atra-hasis-lambert-millard"
-note = "Lambert & Millard (1969); critical edition of the Babylonian flood narrative parallel to Genesis."
-
-[[extra.references]]
-id = "sitchin-12th-planet"
-note = "Sitchin (1976); the ancient-astronaut reading of Mesopotamian-biblical material."
 
 [extra.infobox]
 rows = [
-    ["type", "Foundational scriptural corpus; the primary Hebrew-language text at the centre of the framework's reading"],
-    ["language", "Biblical Hebrew principally; Biblical Aramaic in select passages (Daniel 2:4b-7:28, Ezra 4:8-6:18 and 7:12-26, Jeremiah 10:11, Genesis 31:47)"],
-    ["canonical_structure", "Three sections in the Jewish canon: Torah (תּוֹרָה, 'Law' or 'Instruction'); Nevi'im (נְבִיאִים, 'Prophets'); Ketuvim (כְּתוּבִים, 'Writings'). The acronym TaNaKh is formed from their initial letters"],
-    ["book_count", "Twenty-four books in the Jewish canon (Torah: 5; Nevi'im: 8; Ketuvim: 11); thirty-nine in the Protestant Old Testament — the same content divided differently, with further deuterocanonical books in the Catholic and Orthodox canons"],
-    ["composition_period", "Approximately twelve centuries, from the late Bronze Age through the Persian-Hellenistic period (mainstream dating c. 12th-2nd centuries BCE; traditional Jewish dating is earlier for various books)"],
-    ["authorial_tradition", "Multiple authorial and redactional traditions across centuries; the Documentary Hypothesis identifies four Pentateuchal sources (J, E, D, P), with later redactional layers across the wider corpus"],
-    ["genealogical_lineage", "Principally the Eden lineage (the Israel-team creator-population) across the post-flood ages; the text reflects that lineage's cultural and religious development"],
-    ["principal_textual_witnesses", "The Masoretic Text (the Tiberian vocalized text — Aleppo Codex, Leningrad Codex); the Dead Sea Scrolls (2nd century BCE - 1st century CE); the Septuagint (3rd-2nd century BCE Greek translation); the Samaritan Pentateuch; and other witnesses"],
-    ["framework_position", "The centre of the framework's synthesis: the most direct and least mediated record of the alliance's communication with Earth, engaged by nearly every other corpus entry"],
-    ["distinguished_from", "The Christian Old Testament (the same content reorganized); the wider Christian Bible (which adds the New Testament); the Quran and the Book of Mormon (parallel content in other traditions); the Apocrypha and Pseudepigrapha (texts outside the Jewish canon)"],
-    ["status_in_framework", "Foundational; the source-textual base for nearly every entry, with the framework hermeneutic articulating the principal interpretive moves"],
-    ["principal_corpus_treatment", "Distributed across nearly every entry; the timeline volume's chapter-by-chapter Hebrew exegesis carries the fullest reading, with individual entries (Genesis, Adam and Eve, Eden, Antediluvian, Great Flood, Theomachy, Babel, Sodom and Gomorrah, Moses, Abraham, Noah, Elohim, Yahweh, and others) developing the passage-specific readings"],
+    ["type", "Collection of sacred books of Judaism; Old Testament of the Christian Bible"],
+    ["divisions", "Torah, Prophets (Nevi'im) and Writings (Ketuvim)"],
+    ["number_of_books", "24 in the Jewish count; 39 in Protestant Bibles, from the same text"],
+    ["languages", "Hebrew; Aramaic in parts of Daniel and Ezra and in two short passages"],
+    ["latest_book", "Daniel, completed about 164 BCE"],
+    ["main_witnesses", "Masoretic Text, Dead Sea Scrolls, Septuagint, Samaritan Pentateuch"],
+    ["oldest_manuscripts", "Fragments from Qumran, from about 250 BCE"],
+    ["oldest_complete_copy", "Leningrad Codex, 1008 or 1009 CE"],
 ]
 +++
 
-The **Hebrew Bible** (Hebrew: תָּנָ״ךְ, *Tanakh*) is the twenty-four-book
-Hebrew-language scriptural corpus, organized into three sections — the **Torah**
-(Instruction), the **Nevi'im** (Prophets), and the **Ketuvim** (Writings) — whose
-initial letters give the acronym *Tanakh*.{{ <footnote id="1" /> }} It is the
-canonical scripture of Judaism, the source of the Christian Old Testament, and a
-text Islam holds in respect while reading through the Quran. Composed across
-roughly twelve centuries and transmitted with unusual fidelity through the
-{% <wiki slug="masoretic-text"> %}Masoretic{% </wiki> %} tradition, it is among the most closely studied bodies of writing in
-human history — engaged by textual, archaeological, theological, and literary
-scholarship alike.
+The **Hebrew Bible**, in Hebrew **Tanakh** (תנ״ך), is the collection of twenty-four books that Judaism holds sacred.
+It is written in Hebrew, with some passages in Aramaic, and falls into three divisions: the Torah, the Prophets and the Writings.
+The same writings, counted and arranged differently, make up the Old Testament of Protestant Christianity, and the Catholic and Orthodox churches add further books to them.{{ <cite id="2" text="[2]" title="Collins, pp. 1–2" /> }}
 
-In the Wheel of Heaven framework the Hebrew Bible is the primary source the
-corpus reads, the text at the centre of its synthesis. {% <claim type="framework" id="woh-claim-0053"> %}The framework treats it
-not as a book of religious myth requiring belief or allegory, but as a historical
-record — imperfect in its pre-scientific vocabulary, yet substantially accurate in
-what it reports about the [Elohim](../elohim/) and their interventions across the
-ages.{% </claim> %} The corpus states the position in [Yahweh](../yahweh/)'s voice:
+The books contain narrative, law, prophecy, prayer, love poetry, proverbs and reflection.
+Most of them were composed in stages over long periods, and scholars place their final shape in the centuries after the Babylonian exile of the sixth century BCE.{{ <cite id="2" text="[2]" title="Collins, p. 11" /> }}
+The list of books grew together gradually, and by the end of the first century CE it was settled except for a few disputed titles.{{ <cite id="4" text="[4]" title="Lim, p. 12" /> }}
 
-> *"The Hebrew Bible is not a book of religious myths that require either literal
-> belief or allegorical reinterpretation; it is a historical record, imperfect in
-> its pre-scientific vocabulary but substantially accurate in its content, that
-> can be read directly once the hermeneutic key is available."*
+The text is known above all from medieval Jewish manuscripts, which carry the {% <wiki slug="masoretic-text"> %}Masoretic Text{% </wiki> %}.
+The {% <wiki slug="dead-sea-scrolls"> %}Dead Sea Scrolls{% </wiki> %}, more than a thousand years older, preserve parts of every book except Esther and show that several forms of the text once circulated side by side.{{ <cite id="12" text="[12]" title="Tov, pp. 89–96" /> }}
 
-Nearly every other entry in the corpus rests on some passage of it.
+## Name
 
-## Structure, languages, and text
+*Tanakh* is an acronym of the Hebrew names of the three divisions: *Torah* (“instruction”), *Nevi'im* (“prophets”) and *Ketuvim* (“writings”).
+Another Hebrew name, *Mikra*, means “reading” and recalls the public reading of the scriptures in worship, which {% <libref book="nehemiah" chapter={8} verse={8}> %}Nehemiah 8:8{% </libref> %} already describes.{{ <cite id="3" text="[3]" title="Sarna, introduction" /> }}
 
-### The three sections
+The word “Bible” comes through Latin from the Greek for “the books”.
+Greek-speaking Jews used it for their scriptures, in the same sense in which {% <libref book="daniel" chapter={9} verse={2}> %}Daniel 9:2{% </libref> %} speaks of “the books”.
+“Old Testament” is the Christian name.
+It sets the collection beside the New Testament, and “testament” here means covenant; Paul speaks of the reading of “the old covenant” in {% <libref book="2-corinthians" chapter={3} verse={14}> %}2 Corinthians 3:14{% </libref> %}.
+Many scholars now prefer “Hebrew Bible” as a name that belongs to neither religion's theology.{{ <cite id="3" text="[3]" title="Sarna, introduction" /> }}
 
-The **Torah** — Genesis, Exodus, Leviticus, Numbers, and Deuteronomy, the five
-books of Moses — carries the creation and primeval narratives, the patriarchal
-history, and the Sinai legislation. The **Nevi'im** divide into the Former
-Prophets (Joshua, Judges, Samuel, Kings), which narrate the conquest and the
-monarchy through the Babylonian exile, and the Latter Prophets (Isaiah, Jeremiah,
-Ezekiel, and the Twelve). The **Ketuvim** gather the remainder: the poetry and
-wisdom of Psalms, Proverbs, and Job; the five scrolls (Song of Songs, Ruth,
-Lamentations, Ecclesiastes, Esther); and Daniel, Ezra-Nehemiah, and Chronicles.
-In the Jewish count these total twenty-four. The Protestant Old Testament reaches
-thirty-nine by splitting Samuel, Kings, Chronicles, Ezra-Nehemiah, and the Twelve
-into their component books; the Catholic and Orthodox canons add deuterocanonical
-books absent from both.
+## Contents
 
-### Language
+### The three divisions
 
-The text is written principally in **Biblical Hebrew**, whose forms shift across
-the long span of its composition. A handful of passages are in **Biblical
-Aramaic** — the imperial *lingua franca* of the Persian period — including Daniel
-2:4b–7:28, Ezra 4:8–6:18 and 7:12–26, a single verse at Jeremiah 10:11, and a
-two-word place-name at Genesis 31:47.
+| Division | Books |
+|---|---|
+| Torah (5) | Genesis, Exodus, Leviticus, Numbers, Deuteronomy |
+| Former Prophets (4) | Joshua, Judges, Samuel, Kings |
+| Latter Prophets (4) | Isaiah, Jeremiah, Ezekiel, the Twelve (Hosea to Malachi) |
+| Writings (11) | Psalms, Proverbs, Job, Song of Songs, Ruth, Lamentations, Ecclesiastes, Esther, Daniel, Ezra–Nehemiah, Chronicles |
 
-### Composition and canon
+The Torah, or Pentateuch, runs from the creation of the world to the death of {% <wiki slug="moses"> %}Moses{% </wiki> %}, and its laws are set into that story.
+{% <wiki slug="genesis"> %}Genesis{% </wiki> %} tells of the first generations and of the ancestors of Israel; the other four books tell of the exodus from Egypt, the covenant at Sinai and the years in the wilderness.
+The Former Prophets continue the story from the entry into Canaan to the destruction of Jerusalem and its temple by the Babylonians.
+The Latter Prophets collect the words of prophets of the eighth to fifth centuries BCE and accounts of their lives.{{ <cite id="3" text="[3]" title="Sarna, Contents" /> }}
 
-Mainstream scholarship dates the corpus across roughly twelve centuries, from the
-late Bronze Age (c. 12th century BCE) through the Persian and Hellenistic periods,
-with the latest material — Daniel among it — reaching the 2nd century BCE;
-traditional Jewish dating places several books earlier. The canon closed in
-stages: the Torah first, then the Prophets, then the Writings, with the three-part
-structure largely fixed by the late Second Temple period.
+The Writings are the most varied division.
+They hold hymns and laments, collections of proverbs, the dialogues of Job, the love songs of the Song of Songs, short stories, the visions of Daniel and a second history of the kingdom of Judah in Chronicles.{{ <cite id="2" text="[2]" title="Collins, p. 287" /> }}
+Their order varies.
+The Leningrad Codex, like many medieval manuscripts, opens the Writings with Chronicles and closes them with Ezra–Nehemiah; most printed editions put Chronicles last.{{ <cite id="29" text="[29]" title="The Sequence of the Hagiographa, after Beckwith" /> }}
+The oldest rabbinic list, in the Babylonian Talmud, begins the Writings with Ruth and Psalms and ends them with Chronicles, and it puts Isaiah after Jeremiah and Ezekiel.{{ <cite id="17" text="[17]" title="Bava Batra 14b" /> }}
 
-### Textual witnesses
+The count of twenty-four takes Samuel, Kings, Chronicles and Ezra–Nehemiah as one book each and the twelve short prophets as a single book.
+Protestant Bibles divide the same text into thirty-nine.{{ <cite id="2" text="[2]" title="Collins, pp. 1–2" /> }}
 
-The received Hebrew text is the **Masoretic Text**, the consonantal text supplied
-with vowels and cantillation marks by the Masoretes of Tiberias between roughly
-the 6th and 10th centuries CE; its principal manuscripts are the Aleppo Codex
-(c. 930 CE) and the complete Leningrad Codex (1008 CE). Three further witnesses
-anchor the text's history. The {% <wiki slug="dead-sea-scrolls"> %}**Dead Sea Scrolls**{% </wiki> %} (c. 2nd century BCE – 1st
-century CE) pushed the manuscript evidence back a full millennium. The
-{% <wiki slug="septuagint"> %}**Septuagint**{% </wiki> %} (LXX), the 3rd–2nd-century-BCE Greek translation made in
-Alexandria, sometimes preserves a pre-Masoretic Hebrew reading. The **Samaritan
-Pentateuch** transmits an independent recension of the Torah. The witnesses vary
-in orthography, order, and occasional verses, but agree closely on the substance:
-the Great Isaiah Scroll (1QIsaᵃ, c. 125 BCE) matches the Masoretic Isaiah across
-more than a thousand years of copying.{{ <footnote id="6" /> }} Emanuel Tov's
-*Textual Criticism of the Hebrew Bible* remains the standard synthesis of this
-material.{{ <footnote id="5" /> }}
+### Languages
 
-## The Wheel of Heaven reading
+Almost all of the text is in Hebrew.
+Aramaic, the common language of the Assyrian, Babylonian and Persian empires, appears in {% <libref book="daniel" chapter={2} verse={4}> %}Daniel 2:4–7:28{% </libref> %}, in {% <libref book="ezra" chapter={4} verse={8}> %}Ezra 4:8–6:18{% </libref> %} and {% <libref book="ezra" chapter={7} verse={12}> %}7:12–26{% </libref> %}, in one verse of Jeremiah ({% <libref book="jeremiah" chapter={10} verse={11}> %}10:11{% </libref> %}) and in two words that Jacob's uncle Laban speaks in {% <libref book="genesis" chapter={31} verse={47}> %}Genesis 31:47{% </libref> %}.{{ <cite id="3" text="[3]" title="Sarna, introduction" /> }}
 
-### Why the Hebrew text is primary
+The Hebrew itself changes from book to book.
+Most Hebraists distinguish an older stage, the classical Hebrew of the monarchy, from the later Hebrew of books such as Chronicles, Ezra–Nehemiah, Esther and Daniel, written after the return from Babylon.{{ <cite id="8" text="[8]" title="Hornkohl, pp. 1–2, 19–20" /> }}
 
-The corpus treats the Hebrew Bible as the most accurate of the surviving ancient
-records of the Elohim's work — but on genealogical, not theological, grounds. In
-the Raëlian source material the people of Israel are the humans made by the
-creator team whose laboratory lay in that land — the team that ran the
-[Eden](../eden/) operation — and, through the unions of the sons of Elohim with
-the daughters of men, the creators' "direct descendants" (see
-[Hebrews](../hebrews/)); the text is the literature of that people. Its accuracy follows from continuity of
-contact: the line that produced it stayed in the closest and longest relationship
-with the alliance whose work it records.{{ <footnote id="3" /> }} The corpus states
-the reading directly:
+## Composition
 
-> *"At the structural center of the synthesis is the Hebrew tradition. The Hebrew
-> Bible is, on the corpus's reading, the most direct and least mediated record of
-> the alliance's communication with Earth. The text was produced by a specific
-> lineage — the Eden lineage, the descendants of the original alliance-cultivated
-> population in the Eden geographic location — across the long arc from the Taurus
-> age's reconstruction through the Aries age's prophetic tradition."*
+### The books on their own sources
 
-This primacy is real but not exclusive. The other creator-teams' humans kept
-their own origin traditions, many of which survive in fragmentary form in the
-comparative-mythology material — the Mesopotamian, Egyptian, Vedic, Greek, and
-other corpora. As the source puts it, the Hebrew Bible "is one tradition among
-several, not a uniquely privileged source. It is, however, the most complete and
-the most explicitly developed, which is why this corpus reads it most closely."
-The parallel Near Eastern texts — *Atra-ḫasīs*, *Gilgamesh*, the Sumerian
-flood-and-creation material — are read as neighbouring memories of the same
-events, transmitted through lineages whose record decayed faster than the Hebrew
-one.
+Several books name older writings that are now lost.
+Numbers quotes a “book of the Wars of Jehovah” ({% <libref book="numbers" chapter={21} verse={14}> %}Numbers 21:14{% </libref> %}), Joshua a “book of Jashar” ({% <libref book="joshua" chapter={10} verse={13}> %}Joshua 10:13{% </libref> %}), and Kings refers its readers to royal chronicles ({% <libref book="1-kings" chapter={14} verse={19}> %}1 Kings 14:19{% </libref> %}).{{ <cite id="tanakh" text="[1]" title="Numbers 21:14; Joshua 10:13; 1 Kings 14:19" /> }}
+A heading in {% <libref book="proverbs" chapter={25} verse={1}> %}Proverbs 25:1{% </libref> %} says that the proverbs after it were “copied out” by the men of Hezekiah, king of Judah around 700 BCE.
 
-### The decoding hermeneutic
+The fullest account of a biblical book in the making stands in {% <libref book="jeremiah" chapter={36} verse={4}> %}Jeremiah 36{% </libref> %}.
+The prophet dictates his words to the scribe Baruch, King Jehoiakim cuts up the scroll and burns it a few columns at a time, and Jeremiah dictates a second one.
+The chapter closes with the remark that “there were added besides unto them many like words” ({% <libref book="jeremiah" chapter={36} verse={32}> %}36:32{% </libref> %}).
 
-Read as a record rather than a myth, the text yields a consistent set of
-operational meanings. The corpus decodes Genesis 1 as an account of genetic
-engineering rather than supernatural creation; the [Nephilim](../nephilim/) as
-alliance–human hybrids; the [Great Flood](../great-flood/) as a deliberate
-cataclysm rather than weather; Sinai as a formal alliance audience rather than a
-theophany; the parted waters as directed-beam operations; and the
-[Elohim](../elohim/) as plural rather than singular. The decoding assumes a
-scientifically mature reader — one who possesses the vocabulary the biblical
-authors lacked — which is why the framework treats the present age as the moment
-the text can finally be read for what it always said.
+### The Torah
 
-### Reading the original Hebrew
+Jewish and Christian tradition ascribed the Torah to Moses.
+In the twelfth century the Jewish commentator Abraham ibn Ezra already hinted at sentences that seemed later than Moses, such as the remark that “the Canaanite was then in the land” ({% <libref book="genesis" chapter={12} verse={6}> %}Genesis 12:6{% </libref> %}).{{ <cite id="2" text="[2]" title="Collins, p. 33" /> }}{{ <cite id="20" text="[20]" title="Spinoza, Theologico-Political Treatise, chapter 8" /> }}
+From the eighteenth century on, scholars separated older writings within the text.
+Their clues were repeated stories, conflicting laws and changes in the name of God, who is called {% <wiki slug="elohim"> %}Elohim{% </wiki> %} in some passages and {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %} (YHWH) in others.
+The German scholar Julius Wellhausen gave this work its classic form in the 1870s and 1880s: four documents, known as J, E, D and P, joined by editors.
+That model was the common view for about a century.{{ <cite id="2" text="[2]" title="Collins, pp. 35–39" /> }}
 
-The framework's method is to read the Hebrew that lies behind the translations.
-The most consequential move it reverses is the rendering of the plural *Elohim*
-as a singular "God." As *[Message from the Designers](../message-from-the-designers/)*
-puts it: *"It replaced the term 'Elohim', which refers to the creators, with a
-singular term 'God', whereas in fact Elohim in Hebrew is the plural of Eloha. In
-this way, the Church transformed the creators into a single incomprehensible
-God."* The full case is developed in
-[Plurality of Gods](../plurality-of-gods/); the plural verbs and pronouns of
-Genesis — "let *us* make," "in *our* image," "as one of *us*" — are read at face
-value.
+Since the 1970s it has been revised, and many scholars have given it up.
+Three points are widely shared: the Torah is composite, Deuteronomy has a style and program of its own, and a Priestly strand with a strong interest in ritual, dates and genealogies can be recognized.{{ <cite id="2" text="[2]" title="Collins, pp. 36–37" /> }}
+The division of the rest into J and E is disputed.
+Konrad Schmid, a biblical scholar in Zurich, reports that many European colleagues speak only of “non-P” and see in it older blocks, such as the stories of the ancestors and of the exodus, that were first independent.{{ <cite id="6" text="[6]" title="Schmid 2021" /> }}
+John J. Collins, the author of a textbook on the Hebrew Bible, still thinks it likely that J and E existed as separate works before the time of King Josiah.{{ <cite id="2" text="[2]" title="Collins, pp. 40–42" /> }}
+A smaller group, among them Joel S. Baden, defends the older model of independent documents joined by a compiler.{{ <cite id="28" text="[28]" title="Schmid 2023, note 9" /> }}
 
-Several other translation moves flatten the concrete Hebrew into theological
-abstraction:{{ <footnote id="4" /> }}
+Deuteronomy gives the firmest date.
+Its central law allows sacrifice at one place only, and King Josiah of Judah enforced such a law about 621 BCE after a “book of the law” had been found in the temple ({% <libref book="2-kings" chapter={22} verse={8}> %}2 Kings 22:8{% </libref> %}).
+Since the early nineteenth century that book has been identified with some form of Deuteronomy.{{ <cite id="2" text="[2]" title="Collins, pp. 37–39" /> }}
 
-- **taninim** (Genesis 1:21), the "great reptiles" or dragons of the creation
-  account, softened to "whales" or "great sea creatures";
-- **malakhim**, "messengers" or envoys, overlaid with the supernatural sense of
-  "angels";
-- **nachash**, read as the mere "serpent" of the garden, obscuring its role as the
-  operational designation of the [Serpent](../serpent/) — the agent of the exiled
-  [Lucifer](../lucifer/) faction;
-- **benei ha-Elohim**, "sons of the Elohim," whose plural reference is repeatedly
-  blurred in translation.
+Most scholars date the Priestly strand to the exile of the sixth century BCE or to the century after it.{{ <cite id="7" text="[7]" title="Rendsburg, p. 60" /> }}
+A minority dates it before the exile.
+Its main argument comes from the historian of Hebrew Avi Hurvitz, who found that the Hebrew of the Priestly texts is older than that of {% <wiki slug="ezekiel"> %}Ezekiel{% </wiki> %}, a prophet of the exile.{{ <cite id="8" text="[8]" title="Hornkohl, pp. 20, 205" /> }}
+The American Hebraist Gary Rendsburg calls this linguistic evidence “compelling”.{{ <cite id="7" text="[7]" title="Rendsburg, p. 60" /> }}
+Critics answer that the writers may have imitated old language, and that early material does not make the whole work early.{{ <cite id="8" text="[8]" title="Hornkohl, pp. 13–14" /> }}
 
-A point of canon precision belongs here, because the tradition invites exactly the
-confusion. The Serpent of Eden is the Lucifer faction — the creators who sided
-with their own creation and pressed to tell the humans the truth about their
-makers. It is *not* [Satan](../satan/). Satan led the separate and opposite
-faction: the abolitionists who judged the human project a mistake and pressed for
-its destruction. The medieval fusion of Lucifer and Satan into a single figure of
-cosmic evil is, on the corpus's reading, one of the costliest confusions in the
-history of interpretation, and the framework keeps the two firmly apart.
+### The Prophets
 
-### Imperfection, and the Church's part
+In 1943 the German scholar Martin Noth proposed that Deuteronomy and the Former Prophets form one work, written during the exile to explain the fall of the kingdom.
+It is known as the Deuteronomistic History, because it judges the kings by the law of Deuteronomy.
+The American scholar Frank Moore Cross argued for a first edition under Josiah and a second in the exile.{{ <cite id="2" text="[2]" title="Collins, pp. 117–118" /> }}
+Others have divided the work into more layers or rejected it.
+Thomas Römer, a specialist in these books, proposes a middle way: a collection of scrolls in the seventh century, reworked in the exile and again under Persian rule.{{ <cite id="9" text="[9]" title="Römer, pp. 43–56" /> }}
 
-None of this treats the text as flawless. The framework grants that the human
-authors did not always understand what they recorded, that centuries of redaction
-laid cultural framing over the original content, and that the canonization process
-kept some texts and dropped others — the [Book of Enoch](../watchers/) among the
-excluded. These are decodable layers, not fatal corruptions; the record survives
-them. The corpus extends the same measured judgement to the tradition that carried
-the text into the world. Even as it names the translation and theological errors,
-it credits the transmission: *"do not be too hard on it, for thanks to the Church,
-the word of the Bible, which is a witness to the truth, has spread throughout the
-world."* The Hebrew Bible is, on this reading, both the text most distorted in
-translation and the text most widely distributed because of it.
+The books of the Latter Prophets also grew after the prophets whose names they bear.
+The clearest case is Isaiah.
+The prophet lived in the eighth century BCE, but chapters 40–66 speak to people of the exile and later, and they name the Persian king Cyrus, who took Babylon in 539 BCE ({% <libref book="isaiah" chapter={45} verse={1}> %}Isaiah 45:1{% </libref> %}).
+Since the late nineteenth century scholars have called chapters 40–55 Second Isaiah and chapters 56–66 Third Isaiah.{{ <cite id="2" text="[2]" title="Collins, p. 255" /> }}
 
-### The corpus's own translation
+### The oldest and the latest texts
 
-Because the reading turns on the Hebrew, the corpus translates the cited text itself
-rather than relying on the received English. The
-[Wheel of Heaven Translation Program](https://docs.wheelofheaven.world/contributing/content/source-text-translation/)
-renders the Masoretic text into English with a verse-level apparatus, and each
-chapter is reviewed and signed off before it is published. It covers the whole of
-{% <libref book="genesis-woh"> %}Genesis{% </libref> %} and {% <libref book="daniel-woh"> %}Daniel{% </libref> %}, and the chapters
-of the other books that the three canonical books cite:
-{% <libref book="exodus-woh"> %}Exodus{% </libref> %}, {% <libref book="numbers-woh"> %}Numbers{% </libref> %},
-{% <libref book="deuteronomy-woh"> %}Deuteronomy{% </libref> %}, {% <libref book="joshua-woh"> %}Joshua{% </libref> %},
-{% <libref book="judges-woh"> %}Judges{% </libref> %}, {% <libref book="1-samuel-woh"> %}1 Samuel{% </libref> %},
-{% <libref book="1-kings-woh"> %}1 Kings{% </libref> %}, {% <libref book="2-kings-woh"> %}2 Kings{% </libref> %},
-{% <libref book="isaiah-woh"> %}Isaiah{% </libref> %}, {% <libref book="jeremiah-woh"> %}Jeremiah{% </libref> %},
-{% <libref book="ezekiel-woh"> %}Ezekiel{% </libref> %}, {% <libref book="amos-woh"> %}Amos{% </libref> %}, {% <libref book="jonah-woh"> %}Jonah{% </libref> %},
-{% <libref book="zephaniah-woh"> %}Zephaniah{% </libref> %}, {% <libref book="zechariah-woh"> %}Zechariah{% </libref> %},
-{% <libref book="psalms-woh"> %}Psalms{% </libref> %}, {% <libref book="job-woh"> %}Job{% </libref> %}, {% <libref book="proverbs-woh"> %}Proverbs{% </libref> %}
-and {% <libref book="ecclesiastes-woh"> %}Ecclesiastes{% </libref> %}. The translation prints the divine
-name as *YHWH* rather than "the LORD", and the canon's own readings sit in
-clearly marked reception notes beside the traditional and critical ones. Which chapters the canon cites, book by book, is
-set out in [Reference corpus of the Raëlian canon](../reference-corpus-of-the-raelian-canon/).
+Some poems are often held to be the oldest parts of the collection, among them the Song of the Sea ({% <libref book="exodus" chapter={15} verse={1}> %}Exodus 15{% </libref> %}) and the Song of Deborah ({% <libref book="judges" chapter={5} verse={1}> %}Judges 5{% </libref> %}).{{ <cite id="7" text="[7]" title="Rendsburg, p. 62, on Exodus 15" /> }}
+Many scholars date the Song of Deborah to the twelfth or eleventh century BCE.
+The biblical scholar Serge Frolov disagrees and places it near the time of the exile, on the grounds of its language and its picture of kings and princes.{{ <cite id="10" text="[10]" title="Frolov, How Old Is the Song of Deborah?" /> }}
 
-### The astral vocabulary
+The latest book is probably Daniel.
+Its visions follow the persecution of the Jews by the Syrian king Antiochus IV in detail but expect him to die in the land of Israel ({% <libref book="daniel" chapter={11} verse={45}> %}Daniel 11:45{% </libref> %}).
+He died in Persia late in 164 BCE, and the book is therefore thought to have been finished shortly before the news arrived.{{ <cite id="2" text="[2]" title="Collins, pp. 361, 369" /> }}
 
-The Hebrew Bible keeps its astronomy sparse, which makes its two explicit
-constellation-references stand out. Out of the whirlwind, Job 38:32 asks whether
-Job can "bring forth **Mazzaroth** (מַזָּרוֹת) in his season" — a *hapax
-legomenon* the ancient versions could no longer translate. Its near-twin,
-**mazzalot** (מַזָּלוֹת), appears at 2 Kings 23:5 among the objects of King
-Josiah's purge of those who burned incense "to the sun, and to the moon, and to
-the mazzalot, and to all the host of heaven." Both descend, by the standard
-etymology, from Akkadian *manzaltu*, "the station of a star," and the corpus reads
-them as the Hebrew line's own witness to the zodiacal tradition it carried. The
-dedicated treatment lives in [Mazzaroth](../mazzaroth/).
+How far language can date a text is itself debated.
+Ian Young, Robert Rezetko and Martin Ehrensvärd have argued since the 2000s that “early” and “late” Hebrew were styles in use at the same time; most Hebraists continue to treat them as periods.{{ <cite id="8" text="[8]" title="Hornkohl, pp. 1–2, 12–14" /> }}
 
-## Scholarly and critical perspectives
+## Formation of the canon
 
-The framework's reading sits deliberately alongside mainstream scholarship rather
-than against it, and shares much of its factual base.
+The word “canon” comes from the Greek for a measuring rod.
+Ancient Jews had no such term, but they spoke of “the holy writings” and knew which books belonged to them.{{ <cite id="4" text="[4]" title="Lim, p. 3" /> }}
 
-**Source criticism.** The Documentary Hypothesis — given classical form by Julius
-Wellhausen in *Prolegomena zur Geschichte Israels* (1878) and made accessible in
-Richard Friedman's *Who Wrote the Bible?* (1987) — reads the Pentateuch as woven
-from four sources (J, E, D, P), a reconstruction the alternation of the divine
-names *YHWH* and *Elohim* first suggested.{{ <footnote id="2" /> }} The framework
-does not dispute the compositeness of the text. It reads the surviving content as
-a record of real events regardless of which source-layer preserved a given
-passage, and treats the seams as the marks of a memory transmitted through more
-than one channel.
+The Torah was accepted first, probably in the Persian period, although small changes were still made later.
+The Prophets were a recognized group in the second century BCE.{{ <cite id="2" text="[2]" title="Collins, pp. 2, 389" /> }}
+Late in the second century BCE the grandson of the sage Ben Sira wrote in a preface to his grandfather's book of “the law, and the prophets, and other books of our fathers”.{{ <cite id="19" text="[19]" title="Sirach, prologue" /> }}
+The third group had no fixed name or extent yet.
+In {% <libref book="luke" chapter={24} verse={44}> %}Luke 24:44{% </libref> %} it appears as “the psalms”.
 
-**Textual and archaeological scholarship.** On transmission the corpus aligns with
-textual criticism (Tov) and with the Dead Sea Scrolls' confirmation of the text's
-stability. On archaeology it distinguishes what the evidence establishes from what
-it speculates: the minimalist reading of Israel Finkelstein and Neil Silberman
-(*The Bible Unearthed*, 2001) is engaged rather than dismissed, as is the earlier
-Albrightian tradition it reacts against. On the history of Israelite religion,
-the framework reads the divine-council and Canaanite-continuity scholarship of
-Frank Moore Cross and Mark S. Smith as recovering, at the philological level, the
-plurality the corpus reads at the historical one. Robert Alter's literary
-translation and commentary, and the continental commentary tradition (Westermann,
-Cassuto, Sarna, Kugel), are read for what they recover of the text's craft and
-sense.
+Fixed numbers are first attested at the end of the first century CE.
+The Jewish historian Josephus counts “only twenty-two books”, five of them by Moses.{{ <cite id="18" text="[18]" title="Josephus, Against Apion 1.38–41" /> }}
+The apocalypse 4 Ezra, of about the same time, speaks of twenty-four.
+Both may mean the same collection, with Ruth joined to Judges and Lamentations to Jeremiah in the shorter count.{{ <cite id="2" text="[2]" title="Collins, pp. 2–3" /> }}
 
-**Alternative-history readings.** The framework shares its interventionist premise
-with a wider reinterpretive literature — Jean Sendy's philological reading, Mauro
-Biglino's strict word-for-word method, Paul Anthony Wallis's comparative work,
-and, earlier, Zecharia Sitchin's Anunnaki reconstruction. It adopts Biglino's
-discipline of reading the Hebrew literally while grounding its own interpretation
-in the Raëlian canon rather than in Sitchin's Sumerian scheme. Where Sitchin
-treats Genesis as derivative of the Sumerian sources, the corpus reads it as an
-independent and — on the genealogical argument above — more accurate record of the
-same events.
+For a long time textbooks taught that a rabbinic “council of Jamnia” (Yavneh) closed the canon about 90 CE.
+The idea goes back to the historian Heinrich Graetz in 1871.
+It was almost universally accepted until the 1960s, when the American scholar Jack P. Lewis reviewed the evidence, and has since been given up.{{ <cite id="4" text="[4]" title="Lim, p. 4" /> }}{{ <cite id="5" text="[5]" title="Rosik, p. 293" /> }}
+The rabbinic texts describe a school and its debates, and none reports a council that fixed a list.{{ <cite id="5" text="[5]" title="Rosik, pp. 293–295" /> }}
+The debates concerned single books, above all Ecclesiastes and the Song of Songs.
+In the Mishnah, the rabbinic law collection of about 200 CE, Rabbi Akiva defends the latter with the words “all the Writings are holy, but the Song of Songs is the Holy of Holies”.{{ <cite id="5" text="[5]" title="Mishnah Yadayim 3:5, quoted by Rosik, p. 295" /> }}
 
-## See also
+Timothy Lim of the University of Edinburgh, who has written a history of the Jewish canon, concludes that the list of the rabbis was the canon of the Pharisees, the largest party among the teachers at Yavneh.
+“There was not just one canon among ancient Jews”, he writes.{{ <cite id="4" text="[4]" title="Lim, pp. 6, 12" /> }}
+Others date the closing differently: Sid Z. Leiman and Roger T. Beckwith well before 90 CE, Philip Alexander only around 200 CE.{{ <cite id="5" text="[5]" title="Rosik, p. 295, note 25" /> }}{{ <cite id="4" text="[4]" title="Lim, p. 5" /> }}
+The community behind the Dead Sea Scrolls also held works such as the {% <wiki slug="book-of-enoch"> %}Book of Enoch{% </wiki> %} and the {% <wiki slug="book-of-jubilees"> %}Book of Jubilees{% </wiki> %} in authority, and the Samaritans recognize the Torah alone.{{ <cite id="4" text="[4]" title="Lim, pp. 2, 7, 9–11" /> }}
 
-- [Genesis](../genesis/)
-- [Bible](../bible/)
-- [Elohim](../elohim/)
-- [Yahweh](../yahweh/)
-- [Plurality of Gods](../plurality-of-gods/)
-- [Serpent](../serpent/)
-- [Lucifer](../lucifer/)
-- [Satan](../satan/)
-- [Eden](../eden/)
-- [Great Flood](../great-flood/)
-- [Nephilim](../nephilim/)
-- [Moses](../moses/)
-- [Abraham](../abraham/)
-- [Noah](../noah/)
-- [Mazzaroth](../mazzaroth/)
-- [Doubled Signature](../doubled-signature/)
-- [Message from the Designers](../message-from-the-designers/)
-- [Reference corpus of the Raëlian canon](../reference-corpus-of-the-raelian-canon/)
-- [The Archdeacon and the Dragon](/articles/the-archdeacon-and-the-dragon/)
-- [The Mill That Grinds the Ages](/articles/the-mill-that-grinds-the-ages/)
+## Textual history
+
+No author's copy of any biblical book survives.
+Words that also stand in the Bible appear centuries before the first manuscripts on two small silver amulets from a tomb at Ketef Hinnom in Jerusalem, dated to about 600 BCE.
+They carry parts of the priestly blessing of {% <libref book="numbers" chapter={6} verse={24}> %}Numbers 6:24–26{% </libref> %}, which may have been in use as a prayer independently of the book.{{ <cite id="15" text="[15]" title="Ketef Hinnom amulets" /> }}
+
+The oldest manuscripts are the Dead Sea Scrolls, copied between about 250 BCE and 70 CE.
+The caves near Qumran held fragments of some 210 biblical scrolls; Psalms, Deuteronomy, Isaiah and Genesis are the best represented, and one scroll of Isaiah is complete.
+Emanuel Tov, for many years editor-in-chief of the scrolls, stresses their variety.
+Some agree closely with the later Masoretic Text, some with the Hebrew behind the Greek translation, some with the Samaritan Torah, and others stand apart from all three.
+Twenty-five scrolls from other sites in the Judean Desert, the latest from about 135 CE, have the same consonants as the medieval manuscripts, apart from tiny details.{{ <cite id="12" text="[12]" title="Tov, pp. 89–96" /> }}
+
+After the destruction of the temple in 70 CE only this one form continued to be copied among Jews.
+Between about 500 and 1000 CE the Masoretes, scholars who guarded the written text and its traditional reading, added signs for vowels and chant and a system of marginal notes.
+The most respected codex of their school, the Aleppo Codex, was given its vowels by Aharon ben Asher in the tenth century; about three fifths of it survives, after the synagogue in Aleppo where it was kept was burned in the riots of 1947.{{ <cite id="27" text="[27]" title="Ben-Zvi Institute, The Aleppo Codex" /> }}
+The Leningrad Codex, written in Egypt in 1008 or 1009, is the oldest complete copy.{{ <cite id="13" text="[13]" title="Khan, pp. 7–10, 14–15, 25–27" /> }}
+
+The {% <wiki slug="septuagint"> %}Septuagint{% </wiki> %}, the Greek translation begun in the third century BCE, sometimes rests on a different Hebrew text.
+Its Jeremiah is much shorter than the Hebrew, and Hebrew copies of the short form, probably the older one, have been found at Qumran.{{ <cite id="2" text="[2]" title="Collins, pp. 6–7" /> }}
+
+The Samaritans, a community centered on Mount Gerizim near Nablus, preserve their own Torah in a script descended from the old Hebrew one.
+Moshe Florentin and Abraham Tal, who edited and translated it, count about 4,200 differences of substance from the Masoretic Text.
+Many bring parallel passages into line with one another; a few support Samaritan belief, such as a command to build an altar on Mount Gerizim that follows the Ten Commandments.
+Scrolls from Qumran show the first kind of change without the second.{{ <cite id="14" text="[14]" title="Florentin and Tal, pp. 1–14" /> }}
+
+## Setting in the ancient Near East
+
+Israel appeared late among the peoples of the region, when the literatures of Egypt and Mesopotamia were already old.
+Every kind of writing in the Hebrew Bible has counterparts among its neighbors.
+The law collections of the Torah share content and phrasing with older codes of the region, Proverbs and Job with the wisdom books of Egypt and Babylonia, and the Psalms with the poetry of the Syrian city of Ugarit.
+The story of the {% <wiki slug="great-flood"> %}Flood{% </wiki> %} matches the Babylonian accounts in the {% <wiki slug="epic-of-gilgamesh"> %}Epic of Gilgamesh{% </wiki> %} and the {% <wiki slug="atrahasis"> %}Atrahasis{% </wiki> %} epic in many details.
+The biblical scholar Nahum Sarna explains such likeness mainly by a common cultural heritage.
+He also points to what is missing: the large neighboring literatures of omens, magic and astrology, and the many mythical texts, have no counterpart in the collection, though it preserves traces of them.{{ <cite id="3" text="[3]" title="Sarna, The Bible and the Ancient Near East" /> }}
+
+## The Bible and history
+
+Until about two centuries ago Jews and Christians generally took the narrative as an accurate account of the past.
+Since then archaeology and the records of Egypt, Assyria and Babylonia have allowed it to be tested.
+Collins sums up the present state: the history of the two kingdoms after about 920 BCE is accepted in outline, because foreign records confirm it at several points, while many doubt that anything can be known about the patriarchs or even the exodus.{{ <cite id="2" text="[2]" title="Collins, pp. 7–13" /> }}
+
+The Egyptian king Merneptah named Israel in Canaan at the end of the thirteenth century BCE.
+An Aramaic inscription from Tel Dan of the ninth century speaks of the “House of David”.{{ <cite id="11" text="[11]" title="Finkelstein and Mazar, pp. 14, 30" /> }}
+Amihai Mazar, an archaeologist at the Hebrew University, compares the biblical view of history to “a telescope looking back in time: the farther in time we go back, the more dim the picture becomes”.{{ <cite id="11" text="[11]" title="Mazar, p. 30" /> }}
+
+## The Christian Old Testament and the wider Bible
+
+Most early Christians read the Jewish scriptures in Greek, and with the Septuagint they inherited a larger and less sharply bounded collection.
+Its order differs too: the historical books follow the Torah, and the prophets come last, so that they lead into the New Testament.{{ <cite id="3" text="[3]" title="Sarna, Christian canon" /> }}
+
+Jerome, who translated the Bible into Latin about 400 CE, worked from the Hebrew and gave the additional books a lower rank, but the Western church kept them.
+Martin Luther returned to the Hebrew list and printed the others separately as Apocrypha.
+The Council of Trent answered in the sixteenth century by defining the larger Catholic canon, with Tobit, Judith, Wisdom, Sirach, Baruch, 1 and 2 Maccabees and additions to Daniel and Esther.
+Orthodox Bibles include a few more.{{ <cite id="2" text="[2]" title="Collins, pp. 2–6" /> }}
+The Ethiopian Orthodox Church counts forty-six Old Testament books, among them Enoch and Jubilees.{{ <cite id="22" text="[22]" title="Ethiopian Orthodox Church, canonical books" /> }}
+
+In Christian use “the Bible” means the Old Testament together with the New: four gospels, the Acts of the Apostles, twenty-one letters and the Revelation of John, written in Greek.
+Athanasius, bishop of Alexandria, listed exactly these books in a letter of 367, beside an Old Testament of twenty-two that leaves out Esther.{{ <cite id="21" text="[21]" title="Athanasius, Festal Letter 39" /> }}
+
+Islam honors the Torah and the Psalms as earlier revelations.
+The Qur'an says that God sent down the Torah with guidance and light ({% <libref book="quran" chapter={5} verse={44}> %}5:44{% </libref> %}) and gave David the Psalms ({% <libref book="quran" chapter={4} verse={163}> %}4:163{% </libref> %}).{{ <cite id="the-qur-an" text="[23]" title="Qur'an 4:163; 5:44" /> }}
+
+## Editions and translations
+
+The Bible was translated early, into Greek, into Aramaic in the Targums read beside the Hebrew in synagogues, and into Syriac.
+The model for later printed Hebrew Bibles was the second Rabbinic Bible of Daniel Bomberg, published in Venice in 1524–1525.{{ <cite id="3" text="[3]" title="Sarna, Historical Complexity of the Text; Aramaic Translations" /> }}
+Since the third edition of Rudolf Kittel's *Biblia Hebraica* (1929–1937) the scholarly editions made in Stuttgart have printed the Leningrad Codex.{{ <cite id="13" text="[13]" title="Khan, p. 27" /> }}
+The latest complete one is the *Biblia Hebraica Stuttgartensia*; since 2004 the *Biblia Hebraica Quinta* has been replacing it volume by volume.{{ <cite id="16" text="[16]" title="German Bible Society, BHS" /> }}
+Several Israeli editions, including the Hebrew University Bible, follow the Aleppo Codex.{{ <cite id="13" text="[13]" title="Khan, p. 26" /> }}
+Modern translations are made mainly from the Masoretic Text.{{ <cite id="12" text="[12]" title="Tov, pp. 90, 93" /> }}
+
+## Reception and interpretation
+
+In the synagogue the Torah is read aloud from a single scroll, the form in which it has always been used in worship.{{ <cite id="3" text="[3]" title="Sarna, The Torah" /> }}
+A reading from the Prophets appears already in the Gospel of Luke, where Jesus is handed the book of Isaiah ({% <libref book="luke" chapter={4} verse={17}> %}Luke 4:17{% </libref> %}).
+
+The Talmud names an author for each book.
+Moses wrote his own book and Job, Joshua the book that bears his name and the last eight verses of the Torah, Samuel his own book, Judges and Ruth, David the Psalms, and Ezra his own book and part of Chronicles.{{ <cite id="17" text="[17]" title="Bava Batra 14b–15a" /> }}
+In antiquity difficult passages were often explained as allegory.
+Philo of Alexandria read the Torah in this way in the light of Greek philosophy, and the Church Fathers followed.{{ <cite id="2" text="[2]" title="Collins, p. 390" /> }}
+
+The philosopher Baruch Spinoza broke with the tradition in 1670.
+Building on the hints of Ibn Ezra, he argued that the books from Genesis to Kings were the work of one historian who lived long after Moses, and he suspected that it was Ezra.{{ <cite id="20" text="[20]" title="Spinoza, Theologico-Political Treatise, chapter 8" /> }}
+Historical criticism grew from such questions.
+In the twentieth century it was joined by the study of literary forms, begun by Hermann Gunkel, and by work on the editors who shaped the books.
+Since the 1960s many scholars have also read the finished text as literature, among them Robert Alter in *The Art of Biblical Narrative* (1981).{{ <cite id="2" text="[2]" title="Collins, pp. 11–13" /> }}
+
+## In Wheel of Heaven
+
+The first dictated Message of the Raëlian books treats the Bible as a witness.
+It finds there “the traces of the truth”, though “somewhat distorted by the copyists”, and credits the rule of copying without change for the survival of the meaning ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={2}> %}*The Book Which Tells the Truth* 2:2–3{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[24]" title="The Book Which Tells the Truth 2:2–5; 5:25" /> }}
+It comments on Genesis and on passages from all three divisions, and it sets the rest aside as “merely poetic chatter”.
+{% <claim type="framework" id="woh-claim-0053"> %}Wheel of Heaven accordingly reads the Hebrew Bible as a compressed record of real events, reworked by theology and by long transmission{% </claim> %}.
+Biblical scholarship does not share this reading, which accepts the history of composition and copying described above and decides no single passage in advance.
+
+{% <claim type="framework" id="woh-claim-0076"> %}The same Message says that the people of Israel were “chosen by the scientific jury” of the creators{% </claim> %} ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={43}> %}2:43{% </libref> %}), and that the Bible, “preserved by the Jewish people”, testifies to the creators' coming ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={25}> %}5:25{% </libref> %}).
+The second Message reproaches Israel for keeping “jealously” a message “destined for all humanity” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={124}> %}*Extraterrestrials Took Me to Their Planet* 2:124{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[25]" title="Extraterrestrials Took Me to Their Planet 2:124" /> }}
+Deuteronomy itself explains the choice by love and by an oath to the ancestors ({% <libref book="deuteronomy" chapter={7} verse={7}> %}Deuteronomy 7:7–8{% </libref> %}).
+
+## Further reading
+
+Collins's *Short Introduction* covers every book with its historical setting.
+Emanuel Tov's *Textual Criticism of the Hebrew Bible* is the standard handbook on the manuscripts and ancient translations.{{ <cite id="tov-textual-criticism" text="[26]" title="Tov, Textual Criticism of the Hebrew Bible" /> }}
