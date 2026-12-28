@@ -125,7 +125,7 @@ The request carries a warning: if the government refuses, “another country wil
 
 The money is to come from supporters, and every year those who wish for the arrival are to gather on “a mountain near the residence” ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={23}> %}6:23–24{% </libref> %}).
 The second book makes each head of the Movement, the “Guide of guides”, its guardian ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={120}> %}*Extraterrestrials* 2:120{% </libref> %}).
-In “The Keys”, the chapter of rules in Raël's own voice that closes that book, a piece of each follower's frontal bone is to be kept “in our earthly embassy” for the re-creation of the dead that the books promise ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={69}> %}*Extraterrestrials* 3:69{% </libref> %}).
+In “The Keys”, the chapter of rules that closes that book and that Raël presents as dictated, a piece of each follower's frontal bone is to be kept “in our earthly embassy” for the re-creation of the dead that the books promise ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={69}> %}*Extraterrestrials* 3:69{% </libref> %}).
 
 ### Earlier residences
 
