@@ -40,7 +40,7 @@ references = [
     { title = "Going to Other Planets Is a Moral Duty, It's Just a Matter of Making It Safe, The Irish Times", author = "Conor Purcell", date = "2021", url = "https://www.irishtimes.com/news/science/going-to-other-planets-is-a-moral-duty-it-s-just-a-matter-of-making-it-safe-1.4574813", note = "Read directly. An interview with Christopher Mason." },
     { title = "What Are the Ethical Concerns of Genome Editing?", author = "National Human Genome Research Institute", url = "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns", note = "Read directly." },
     { title = "Book Review: The Next 500 Years", author = "National Space Society", url = "https://nss.org/book-review-the-next-500-years/", note = "Read directly." },
-    { id = "the-book-which-tells-the-truth", locator = "3:42; 4:61; 5:62", note = "Published in French in 1974. The passages used are dictated Messages; the French text was compared." },
+    { id = "the-book-which-tells-the-truth", locator = "3:42; 4:61; 5:62; 7:31", note = "Published in French in 1974. The passages used are dictated Messages; the French text was compared." },
     { title = "Adaptation, Understanding Evolution", author = "University of California Museum of Paleontology", url = "https://evolution.berkeley.edu/evolution-101/mechanisms-the-processes-of-evolution/adaptation/", note = "Read directly." },
     { title = "The NASA Twins Study: A multidimensional analysis of a year-long human spaceflight, Science 364", author = "Francine E. Garrett-Bakelman and others", date = "2019", locator = "eaau8650", url = "https://doi.org/10.1126/science.aau8650", note = "Read in the abstract." },
     { title = "Extremotolerant tardigrade genome and improved radiotolerance of human cultured cells by tardigrade-unique protein, Nature Communications 7", author = "Takuma Hashimoto and others", date = "2016", locator = "12808", url = "https://doi.org/10.1038/ncomms12808", note = "Read in the abstract." },
@@ -147,14 +147,17 @@ A reviewer for the National Space Society, which promotes settlement, missed a s
 ## In Wheel of Heaven
 
 *The Book Which Tells the Truth* (1974) states the idea without the word.
-Planets “have a life and one day are no longer habitable”, it says, and a people that wants to outlast its own must be able to undertake “either a move to another planet, or the creation of a humanoid form of life adapted to another world”: “If the environment cannot adapt to men, one must create a man adapted to the environment” ({% <libref book="the-book-which-tells-the-truth" chapter={4} verse={61}> %}4:61{% </libref> %}).
+Planets “have a life and one day are no longer habitable”, it says.
+A people that wants to outlast its own must be able to undertake “either a move to another planet, or the creation of a humanoid form of life adapted to another world”.
+“If the environment cannot adapt to men, one must create a man adapted to the environment” ({% <libref book="the-book-which-tells-the-truth" chapter={4} verse={61}> %}4:61{% </libref> %}).
 The new people then inherits the knowledge of the old.{{ <cite id="the-book-which-tells-the-truth" text="[15]" title="The Book Which Tells the Truth 4:61" /> }}
 
 Wheel of Heaven reads the origin of humanity in this light, a wider use of the word than Blish's.
 {% <claim type="framework" id="woh-claim-0001"> %}Its premise is that the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}, people from another planet, designed all life on Earth, humanity included{% </claim> %}.
-Our air does not suit them, and theirs would kill us ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={42}> %}3:42{% </libref> %}).
-The book says that they improved their “techniques of adaptation to the environment” from the first creatures up to man, whom they made “in our image” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={62}> %}5:62{% </libref> %}), and that their scientists, by creating life elsewhere, “were transferring their procreative instinct onto other worlds” ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={31}> %}7:31{% </libref> %}).
-From this the site infers that the Elohim carried the human kind to a planet on which they could not live themselves, by making people who could.{{ <cite id="the-book-which-tells-the-truth" text="[15]" title="The Book Which Tells the Truth 3:42; 5:62; 7:31" /> }}
+In the book our air does not suit them, and theirs would kill us ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={42}> %}3:42{% </libref> %}).
+They improved their “techniques of adaptation to the environment” from the first creatures up to man, whom they made “in our image” ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={62}> %}5:62{% </libref> %}).
+Their scientists, in creating life elsewhere, “were transferring their procreative instinct onto other worlds” ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={31}> %}7:31{% </libref> %}).
+From this the site infers that the Elohim carried the human kind to a planet whose air they could not breathe unprotected, by making people who could.{{ <cite id="the-book-which-tells-the-truth" text="[15]" title="The Book Which Tells the Truth 3:42; 5:62; 7:31" /> }}
 Evolutionary biology explains the fit between people and the Earth's air by natural selection.{{ <cite id="16" text="[16]" title="Adaptation, Understanding Evolution" /> }}
 
 {% <claim type="inferred" id="woh-claim-0065"> %}In present-day genetic engineering the site sees humanity learning the same art, with people made for other worlds as a projected later step{% </claim> %}.

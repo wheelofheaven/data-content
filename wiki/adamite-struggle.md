@@ -1,7 +1,7 @@
 +++
 title = "Adamite struggle"
 slug = "adamite-struggle"
-description = "In Wheel of Heaven the Adamites are the people of Eden and their descendants. Their history between the garden of Eden and the Flood is covered in the entry Antediluvian."
+description = "The Adamites, in Wheel of Heaven, are the people of Eden and their descendants. Their history from the garden to the Flood is covered in the entry Antediluvian."
 template = "wiki-page.html"
 toc = true
 

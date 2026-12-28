@@ -190,18 +190,23 @@ The American Society of Human Genetics states that there can be “no genetics-b
 ## In Wheel of Heaven
 
 The Raëlian books do not use the word “Adamites”.
-Wheel of Heaven gives it a meaning of its own: one people of the ancient world, the people of Eden and their descendants.
+Wheel of Heaven gives it a meaning of its own: the people of Eden in the ancient story.
+It is a name for no one now living.
 
-*The Book Which Tells the Truth* (1974) says that each human race was made by a different team of the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}, its creators of life ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={25}> %}2:25{% </libref> %}).
-One team worked at {% <wiki slug="eden"> %}Eden{% </wiki> %}, in the country now called Israel ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={28}> %}2:28{% </libref> %}); the site supposes seven teams in all, a number that the book does not give.
-Tradition makes Adam the father of all, and Wheel of Heaven reads him as the beginning of this one people.
-{% <claim type="framework" id="woh-claim-0019"> %}It reads the generations from Adam to Noah as the memory of a growing human civilization in contact with the exiled creators{% </claim> %}, whom Genesis remembers as the serpent ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={33}> %}2:33–39{% </libref> %}) and who had children with its daughters ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={51}> %}2:51–55{% </libref> %}).
-In the book its tradition outlasts the Flood.
-The same people build the {% <wiki slug="babel"> %}Tower of Babel{% </wiki> %} with the exiles' help and are scattered, and some of them prepare at {% <wiki slug="sodom-and-gomorrah"> %}Sodom and Gomorrah{% </wiki> %} an expedition against those who had wanted to destroy them ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={72}> %}2:72–78{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[30]" title="The Book Which Tells the Truth 2:25–78" /> }}
+*The Book Which Tells the Truth* (1974) says that each human race was made by a different team of the {% <wiki slug="elohim"> %}Elohim{% </wiki> %} ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={25}> %}2:25{% </libref> %}), one of which worked at {% <wiki slug="eden"> %}Eden{% </wiki> %}, in the country now called Israel ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={28}> %}2:28{% </libref> %}).
+Wheel of Heaven, which [supposes seven teams](/timeline/age-of-leo/#v-the-factional-teams-and-the-seven-races), therefore reads Adam as the beginning of one people among several, where tradition makes him the father of all.
+{% <claim type="framework" id="woh-claim-0019"> %}It reads the generations from Adam to Noah as the memory of a growing human civilization in contact with the exiled creators{% </claim> %}.
+These exiles are the group that the book identifies with the serpent of Genesis ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={33}> %}2:33–39{% </libref> %}), and they had children with the daughters of this people ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={51}> %}2:51–55{% </libref> %}).
+
+In the book a couple of each race survives the Flood ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={62}> %}2:62{% </libref> %}).
+It then calls the builders of the {% <wiki slug="babel"> %}Tower of Babel{% </wiki> %} “the people of Israel”, a later name for a people of this early time ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={72}> %}2:72{% </libref> %}).
+The exiles help them, the most learned are scattered, and some of these prepare at {% <wiki slug="sodom-and-gomorrah"> %}Sodom and Gomorrah{% </wiki> %} an expedition against those who had wanted to destroy them ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={76}> %}2:76–78{% </libref> %}).
+Wheel of Heaven takes them for the people of Eden, whose tradition had outlasted the Flood.{{ <cite id="the-book-which-tells-the-truth" text="[30]" title="The Book Which Tells the Truth 2:25–78" /> }}
 
 The site places the first humans at the threshold of the Age of Leo (11,010 to 8,850 BCE), on Yahweh's words that they “were created some 13,000 years ago” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={208}> %}*Let's Welcome the Extraterrestrials* 2:208{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[31]" title="Let's Welcome the Extraterrestrials 2:208" /> }}
-Science finds a single origin in Africa, about 300,000 years ago.{{ <cite id="29" text="[29]" title="Smithsonian, Homo sapiens" /> }}
+Science finds a single origin in Africa, about 300,000 years ago, and no support for separate beginnings.{{ <cite id="29" text="[29]" title="Smithsonian, Homo sapiens" /> }}
 
-This use of the name has nothing in common with the racist theory described above, and it ranks no one now living: all are of mixed descent.
-The first book calls the man made at Eden “the most intelligent” (2:28), which Wheel of Heaven reads as the makers' verdict on their own work.
-The second has Yahweh say that “all fear of the foreigner is the proof of a primitive level of civilization” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={42}> %}*Extraterrestrials Took Me to Their Planet* 2:42{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[32]" title="Extraterrestrials Took Me to Their Planet 2:42" /> }}
+This reading shares with the theory of people before Adam the idea of more than one beginning, and it rejects what racists made of that theory.
+Wheel of Heaven reads every people as made in the image of the Elohim in full, none above another.
+The book calls the man made at Eden “the most intelligent” (2:28) and says the same of the people of Israel (2:43; 2:72), which the site takes as the makers' verdict on their own work.
+The second book has Yahweh say that “all fear of the foreigner is the proof of a primitive level of civilization” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={42}> %}*Extraterrestrials Took Me to Their Planet* 2:42{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[32]" title="Extraterrestrials Took Me to Their Planet 2:42" /> }}

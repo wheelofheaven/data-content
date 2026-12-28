@@ -1,6 +1,6 @@
 +++
 title = "The Scrolls That Woke in Year One"
-description = "A shepherd's stone broke a jar above the Dead Sea in year one of the canon's calendar, the year after Hiroshima. What the scrolls unveiled — and why the timing fits."
+description = "A shepherd's stone broke a jar above the Dead Sea as year one of the canon's calendar was ending. What the scrolls unveiled, and why the timing fits the age."
 template = "articles-page.html"
 date = 2026-07-13
 draft = false
@@ -15,12 +15,12 @@ article_type = "explainer"
 category = "Comparative"
 author = "Zara Zinsfuss"
 author_slug = "zara-zinsfuss"
-summary = "In the winter of 1946/47 — the first year of the calendar the Raëlian canon counts from 1946, the year after the flash over Hiroshima — a Bedouin shepherd broke open a jar in a cliff above the Dead Sea and pulled out the oldest Bible manuscripts anyone had ever seen. This Explainer tells the whole story at full length: the cobbler of Bethlehem, the archbishop who claimed the scrolls came from his monastery library, the professor who authenticated them through a barbed-wire fence in the week of the UN partition vote, the classified ad in the Wall Street Journal, the intelligence officers who took the Temple Scroll from under Kando's floor in 1967, and the forty-year publication scandal that a computer and a California library finally ended in 1991. It then reads the cargo. The scrolls show a scriptural canon still open — 1 Enoch and Jubilees copied more often than Proverbs — and a biblical text still fluid, including a Deuteronomy fragment that preserves 'sons of Elohim' where the received text was edited to read 'sons of Israel,' and a commentary that applies the word elohim to a heavenly officer named Melchizedek. And it weighs the frame the canon itself supplies: that the same eighteen months which opened the atomic age also disgorged two buried libraries, the first flying-saucer wave, the transistor, the state of Israel, and the birth of the man the messages were later dictated to. The synchronicity argument is interpretive synthesis and is labeled accordingly; the manuscripts, the dates, and the quotations are checkable, and every one of them is sourced."
+summary = "In the winter of 1946/47 — as year one of the calendar that the Raëlian canon counts from 1946 came to its end — a Bedouin shepherd broke open a jar in a cliff above the Dead Sea and pulled out the oldest Bible manuscripts anyone had ever seen. This Explainer tells the whole story at full length: the cobbler of Bethlehem, the archbishop who claimed the scrolls came from his monastery library, the professor who authenticated them through a barbed-wire fence in the week of the UN partition vote, the classified ad in the Wall Street Journal, the intelligence officers who took the Temple Scroll from under Kando's floor in 1967, and the forty-year publication scandal that a computer and a California library finally ended in 1991. It then reads the cargo. The scrolls show a scriptural canon still open — 1 Enoch and Jubilees copied more often than Proverbs — and a biblical text still fluid, including a Deuteronomy fragment that preserves 'sons of Elohim' where the received text was edited to read 'sons of Israel,' and a commentary that applies the word elohim to a heavenly officer named Melchizedek. And it weighs the frame the canon itself supplies: that the same three years which opened the atomic age also disgorged two buried libraries, the first flying-saucer wave, the transistor, the state of Israel, and the birth of the man the messages were later dictated to. The synchronicity argument is interpretive synthesis and is labeled accordingly; the manuscripts, the dates, and the quotations are checkable, and every one of them is sourced."
 keywords = ["Dead Sea Scrolls", "Qumran", "Essenes", "year one", "Age of Apocalypse", "Hiroshima", "1947", "Sukenik", "Yadin", "Shrine of the Book", "1 Enoch", "Jubilees", "sons of Elohim", "Melchizedek", "Nag Hammadi", "Nabataeans", "Kando", "Teacher of Righteousness", "War Scroll"]
 references = [
     # — The canon supplying the calendar —
     { id = "the-book-which-tells-the-truth", locator = "Chapter 1, ¶47 (chosen 'after the first atomic explosion, which took place in 1945'); Chapter 5, ¶1 ('1946, year 1 of the new era') and ¶7 (the Fish Gate, Aquarius, 'if you were born in 1946, it is not by chance'); Chapter 7, ¶¶5–6 (the atomic bombs as the age's danger)" },
-    { id = "extraterrestrials-took-me-to-their-planet", locator = "the second message; the Age of Apocalypse as the age of revelation-through-science" },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "Chapter 3, ¶172 (1946 as year one); the second message; the Age of Apocalypse as the age of revelation-through-science" },
     { id = "intelligent-design-message-from-the-designers", locator = "the consolidated English edition of the three messages" },
 
     # — The scrolls themselves —
@@ -96,7 +96,7 @@ verse as coded news about "the end of days." Fragments of some nine
 hundred manuscripts would eventually come out of eleven caves in those
 cliffs. Two millennia of silence, and then jar after jar of voices.
 
-Eighteen months before the stone went into the cave, a different flash
+Some fifteen to eighteen months before the stone went into the cave, a different flash
 had gone up over a different sea. The {% <wiki slug="rael"> %}Raëlian{% </wiki> %}
 canon — the founding source material of this project — ties the
 present age to it: the messenger was chosen after the atomic explosion
@@ -116,7 +116,7 @@ chosen you.
 {% </library> %}
 
 {% <claim type="speculative" id="woh-claim-0026"> %}Set the two clocks side by side and the coincidence declares itself:
-the oldest library of the Hebrew Bible woke up in year one.{% </claim> %} This
+the oldest library of the Hebrew Bible woke up as year one was ending.{% </claim> %} This
 article is about that coincidence — what exactly surfaced, through
 whose hands it passed, why it took forty years and a scandal to reach
 the public, and what it did to our picture of scripture. The claim

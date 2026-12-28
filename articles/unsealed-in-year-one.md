@@ -1,6 +1,6 @@
 +++
 title = "Unsealed in Year One"
-description = "In year one of the new era, a Bedouin shepherd broke open a jar in a Dead Sea cave. The books inside had waited nineteen centuries for the time of the end."
+description = "As year one of the new era ended, a Bedouin shepherd broke open a jar in a Dead Sea cave. The books inside had waited nineteen centuries for the time of the end."
 template = "articles-page.html"
 date = 2026-07-17
 draft = false
@@ -15,11 +15,12 @@ article_type = "explainer"
 category = "Comparative"
 author = "Zara Zinsfuss"
 author_slug = "zara-zinsfuss"
-summary = "The companion to 'The Scrolls That Woke in Year One': that Explainer tells what happened to the jars — the discovery, the forty-year publication scandal — while this one reads what was inside them. Between November 1946 and February 1947, as year one of the era that the Raëlian canon counts from 1946 came to its end, a shepherd's stone cracked a jar above the Dead Sea and began releasing the library of a community organized around the conviction that sealed books open on schedule. Its foundational text quotes that community's own charter verse — Daniel's 'seal the book, even to the time of the end' — and reads the atomic age as the moment the seal breaks. This Explainer weighs the cargo through that frame: the books the later canon lost, kept at Qumran in bulk — Enoch in eleven Aramaic copies, Jubilees, a Book of Giants in which Gilgamesh walks among the Nephilim, the Genesis Apocryphon's drama of a child fathered by the Watchers; a 364-day calendar and a jubilee countdown that schedules the liberation of the world; and 11QMelchizedek, which names a heavenly elohim its executor. The wager is declared openly: the manuscripts and dates are established history, the canon's claims are framework, and the reading that binds them — that what these books say is addressed to the era that unsealed them — is this article's own labeled speculation."
+summary = "The companion to 'The Scrolls That Woke in Year One': that Explainer tells what happened to the jars — the discovery, the forty-year publication scandal — while this one reads what was inside them. Between November 1946 and February 1947, as year one of the era that the Raëlian canon counts from 1946 came to its end, a shepherd's stone cracked a jar above the Dead Sea and began releasing the library of a community organized around the conviction that sealed books open on schedule. Its foundational text quotes that community's own charter verse — Daniel's 'seal the book until the time of the end' — and reads the atomic age as the moment the seal breaks. This Explainer weighs the cargo through that frame: the books the later canon lost, kept at Qumran in bulk — Enoch in eleven Aramaic copies, Jubilees, a Book of Giants in which Gilgamesh walks among the Nephilim, the Genesis Apocryphon's drama of a child fathered by the Watchers; a 364-day calendar and a jubilee countdown that schedules the liberation of the world; and 11QMelchizedek, which names a heavenly elohim its executor. The wager is declared openly: the manuscripts and dates are established history, the canon's claims are framework, and the reading that binds them — that what these books say is addressed to the era that unsealed them — is this article's own labeled speculation."
 keywords = ["Dead Sea Scrolls", "Qumran", "1947", "1946", "year one", "Raëlian calendar", "Age of Apocalypse", "Daniel 12", "sealed book", "1 Enoch", "Jubilees", "Book of Giants", "11QMelchizedek", "Melchizedek", "Psalm 82", "4QDeutj", "divine council", "364-day calendar", "jubilee", "Genesis Apocryphon", "New Jerusalem", "Great Isaiah Scroll"]
 references = [
     # — The canon under comparison —
     { id = "the-book-which-tells-the-truth", locator = "Chapter 1, ¶47 (the messenger chosen after the 1945 explosion, born 1946); Chapter 2, ¶55 (the creators and the daughters of men); Chapter 3 (¶¶221–227: the Daniel 12 'sealed book' passages and their unsealing 'now'; ¶225: the recreation of Israel as sign); Chapter 5 (¶1: '1946, year 1 of the new era'; ¶¶3–8: the Fish Gate and the end of the world of the Church)" },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "Chapter 3, ¶172 (1946 as year one)" },
     { id = "intelligent-design-message-from-the-designers", locator = "the consolidated English edition of the three messages" },
 
     # — Primary Qumran texts and translations —
@@ -112,8 +113,8 @@ calendar year 1946. Claude Vorilhon — {% <wiki slug="rael"> %}Raël{% </wiki> 
 was born in it, on September 30. And somewhere in the winter that
 closed it, a shepherd's stone cracked a jar,
 and books sealed since the year 68 began coming back into the light. The
-companion article weighs the *timing* of that return — the year-one
-cluster of the bomb, the saucers, the transistor, and the reborn state
+companion article weighs the *timing* of that return — the cluster
+around year one of the bomb, the saucers, the transistor, and the reborn state
 of Israel — and there is no need to re-argue it here. This Explainer
 takes the frame one layer inward, into the writing itself: not when the
 jars opened, but what the community had sealed inside them, and how much
@@ -132,9 +133,9 @@ a quotation. When the foundational text works through the book of
 Daniel, it reproduces the angel's closing instruction to the prophet:
 
 {% <library book="the-book-which-tells-the-truth" chapter={3} verse={222}> %}
-«But thou, O Daniel, shut up the words, and seal the book, even to the
-time of the end: many shall run to and fro, and knowledge shall be
-increased.» (Daniel, XII-4)
+«And you, Daniel, keep these words secret and seal the book until the
+time of the end. Many will search here and there, and knowledge will
+increase.»
 {% </library> %}
 
 And the gloss that follows is the canon's entire theory of revelation in
@@ -173,15 +174,15 @@ final generation it could not know. Either way, the physical fact is
 strange enough to state plainly. {% <claim type="speculative" id="woh-claim-0026"> %}A community obsessed with the
 scheduled unsealing of books sealed its own books in jars; the jars
 outlasted the community, its temple, its empire, and its language's
-vowels; and they opened in the first year of an era whose founding text
+vowels; and they opened as the first year closed of an era whose founding text
 quotes, as its charter, the verse about the book sealed until the time
-of the end.{% </claim> %} Daniel again, eight verses later, as the canon quotes him:
-*"Go thy way, Daniel: for the words are closed up and sealed till the
-time of the end"*
+of the end.{% </claim> %} Daniel again, five verses later, as the canon quotes him:
+*"Go, Daniel, for these words are secret and sealed until the times of
+the end"*
 ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={226}> %}TBWTT 3:226{% </libref> %}).
 
 The scrolls did not come back alone, and the companion article documents
-the year-one cluster in full — the bomb, ENIAC, the saucers over Mount
+the cluster around year one in full — the bomb, the saucers over Mount
 Rainier, the transistor, and the state of Israel voted into being the
 same week Sukenik carried the War Scroll home from Bethlehem. The canon
 reads that window as an era of unveiling opening in 1946, keyed to
@@ -471,8 +472,9 @@ labeled accordingly, here as everywhere in this corpus.
 The speculative layer is this article's own, and it can now be stated
 in full: that the timing of the unsealing belongs with its contents.
 Daniel's angel, in the verse the canon quotes as its charter, gave two
-signs for the time when the sealed words would open — *many shall run
-to and fro, and knowledge shall be increased* — a sentence that reads,
+signs for the time when the sealed words would open — in the old
+English wording *many shall run to and fro, and knowledge shall be
+increased* — a sentence that reads,
 from year eighty-one, like a summary of the constellation of 1947: the
 running to and fro of a species suddenly supersonic, transistorized,
 and airborne over Mount Rainier; the increase of knowledge in a
@@ -489,8 +491,8 @@ can choose with clear eyes.
 But it will close inside its own frame, as its siblings do. The men of
 Qumran counted jubilees toward a liberation executed by an elohim of
 the council; they hid their library from the legions and went into the
-dark still counting. Nineteen centuries later, in the first year of an
-era counted from a pillar of fire, a shepherd heard their pottery
+dark still counting. Nineteen centuries later, as the first year closed of
+an era that began after a pillar of fire, a shepherd heard their pottery
 break. The books came up; the state came back; the language revived;
 the dome rose over the oldest Isaiah while the black wall kept its
 station opposite, because the war of light and darkness is not
@@ -509,11 +511,11 @@ by a boy with a stone — right on time.
 - [The Scrolls That Woke in Year
   One](/articles/the-scrolls-that-woke-in-year-one/), the companion
   Explainer — what *happened* to the jars: the discovery, the forty-year
-  publication scandal, and the year-one synchronicity in full.
+  publication scandal, and the synchronicity around year one in full.
 - The {% <wiki slug="apocalypse"> %}Apocalypse{% </wiki> %} entry, for the
   full framework treatment of 1946 as the opening of the era of
   unveiling, and the [Age of Aquarius](/timeline/age-of-aquarius/)
-  chapter of the Timeline for the year-one cluster in its precessional
+  chapter of the Timeline for the cluster around year one in its precessional
   setting.
 - The corpus's [Book of Enoch](/library/book-of-enoch/) and
   [Jubilees](/library/book-of-jubilees/) translations, for the two
