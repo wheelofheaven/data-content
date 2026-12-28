@@ -1,388 +1,139 @@
 +++
 title = "Forerunners"
 slug = "forerunners"
-description = "Forerunners are, in the Wheel of Heaven framework, the functional class of prophets and visionaries whose missions prepare the way for a more central figure to follow — the preparatory sub-class within the roughly forty-prophet lineage the corpus tracks, distinct from the age-inaugural prophets Moses, Jesus, and Raël. John the Baptist, cast by the Gospels as the herald of Jesus in fulfilment of Malachi 3:1 and Isaiah 40:3, is the model. The framework extends the pattern to the opening of the Aquarian age, reading the wider nineteenth- and twentieth-century religious and cultural matrix, the Babi and Baha'i movements among it as comparative material, as the preparation that made Claude Vorilhon's reported 1973 contact receivable."
+description = "Forerunners is a term used by Wheel of Heaven for prophets who prepare the way for a greater one, on the model of John the Baptist before Jesus in the Gospels."
 template = "wiki-page.html"
 toc = true
 
 [extra]
-editorial_pass = "2026-07"
+editorial_pass = "2026-12"
 claim_type = "speculative"
 core_claim_ids = ["woh-claim-0052"]
 core_versions = { woh-claim-0052 = "0.1.0" }
 category = "Symbolism & Motifs"
 entry_type = "concept"
-alternative_names = ["Forerunners", "Forerunner", "prodromos (Greek πρόδρομος, 'one who runs ahead')", "preparator", "way-preparer", "the messenger before"]
-timeline = ["age-of-aries", "age-of-pisces", "age-of-aquarius"]
+timeline = ["aries", "pisces", "aquarius"]
+summary = "Forerunners is a term used by Wheel of Heaven for prophets whose mission is to prepare the way for a greater one. The model is John the Baptist, whom the Gospels present as the messenger sent ahead of Jesus. Several religions know comparable figures, among them the Báb, the herald of Bahá'u'lláh."
+alternative_names = ["Forerunner", "Precursor", "Prodromos (Greek πρόδρομος)"]
 see_also = [
-    { title = "Raël", path = "wiki/rael", description = "The Aquarian-age inaugural figure whose reception the late-Piscean Forerunners prepared." },
-    { title = "Prophet", path = "wiki/prophet", description = "The broader category within which Forerunners function as the preparatory sub-class." },
-    { title = "Elijah", path = "wiki/elijah", description = "The Hebrew Bible Forerunner whose promised return was applied to John the Baptist." },
-    { title = "Cosmic Chain", path = "wiki/cosmic-chain", description = "The entry the pre-Elohim creator content belongs to, kept distinct from Forerunners." },
-    { title = "Apocalypse", path = "wiki/apocalypse", description = "The Aquarian-age revelation phase toward which the preparatory missions point." },
-    { title = "Embassy", path = "wiki/embassy", description = "The alliance-contact goal the Forerunners' cultural preparation ultimately serves." },
-    { title = "The Signature and the Designers", path = "/articles/the-signature-and-the-designers/", description = "The chain of makers with no first link, read as the canon's answer to the regress both Dawkins and Meyer demand a bottom for." },
-    { title = "The Forty Chairs", path = "articles/the-forty-chairs", description = "The criteria-governed census of the roughly forty seated representatives, and the frontier cases it marks for review." }
+    { title = "Prophet", path = "/wiki/prophet/", description = "The office of the messenger in Israel and in later religions." },
+    { title = "Elijah", path = "/wiki/elijah/", description = "The prophet whose return is announced in Malachi." },
+    { title = "Jesus", path = "/wiki/jesus/", description = "The preacher from Galilee who was baptized by John." },
+    { title = "List of Prophets and Religions", path = "/wiki/list-of-prophets-and-religions/", description = "Prophets and founders with their traditions and dates." },
+    { title = "Raël", path = "/wiki/rael/", description = "The founder of the Raëlian movement, called the last of the prophets in its books." },
+    { title = "Apocalypse", path = "/wiki/apocalypse/", description = "The literature of revelation and its hopes for the end of the age." },
+    { title = "Age of Pisces", path = "/timeline/age-of-pisces/", description = "The timeline chapter with John the Baptist and the Báb." }
+]
+references = [
+    { id = "gospel-of-mark", locator = "1:2–8; 9:11", note = "Quoted, like the other New Testament books and Isaiah, from the American Standard Version of 1901 in the library." },
+    { title = "A Greek-English Lexicon of the New Testament, entry πρόδρομος", author = "Joseph Henry Thayer", date = "1889", url = "https://biblehub.com/greek/4274.htm", note = "Read directly in the online copy." },
+    { title = "Nativity of the Holy Glorious Prophet, Forerunner and Baptist, John", author = "Orthodox Church in America", url = "https://www.oca.org/saints/lives/2026/06/24/101800-nativity-of-the-holy-glorious-prophet-forerunner-and-baptist-john", note = "Read directly. The church's own account for the feast of 24 June." },
+    { title = "St. John the Baptist, in The Catholic Encyclopedia, vol. 8", author = "Charles L. Souvay", date = "1910", url = "https://www.newadvent.org/cathen/08486b.htm", note = "Read directly." },
+    { title = "Malachi 3, in The Holy Scriptures According to the Masoretic Text", author = "Jewish Publication Society of America", date = "1917", url = "https://mechon-mamre.org/p/pt/pt2403.htm", note = "Read directly with the Hebrew text." },
+    { title = "Malachi, Book of, in Encyclopaedia Judaica, 2nd edition", date = "2007", url = "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/malachi-book", note = "Read directly. On the date of the book." },
+    { title = "Isaiah, in Encyclopedia of Religion, 2nd edition", author = "Yehoshua Gitay", date = "1987, reprinted 2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/isaiah", note = "Read directly. On the anonymous author of chapters 40 to 55." },
+    { title = "Why Do the Scribes Say That Elijah Must Come First?, Journal of Biblical Literature 100", author = "Morris M. Faierstein", date = "1981", locator = "pp. 75–86", note = "Cited through Allison." },
+    { title = "Elijah Must Come First, Journal of Biblical Literature 103", author = "Dale C. Allison", date = "1984", locator = "pp. 256–258", url = "https://gospelstudies.org.uk/biblicalstudies/pdf/jbl/1984_allison.pdf", note = "Read directly. Reply to Faierstein." },
+    { title = "John the Baptist, in Encyclopaedia Judaica, 2nd edition", author = "Shimon Gibson", date = "2007", url = "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/john-baptist", note = "Read directly." },
+    { title = "John the Baptist, in Critical Dictionary of Apocalyptic and Millenarian Movements", author = "Nathan Shedd", date = "2021", url = "https://www.cdamm.org/articles/john-the-baptist", note = "Read directly. Surveys the sources and the debate, with the views of Meier, Marcus, Webb and others." },
+    { title = "Jewish Antiquities 18.116–119", author = "Flavius Josephus", date = "93–94 CE", url = "https://www.gutenberg.org/ebooks/2848", note = "Read directly in William Whiston's translation." },
+    { title = "John the Baptist, in Encyclopedia of Religion, 2nd edition", author = "Walter Wink", date = "1987, reprinted 2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/john-baptist", note = "Read directly." },
+    { title = "Messiah, in The Jewish Encyclopedia", author = "Joseph Jacobs and Moses Buttenwieser", date = "1901–1906", url = "https://www.jewishencyclopedia.com/articles/10729-messiah", note = "Read directly. Section on the Messiah son of Joseph." },
+    { title = "A New Hermeneutical Approach to the Qur'an with Special Reference to the Narrative of Prophet Yaḥyā, Religions 13, no. 982", author = "Hakan Çoruh", date = "2022", url = "https://www.mdpi.com/2077-1444/13/10/982", note = "Read directly." },
+    { title = "Mandaean Religion, in Encyclopedia of Religion, 2nd edition", author = "Jorunn Jacobsen Buckley and Ezio Albrile", date = "1987 and 2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/mandaean-religion", note = "Read directly." },
+    { title = "Saoshyant, in Encyclopedia of Religion, 2nd edition", author = "Gherardo Gnoli", date = "1987, reprinted 2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/saoshyant", note = "Read directly." },
+    { title = "Bābīs and Bahāʾīs, in Encyclopedia of Religion, 2nd edition", author = "Manfred Hutter", date = "2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/babis", note = "Read directly, two articles." },
+    { title = "The Báb: Herald of the Bahá'í Faith", author = "Bahá'í International Community", url = "https://www.bahai.org/the-bab/", note = "Read directly. The community's own account." },
+    { title = "The Kitáb-i-Íqán (The Book of Certitude)", author = "Bahá'u'lláh, translated by Shoghi Effendi", date = "about 1862", url = "https://www.gutenberg.org/ebooks/16983", note = "Read directly. The passage on the signs in the visible and the invisible heaven." },
+    { title = "Elias, in Guide to the Scriptures", author = "The Church of Jesus Christ of Latter-day Saints", url = "https://www.churchofjesuschrist.org/study/scriptures/gs/elias?lang=eng", note = "Read directly. The church's own reference work." },
+    { title = "Elias, in Encyclopedia of Mormonism", author = "George A. Horton, Jr.", date = "1992", url = "https://eom.byu.edu/index.php/Elias", note = "Read directly." },
+    { id = "the-book-which-tells-the-truth", locator = "3:302; 4:2", note = "Paragraphs as numbered in the library." },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "2:62; 2:121", note = "Paragraphs as numbered in the library." }
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Functional category within the broader Prophet framework; prophets and visionaries whose missions prepare the way for a subsequent, more central figure"],
-    ["principal_source", "Inherited from biblical usage rather than named in the Raëlian canon; the corpus engages the category through specific figures (John the Baptist, the Bab, Elijah, the nineteenth-century Babi and Baha'i material) and through the timeline material on the late-Piscean preparation for the Aquarian-age contact"],
-    ["biblical_grounding", "Malachi 3:1 ('Behold, I will send my messenger, and he shall prepare the way before me'); Isaiah 40:3 ('A voice cries in the wilderness: prepare the way of Yahweh'); Malachi 4:5-6 (Elijah's return before the day of Yahweh); Mark 1:2-3, Matthew 3:1-3, Luke 3:1-6, John 1:6-8 and 1:19-28 (John the Baptist as forerunner of Jesus)"],
-    ["core_corpus_articulation", "Preparatory rather than inaugural prophets; they cultivate the cultural conditions in which a subsequent age-inaugural mission can be received, as John the Baptist prepared first-century Judea for Jesus"],
-    ["principal_forerunners", "John the Baptist (forerunner of Jesus); the Bab (self-designated forerunner of Baha'u'llah); Elijah (Hebrew Bible forerunner tradition)"],
-    ["aquarian_age_preparation_focus", "The nineteenth- and twentieth-century groundwork the corpus reads as preparation for the reported December 1973 contact: the nineteenth-century religious founders, read as comparative material; the Theosophical and esoteric revival (Blavatsky and successors); the mid-century UFO-contactee tradition (Adamski, Van Tassel, Menger, Fry); and the broader matrix of science fiction, the space race, and 1960s counterculture"],
-    ["distinguished_from", "Age-inaugural prophets (Moses, Jesus, Raël); the pre-Elohim creator civilization (treated in the Cosmic Chain entry); the Latter-day Saint 'forerunner' usage for figures of the pre-mortal existence"],
-    ["status_in_framework", "A preparatory sub-category within the prophet institution; a recurring pattern the corpus reads across age-transitions, with its principal weight on the late-Piscean preparation for the Aquarian age. The category is the project's synthesis; the Raëlian canon does not use the term."],
+    ["type", "Term used by Wheel of Heaven; a speculative grouping of prophets"],
+    ["meaning", "A prophet who prepares the way for a greater one"],
+    ["model", "John the Baptist before Jesus"],
+    ["key_passage", "Mark 1:2–8, after Malachi 3:1 and Isaiah 40:3"],
+    ["greek", "Prodromos (πρόδρομος), one who runs ahead"],
+    ["comparable_figures", "Elijah, the Messiah son of Joseph, the Báb"],
 ]
 +++
 
-**Forerunners** are, in the Wheel of Heaven framework, the functional class of
-prophets and visionaries whose missions *prepare the way* — figures who ready a
-population for a more central figure still to come rather than delivering the
-age-defining message themselves. The model is John the Baptist, whom the Gospels
-cast as the herald of Jesus in fulfilment of the old preparation prophecies. The
-pattern the framework draws from him runs in both directions: backward, through
-the Hebrew prophets who cultivated messianic expectation across the Aries age,
-and forward, through the nineteenth- and twentieth-century figures whose cultural
-groundwork the corpus reads as preparation for the Aquarian-age contact of 1973.
-{% <claim type="speculative" id="woh-claim-0052"> %}Within the roughly forty-figure [prophet](../prophet/) lineage the framework
-tracks, Forerunners are the preparatory sub-class — not the inaugurators of an
-age ([Moses](../moses/), [Jesus](../jesus/), [Raël](../rael/)) but the ones who
-make an inauguration receivable.{% </claim> %}
-
-"Forerunner" is inherited vocabulary, not a term of the Raëlian canon. The source
-material does not use it; the corpus adopts it from the biblical-theological
-tradition that already had a word for the role and reads the pattern it names
-onto the prophetic institution. The category is therefore a synthesis — a way of
-grouping figures the canon treats one at a time — and this entry labels it as
-such rather than presenting it as a settled doctrine.
-
-## Etymology and naming
-
-The English *forerunner* renders a cluster of older terms. The Greek **πρόδρομος**
-(*prodromos*, "one who runs ahead") joins πρό (*pro*, "before") to δρόμος
-(*dromos*, "running") and was used in classical Greek for a military scout, a
-herald announcing a dignitary, or the "first fruit" that precedes the harvest.
-The New Testament applies it once, and to Jesus rather than John (Hebrews 6:20),
-but later Christian usage fixes it on John the Baptist, and the Eastern Orthodox
-tradition still names him *Prodromos* as a standing liturgical title.
-
-The Hebrew equivalent is **מַלְאָךְ** (*malakh*, "messenger, envoy") — the word
-behind Malachi 3:1's *malakhi*, "my messenger," and behind the prophet's own name
-(Malachi is literally "my messenger"). The same term runs from human courier to
-prophet to the "angelic" messenger of English Bibles. The Latin **praecursor**
-("one who runs before") carries the sense into the Vulgate and, through it, into
-the Romance and Germanic languages: French *précurseur*, Italian *precursore*,
-Spanish *precursor*, German *Vorläufer* (a direct calque, *vor* + *Läufer*),
-Russian *predtecha*. The English "forerunner" appears around 1300, applied first
-to John and later broadened to any preparatory figure.
-
-One usage should be kept apart. The Latter-day Saint tradition sometimes speaks of
-"forerunners" for figures of the pre-mortal existence who prepared conditions for
-a later prophetic mission; that is a distinct theological idea within Mormon
-cosmology and does not map onto the sense used here, which is the older
-prophet-who-prepares-the-way.
-
-## The biblical pattern
-
-The idea has a compact scriptural core. **Malachi 3:1** supplies the governing
-image:
-
-> "Behold, I will send my messenger (*malakhi*), and he shall prepare the way
-> before me: and Yahweh, whom ye seek, shall suddenly come to his temple."
-
-The verb translated "prepare the way" — from *panah*, to turn or clear away
-obstacles — and its sequence (messenger first, the awaited coming second) fix the
-shape of the role. **Isaiah 40:3** gives the same figure a setting:
-
-> "The voice of him that crieth in the wilderness, Prepare ye the way of Yahweh,
-> make straight in the desert a highway for our God."
-
-A third text names a specific forerunner: **Malachi 4:5–6** promises that Elijah
-will be sent "before the coming of the great and dreadful day of Yahweh" — a
-prophecy that becomes the seed of an enduring Jewish expectation, preserved
-liturgically in the Passover seder's cup for Elijah.
-
-The Gospels braid these strands together and tie them to a single figure. **Mark
-1:2–3** opens by combining the Malachi messenger with the Isaiah voice and
-applying both to John the Baptist; Matthew 3:1–3, Luke
-3:1–6, and John 1:6–8, 19–28 repeat the identification. Jesus makes the link to
-Elijah explicit — "if ye will receive it, this is Elias, which was for to come"
-(Matthew 11:14) — and John caps the pattern with the line that states the
-forerunner's whole logic: **"He must increase, but I must decrease"** (John 3:30).
-The one who prepares the way yields to the one he announces; his mission is
-complete precisely when the central figure's begins.
-
-## The Wheel of Heaven reading
-
-The framework reads prophecy not as a category of religious experience but as an
-institution: roughly forty human interlocutors whom the [Elohim](../elohim/)
-alliance selected across history to maintain contact with Earth, each suited to
-the cultural moment at which they appeared (the full account lives in the
-[Prophet](../prophet/) entry). Set against that institution, the Forerunner
-category names a division of labour within it. Some prophets *inaugurate* an age's
-mission — Moses opens the Aries age, Jesus the Piscean, Raël the Aquarian — and
-deliver its defining content. Others *prepare the ground* for an inauguration
-still to come. Forerunners are the second kind.
-
-On this reading John the Baptist is the clearest case: he did not deliver Jesus's
-teaching but cultivated the repentance-and-expectation in first-century Judea into
-which that teaching could land. The Hebrew prophets, taken together, are read as
-the cumulative forerunner of the Aries-to-Pisces transition — centuries of
-messianic anticipation that made a Piscean-age mission legible when it came. And
-within the Piscean age the pattern recurs in miniature in the **Bab** (Mirza Ali
-Muhammad Shirazi, 1819–1850), who declared himself in 1844 the forerunner of "He
-whom God shall make manifest," a figure the Baha'i tradition
-identifies with Baha'u'llah. The Bab is the one place where a forerunner is not an
-interpretive label applied afterward but a role the figure claimed for himself.
-
-**[Elijah](../elijah/)** occupies a special position. The corpus reads his
-translation "by a whirlwind into heaven" in a chariot of fire (2 Kings 2:11) as a
-physical removal to the Elohim home world rather than a death, consistent with the
-framework's broader account of prophets preserved there; his promised return
-(Malachi 4:5–6) is then read as a functional expectation that John the Baptist
-fulfils. Jesus's own statement is taken at the level it states: John is Elijah
-"functionally," the figure who does what the Elijah prophecy designated, not a
-literal reincarnation of a man the framework holds to be alive elsewhere.
-
-### The Aquarian-age preparation
-
-The reading's distinctive move is to carry the forerunner pattern forward to the
-opening of the Aquarian age. The corpus treats the late Piscean centuries as a
-long preparation phase for the contact Claude Vorilhon (Raël) reports receiving on
-13 December 1973, at the crater of Puy de Lassolas near Clermont-Ferrand in the
-Auvergne. On this account several nineteenth-century religious founders are read as
-comparative material. **Joseph Smith** (1805–1844), founder of the Latter-day
-Saint movement, is named by Raël, in his commentary, among the envoys of the
-creators (LWTE-3:27), with no seat at the table, no number and no forerunner
-role; the **Bab** (1819–1850) and **Baha'u'llah** (1817–1892) are not named in
-the canon. Their movements, in combination, reopened the cultural possibility of new prophecy after the long
-assumption — shared by Judaism, Christianity, and Islam alike — that the age of
-prophets had closed. The Baha'i emphasis in particular, on progressive revelation
-through a succession of messengers appearing across many traditions, prefigures
-the pluriform picture the corpus later states more directly.
-
-Around those figures the framework reads a wider cultural matrix, and here its
-voice shifts from the direct register it uses for canon-internal claims to a
-deliberately cautious one. The **Theosophical** revival — Helena Blavatsky
-(1831–1891) and her successors — popularised the notion of advanced beings
-guiding human evolution and of many inhabited worlds, ideas that loosely prefigure
-the corpus's cosmology. The mid-century **UFO-contactee** tradition — George
-Adamski (1891–1965), George Van Tassel (1910–1978), Howard Menger (1922–2009),
-Daniel Fry (1908–1992), and others — supplied the narrative template of a human
-who meets extraterrestrial visitors and returns with a message. The corpus does
-*not* endorse these as genuine alliance contacts. It reads them honestly as a
-mixed record — some possibly-genuine perception alongside a great deal of
-elaboration, misinterpretation, and, in places, fabrication — whose value was not
-in their content but in the cultural conditioning they performed. By 1973 the
-broader matrix of science fiction, the space race, and the 1960s counterculture
-had produced a generation for whom a reported contact could register as a
-recognisable kind of event rather than an unclassifiable anomaly.
-
-The rhythm the framework proposes is therefore consistent across ages:
-a **preparation phase**, in which forerunners cultivate receptive conditions, is
-followed by a **disclosure phase**, in which an inaugural prophet delivers the
-mission. John did not predict the specifics of Jesus's message; he readied the
-ground for it. In the same way, the late-Piscean figures are not read as having
-predicted Raël's content but as having prepared the matrix in which it could be
-received. The 1973 contact is read as the disclosure that all of this preparation
-pointed toward, and the [Embassy](../embassy/) the source material requests as the
-mission's intended end — the moment the [Apocalypse](../apocalypse/), in the
-framework's technical sense of an unveiling, is meant to make possible.
-
-### What a Forerunner is not
-
-Two distinctions keep the category clean. First, "Forerunner" here means a
-prophet-who-prepares-the-way; it does not refer to the pre-Elohim creator
-civilisation — the older makers who, in the framework, preceded the Elohim
-themselves. That is a genuinely distinct subject, and it belongs to the
-[Cosmic Chain](../cosmic-chain/) entry, not under this heading. Second, the
-category is the project's own synthesis. Because the canon does not use the word,
-the cross-age Forerunner pattern — and especially its extension to the Aquarian
-preparation — is offered as interpretation rather than as a claim resting on any
-single source. The canon-internal pieces it rests on (the prophet institution, the
-selection of the named figures) can be stated directly; the pattern assembled from
-them is labelled speculative on purpose.
-
-## Comparative and critical perspectives
-
-The framework's reading sits alongside a substantial body of scholarship rather
-than in place of it.
-
-- **The historical John the Baptist.** Mainstream New Testament scholarship — John
-  P. Meier's *A Marginal Jew* (vol. 2), Joan Taylor's *The Immerser*, Robert
-  Webb's *John the Baptizer and Prophet* — treats John as a historical figure of
-  Second Temple Judaism and reads the Malachi-and-Elijah identifications as the
-  Gospel writers' typological framing rather than as literal fulfilment. The
-  framework does not dispute the historical reconstruction; it differs on what the
-  preparation motif ultimately records.
-- **Jewish and Christian reception.** Jewish tradition preserves the Elijah-return
-  expectation in the Talmud and in the Passover cup of Elijah; the Christian
-  tradition, and the Eastern Orthodox liturgy in particular, keeps *Prodromos* as
-  John's proper title. Both are registered here in their own terms.
-- **Islam.** The Quran honours Yahya (John the Baptist) as a prophet in his own
-  right (suras 3, 6, 19, 21) rather than as a herald subordinate to Jesus — a real
-  difference in emphasis the framework preserves rather than flattens.
-- **Baha'i.** The Bab's self-designation as the forerunner of Baha'u'llah is the
-  one living, explicit forerunner doctrine among the traditions surveyed, developed
-  across Baha'u'llah's own writings and in Shoghi Effendi's *God Passes By*. The
-  canon does not name the Bab or Baha'u'llah; the corpus engages this material
-  comparatively, as broadly congruent while noting that Baha'i theology
-  elevates its Manifestations in a way the framework's biological-prophet reading
-  does not.
-- **UFO-contactee scholarship.** Academic study of the contactees — Jacques
-  Vallée's *Passport to Magonia*, Christopher Partridge's edited *UFO Religions*,
-  George Chryssides's reference work on new religious movements — treats them as a
-  sociological and folkloric phenomenon. The framework draws on this literature
-  descriptively, to characterise the cultural matrix, without adopting the
-  contactee narratives as evidence.
-- **Cross-cultural preparation figures.** Other traditions carry structurally
-  similar figures: the Buddhist **Maitreya**, the buddha-yet-to-come; the
-  Zoroastrian **Saoshyant**, a future saviour; various heralds and
-  dynasty-announcing figures across cultures. The framework reads the recurrence as
-  a possible convergence — several traditions preserving the memory of a real
-  preparation practice — while mainstream comparative religion accounts for it
-  through common narrative structure, cultural diffusion, and independent
-  invention. That comparative claim is the most speculative part of the reading and
-  is presented as such.
-
-The honest summary is that mainstream scholarship reads the whole forerunner motif
-as a literary and theological pattern — a way traditions frame a central figure by
-giving him a herald — while the framework reads it as the trace of an actual
-preparation practice within the prophetic institution. The two readings share the
-same texts and diverge on what those texts finally record; the Wheel of Heaven
-position is candid that its cross-age synthesis extends beyond what any single
-source states.
-
-## See also
-
-- [Prophet](../prophet/)
-- [Raël](../rael/)
-- [Elijah](../elijah/)
-- [Jesus](../jesus/)
-- [Moses](../moses/)
-- [Muhammad](../muhammad/)
-- [Elohim](../elohim/)
-- [Yahweh](../yahweh/)
-- [Apocalypse](../apocalypse/)
-- [Embassy](../embassy/)
-- [Cosmic Chain](../cosmic-chain/)
-- [Hebrew Bible](../hebrew-bible/)
-- [Message from the Designers](../message-from-the-designers/)
-- [Age of Aries](../../timeline/age-of-aries/)
-- [Age of Pisces](../../timeline/age-of-pisces/)
-- [Age of Aquarius](../../timeline/age-of-aquarius/)
-
-## References
-
-### Principal Raëlian source
-
-Vorilhon, Claude (Raël). *Le Livre qui dit la vérité*. 1974. The first book of the canon; the table scene of some forty representatives is in the second (ETTMTTP-2:64).
-
-Vorilhon, Claude (Raël). *Les Extra-Terrestres m'ont emmené sur leur planète*. 1975.
-
-Vorilhon, Claude (Raël). *Accueillir les Extra-Terrestres*. 1979.
-
-Vorilhon, Claude (Raël). *Message from the Designers*. Tagman Press, 2005. The consolidated English-language edition.
-
-### Hebrew Bible and New Testament primary text
-
-The Hebrew Bible. Malachi 3:1, 4:5-6; Isaiah 40:3; and related references. Various translations and editions.
-
-The New Testament. Matthew 3:1-17, 11:14, 17:1-13; Mark 1:1-11, 9:2-13; Luke 1:5-25, 1:57-80, 3:1-22; John 1:6-8, 1:19-28, 3:22-36; Acts 1:5, 11:16, 13:24-25, 19:1-7. Various translations and editions.
-
-### Mainstream biblical-scholarly engagement
-
-Meier, John P. *A Marginal Jew: Rethinking the Historical Jesus*. Volume 2. Doubleday, 1994.
-
-Taylor, Joan E. *The Immerser: John the Baptist within Second Temple Judaism*. Eerdmans, 1997.
-
-Webb, Robert L. *John the Baptizer and Prophet: A Socio-Historical Study*. Sheffield Academic Press, 1991.
-
-Hill, Andrew E. *Malachi*. Anchor Bible. Doubleday, 1998.
-
-Blenkinsopp, Joseph. *Isaiah 40-55*. Anchor Bible. Doubleday, 2002.
-
-### Baha'i tradition
-
-The Bab. *Selections from the Writings of the Bab*. Baha'i World Centre, 1976.
-
-Baha'u'llah. *The Kitáb-i-Iqán* (*The Book of Certitude*). 1862.
-
-Effendi, Shoghi. *God Passes By*. Baha'i Publishing Trust, 1944.
-
-Smith, Peter. *The Baha'i Faith: A Short History*. Oneworld, 1996.
-
-### Latter-day Saint engagement
-
-Smith, Joseph. *The Book of Mormon*. Joseph Smith Translation, 1830.
-
-Smith, Joseph. *Doctrine and Covenants*. 1833 et seq.
-
-Bushman, Richard Lyman. *Joseph Smith: Rough Stone Rolling*. Knopf, 2005.
-
-### Theosophical Society
-
-Blavatsky, H. P. *Isis Unveiled*. 1877.
-
-Blavatsky, H. P. *The Secret Doctrine*. 1888.
-
-Campbell, Bruce F. *Ancient Wisdom Revived: A History of the Theosophical Movement*. University of California Press, 1980.
-
-### Twentieth-century UFO contactees
-
-Adamski, George, and Desmond Leslie. *Flying Saucers Have Landed*. T. Werner Laurie, 1953.
-
-Adamski, George. *Inside the Space Ships*. Abelard-Schuman, 1955.
-
-Van Tassel, George. *I Rode a Flying Saucer!*. New Age, 1952.
-
-Menger, Howard. *From Outer Space to You*. Saucerian Books, 1959.
-
-Fry, Daniel. *The White Sands Incident*. New Age, 1954.
-
-Bethurum, Truman. *Aboard a Flying Saucer*. DeVorss, 1954.
-
-Angelucci, Orfeo. *The Secret of the Saucers*. Amherst Press, 1955.
-
-### Academic UFO contactee scholarship
-
-Vallée, Jacques. *Passport to Magonia: From Folklore to Flying Saucers*. Henry Regnery, 1969.
-
-Partridge, Christopher, ed. *UFO Religions*. Routledge, 2003.
-
-Chryssides, George D. *Historical Dictionary of New Religious Movements*. 2nd ed. Scarecrow, 2012.
-
-Saliba, John A. "UFO Contactee Phenomena from a Sociopsychological Perspective." In *The Gods Have Landed*, ed. James R. Lewis. SUNY Press, 1995.
-
-### Esoteric-tradition scholarship
-
-Hanegraaff, Wouter J. *New Age Religion and Western Culture: Esotericism in the Mirror of Secular Thought*. E. J. Brill, 1996.
-
-### Ancient-astronaut tradition
-
-von Däniken, Erich. *Chariots of the Gods? Unsolved Mysteries of the Past*. G. P. Putnam's Sons, 1968.
-
-Sitchin, Zecharia. *The 12th Planet*. Stein and Day, 1976.
-
-Biglino, Mauro. *Various works* (Italian-language scholarship).
-
-### Cross-cultural comparative scholarship
-
-Eliade, Mircea. *Patterns in Comparative Religion*. Sheed & Ward, 1958.
-
-### Web resources
-
-"Forerunner (theology)." *Wikipedia*. <https://en.wikipedia.org/wiki/Forerunner_(theology)>.
-
-"John the Baptist." *Wikipedia*. <https://en.wikipedia.org/wiki/John_the_Baptist>.
-
-"Báb." *Wikipedia*. <https://en.wikipedia.org/wiki/B%C3%A1b>.
-
-"Theosophical Society." *Wikipedia*. <https://en.wikipedia.org/wiki/Theosophical_Society>.
-
-"UFO contactee." *Wikipedia*. <https://en.wikipedia.org/wiki/UFO_contactee>.
-
-"George Adamski." *Wikipedia*. <https://en.wikipedia.org/wiki/George_Adamski>.
+**Forerunners** is a term used by Wheel of Heaven for prophets whose mission is to prepare the way for a greater one.
+The model is John the Baptist, a Jewish preacher of the 1st century CE, whom the Gospel of Mark presents as the messenger sent ahead of {% <wiki slug="jesus"> %}Jesus{% </wiki> %} ({% <libref book="mark" chapter={1} verse={2}> %}Mark 1:2–8{% </libref> %}).{{ <cite id="gospel-of-mark" text="[1]" title="Mark 1:2–8; 9:11" /> }}
+The grouping is speculative and the site's own: it extends to other figures the role that the Gospels give to John.
+The Raëlian books neither use the word nor name John the Baptist.
+
+The word and the idea are much older.
+Christians have long called John the Forerunner, after passages in Malachi and Isaiah about the clearing of a road for God.
+Several other religions know a figure who comes before a greater one, and two of them, the Bahá'í faith and the Church of Jesus Christ of Latter-day Saints, use the idea for more than one person.
+
+## Name
+
+*Forerunner* translates the Greek *prodromos* (πρόδρομος), “one who runs ahead”.
+Greek authors from the 5th century BCE onward used the word especially of scouts and light-armed soldiers sent in advance.{{ <cite id="2" text="[2]" title="Thayer, A Greek-English Lexicon of the New Testament" /> }}
+The New Testament has it once, and there it describes Jesus, who has entered the heavenly sanctuary “as a forerunner” for those who follow ({% <libref book="hebrews" chapter={6} verse={20}> %}Hebrews 6:20{% </libref> %}).
+Later usage gave the title to John.
+The Orthodox Church honors him as “Prophet, Forerunner and Baptist”, and Catholic writers call him the Precursor.{{ <cite id="3" text="[3]" title="Orthodox Church in America, Nativity of John" /> }}{{ <cite id="4" text="[4]" title="The Catholic Encyclopedia, St. John the Baptist" /> }}
+
+## The messenger in the Hebrew Bible
+
+In the book of Malachi, usually dated between about 500 and 430 BCE, God announces: “Behold, I send My messenger, and he shall clear the way before Me” (3:1).{{ <cite id="5" text="[5]" title="Malachi 3, Jewish Publication Society" /> }}{{ <cite id="6" text="[6]" title="Encyclopaedia Judaica, Malachi" /> }}
+The Hebrew for “My messenger”, *mal'akhi*, is the same as the name of the book.{{ <cite id="6" text="[6]" title="Encyclopaedia Judaica, Malachi" /> }}
+The book closes with the promise that {% <wiki slug="elijah"> %}Elijah{% </wiki> %} will be sent “before the coming of the great and terrible day of the LORD” (3:23 in Hebrew, 4:5 in most English Bibles).{{ <cite id="5" text="[5]" title="Malachi 3, Jewish Publication Society" /> }}
+{% <libref book="isaiah" chapter={40} verse={3}> %}Isaiah 40:3{% </libref> %}, in the part of that book ascribed to an anonymous prophet of the Babylonian exile (6th century BCE), has a voice cry: “Prepare ye in the wilderness the way of Jehovah”.{{ <cite id="7" text="[7]" title="Gitay, Isaiah" /> }}
+In these passages the one whose way is prepared is God, and no Messiah is mentioned.{{ <cite id="9" text="[9]" title="Allison, Elijah Must Come First" /> }}
+
+Whether Jews of the 1st century CE already expected Elijah as forerunner of the Messiah is debated.
+Morris Faierstein, a scholar of Judaism, argued in 1981 that almost no evidence shows the idea to have been widely known.{{ <cite id="8" text="[8]" title="Faierstein, Why Do the Scribes Say That Elijah Must Come First?" /> }}
+Dale Allison, a New Testament scholar, agreed that it was not shown to be widespread but thought it unlikely that Christians had invented it, since Mark ascribes it to the scribes ({% <libref book="mark" chapter={9} verse={11}> %}Mark 9:11{% </libref> %}) and the Babylonian Talmud takes for granted that Elijah comes before the Messiah (ʿEruvin 43a–b, a passage Faierstein dates to the early 3rd century CE).{{ <cite id="9" text="[9]" title="Allison, Elijah Must Come First" /> }}
+
+## John the Baptist
+
+John preached and baptized at the Jordan from about 26 or 28 CE.{{ <cite id="10" text="[10]" title="Gibson, John the Baptist" /> }}
+Mark, written about 70 CE, opens with him:
+
+> Even as it is written in Isaiah the prophet, Behold, I send my messenger before thy face, Who shall prepare thy way. The voice of one crying in the wilderness, Make ye ready the way of the Lord, Make his paths straight ({% <libref book="mark" chapter={1} verse={2}> %}Mark 1:2–3{% </libref> %}).
+
+The first sentence of the quotation comes from Malachi, with an echo of {% <libref book="exodus" chapter={23} verse={20}> %}Exodus 23:20{% </libref> %}.{{ <cite id="11" text="[11]" title="Shedd, John the Baptist" /> }}
+Malachi's “the way before Me” has become “thy way”, so that the messenger now goes ahead of Jesus.
+John then announces one who is “mightier than I” ({% <libref book="mark" chapter={1} verse={7}> %}1:7{% </libref> %}).
+
+The other Gospels develop the role in different ways.
+In Matthew, Jesus says of John: “this is Elijah, that is to come” ({% <libref book="matthew" chapter={11} verse={14}> %}Matthew 11:14{% </libref> %}).
+In Luke, John will go ahead “in the spirit and power of Elijah” ({% <libref book="luke" chapter={1} verse={17}> %}Luke 1:17{% </libref> %}).
+In the Gospel of John he denies that he is Elijah ({% <libref book="john" chapter={1} verse={21}> %}John 1:21{% </libref> %}) and says of Jesus: “He must increase, but I must decrease” ({% <libref book="john" chapter={3} verse={30}> %}3:30{% </libref> %}).
+
+The Jewish historian Josephus, writing in 93–94 CE, gives a different picture.
+He describes John as a good man who called the Jews to virtue, piety and baptism, and whom Herod Antipas put to death for fear of his influence on the crowds.{{ <cite id="12" text="[12]" title="Josephus, Jewish Antiquities 18.116–119" /> }}
+He does not connect him with Jesus.{{ <cite id="11" text="[11]" title="Shedd, John the Baptist" /> }}
+
+Historians therefore ask how far the role goes back to John himself.
+The prevailing view is that the Gospels place him below Jesus in order to “make John safe” for Christianity, as the New Testament scholar John P. Meier put it.
+Whom John expected is uncertain: God, the Son of Man, Elijah and a messiah have all been proposed.
+Joel Marcus, author of a study of John published in 2018, holds that some of John's followers proclaimed John as the messiah, and other scholars reject the idea of such a rivalry.{{ <cite id="11" text="[11]" title="Shedd, John the Baptist" /> }}
+Walter Wink, author of a study of John in the Gospels, saw history as well as theology in the role: through John, Jesus came to perceive that the kingdom of God was near.{{ <cite id="13" text="[13]" title="Wink, John the Baptist" /> }}
+
+## Other traditions
+
+- **Judaism.** Rabbinic texts know a Messiah son of Joseph who appears before the Messiah son of David and falls in battle. The earliest mention, in the Babylonian Talmud (Sukkah 52a), names an authority of about 250 CE.{{ <cite id="14" text="[14]" title="The Jewish Encyclopedia, Messiah" /> }}
+- **Islam.** John is the prophet Yaḥyā, who confirms “a Word from God” (Qur'an 3:39, 7th century CE). The commentator al-Ṭabarī (died 923) took the Word to be Jesus. In Islamic tradition John is a prophet to the Children of Israel in his own right, while in the Bible his mission is a preparation for Jesus.{{ <cite id="15" text="[15]" title="Çoruh, A New Hermeneutical Approach to the Qur'an" /> }}
+- **Mandaeans.** This baptizing community of southern Iraq and Iran, traceable to the 2nd or 3rd century CE, honors John as its prophet, while its texts treat Jesus as an apostate, so the Christian role does not apply.{{ <cite id="16" text="[16]" title="Buckley and Albrile, Mandaean Religion" /> }}
+- **Zoroastrianism.** Later tradition expects three saviors (*saoshyants*) one after another in the last three millennia, each opening a new age. The third and greatest completes the renewal of the world.{{ <cite id="17" text="[17]" title="Gnoli, Saoshyant" /> }}
+- **Oomoto.** The writings of Deguchi Nao (1837–1918), who founded this Japanese religion in 1892, say that four earlier movements, among them Tenrikyō, “run on ahead as forerunners” before the deity Ushitora no Konjin rebuilds the world ({% <libref book="oomoto-shinyu-woh" chapter={1} verse={14}> %}*Oomoto Shin'yu* 1:14{% </libref> %}).
+- **Bahá'í faith.** The Báb (1819–1850), who declared his mission in Shiraz in 1844, spoke of “the one whom God shall manifest”, whom Bahá'ís recognize in Bahá'u'lláh (1817–1892).{{ <cite id="18" text="[18]" title="Hutter, Bābīs and Bahāʾīs" /> }} They see him as herald and also as founder of an independent religion.{{ <cite id="19" text="[19]" title="The Báb: Herald of the Bahá'í Faith" /> }} Bahá'u'lláh made the pattern general: before each Manifestation of God someone “educateth, and prepareth the souls of men”, as John did before Jesus and four men did before Muhammad.{{ <cite id="20" text="[20]" title="The Kitáb-i-Íqán" /> }}
+- **Latter-day Saints.** “Elias”, the Greek form of Elijah, is also “a title for one who is a forerunner”. John the Baptist was an Elias in this sense.{{ <cite id="21" text="[21]" title="Guide to the Scriptures, Elias" /> }} The *Encyclopedia of Mormonism* names Noah, John the Revelator and Joseph Smith among others who acted as forerunners or restorers.{{ <cite id="22" text="[22]" title="Horton, Elias" /> }}
+
+## In Wheel of Heaven
+
+The Raëlian books have no class of forerunners, but they describe prophets who prepare for what comes later.
+In *The Book Which Tells the Truth* a Messiah is sent to spread the truth beyond Israel, “in preparation for the day of the revelation of the original mystery, in the light of scientific progress” ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={302}> %}3:302{% </libref> %}; {% <libref book="the-book-which-tells-the-truth" chapter={4} verse={2}> %}4:2{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[23]" title="The Book Which Tells the Truth" /> }}
+In *Extraterrestrials Took Me to Their Planet*, {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %} says that Jesus was charged with spreading the message more widely, so as “to permit you to be understood currently” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={62}> %}2:62{% </libref> %}).
+He tells {% <wiki slug="rael"> %}Raël{% </wiki> %} that he is the one “whose coming the ancient prophets, our representatives, announced in all the religions” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={121}> %}2:121{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[24]" title="Extraterrestrials Took Me to Their Planet" /> }}
+There Jesus himself is one who prepares.
+
+Wheel of Heaven goes a step further: {% <claim type="speculative" id="woh-claim-0052"> %}among the {% <wiki slug="prophet"> %}prophets{% </wiki> %} it distinguishes forerunners, whose missions prepare the way for a more central figure, as John did for Jesus{% </claim> %}.
+Its timeline also places the Báb, herald of Bahá'u'lláh, among the late prophets of the Age of Pisces; this is the site's own reading, for the Raëlian books do not name him.
