@@ -1,252 +1,252 @@
 +++
 title = "Menorah"
 slug = "menorah"
-description = "The Menorah is the seven-branched golden lampstand specified in the Hebrew Bible (Exodus 25:31–40) as a principal furnishing of the Tabernacle and subsequently of the First and Second Temples of Jerusalem. It is among the oldest continuously preserved religious symbols in any tradition, surviving in Jewish use across approximately 3,200 years from the Mosaic period to the present and serving as the emblem of the State of Israel since 1949. In the Wheel of Heaven framework, the Menorah's seven-branched configuration is read as preserving the operational memory of the seven Elohim bases on Earth — connected through a central communications installation that the source material describes as the original referent of the seven-branched lampstand design."
+description = "The menorah is the seven-lamp golden lampstand of the Tabernacle and the Jerusalem Temple, and a lasting emblem of Judaism. Texts, images, history, readings."
 template = "wiki-page.html"
 toc = true
 
 [extra]
 same_as = ["https://www.wikidata.org/wiki/Q170476", "https://en.wikipedia.org/wiki/Temple_menorah", "https://www.britannica.com/topic/menorah"]
 category = "Symbolism & Motifs"
-editorial_pass = "2026-05"
+editorial_pass = "2026-12"
 entry_type = "symbol"
-claim_type = "framework"
+claim_type = "direct"
 core_claim_ids = ["woh-claim-0069"]
 core_versions = { woh-claim-0069 = "0.1.0" }
-timeline = ["taurus", "aries", "pisces"]
-alternative_names = ["Temple menorah", "Seven-branched lampstand", "Mosaic candelabrum", "Sevenfold lamp"]
+timeline = ["aries", "pisces"]
+summary = "The menorah is the golden lampstand with seven lamps described in Exodus 25 and used in the Tabernacle and the Temple of Jerusalem. The Romans carried the lampstand of the Second Temple away in 70 CE, and its later fate is unknown. It became the main visual emblem of Judaism in late antiquity and has been on the emblem of the State of Israel since 1949."
+alternative_names = ["Temple menorah", "Seven-branched lampstand", "Golden lampstand"]
 see_also = [
-    { title = "List of exegetic readings", path = "wiki/list-of-exegetic-readings", description = "The catalogue registering the Menorah among the framework's operational readings of sacred objects." },
-    { title = "Star of David", path = "wiki/star-of-david", description = "A comparably ancient Jewish emblem the framework reads for preserved operational memory." },
-    { title = "Swastika", path = "wiki/swastika", description = "Another enduring symbol the corpus reads as encoding forgotten operational content." },
-    { title = "Apocalypse", path = "wiki/apocalypse", description = "The Revelation lampstand imagery that reuses the seven-lamp configuration read here." },
-    { title = "List of mythemes and mythological motifs", path = "wiki/list-of-mythemes-and-mythological-motifs", description = "The companion catalogue of recurring motifs the seven-lamp symbol sits within." },
+    { title = "Tabernacle", path = "/wiki/tabernacle/", description = "The tent sanctuary for which the lampstand was made." },
+    { title = "Ark of the Covenant", path = "/wiki/ark-of-the-covenant/", description = "The chest that stood behind the veil of the same sanctuary." },
+    { title = "Star of David", path = "/wiki/star-of-david/", description = "The later Jewish emblem, on the flag of Israel." },
+    { title = "Tree of Life", path = "/wiki/tree-of-life/", description = "The motif with which the lampstand is often compared." },
+    { title = "Kabbalah", path = "/wiki/kabbalah/", description = "The Jewish mystical tradition that read the branches as divine powers." },
+    { title = "Third Temple", path = "/wiki/third-temple/", description = "The hoped-for future Temple of Jerusalem." },
+    { title = "Apocalypse", path = "/wiki/apocalypse/", description = "The kind of writing to which the seven lampstands of Revelation belong." },
+]
+references = [
+    { title = "Menorah, in Encyclopedia of the Bible and Its Reception, vol. 18", author = "Mark Wilson, Benjamin G. Wright III, Steven D. Fraade, Gerold Necker, Barry Dov Walfish, Steven Fine and others", date = "2020", locator = "cols. 645–661", url = "https://campuspress.yale.edu/stevenfraade/files/2020/10/Encyclopedia-of-the-Bible-and-Its-Reception-Online-Menorah.pdf", note = "Read directly. The main reference for this article." },
+    { title = "Menorah, in Encyclopaedia Judaica, 2nd edition", author = "Menahem Haran, Heinrich Strauss, Efraim Gottlieb", date = "2007", url = "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/menorah", note = "Read directly." },
+    { id = "exodus", locator = "Exodus 25:31–40", note = "Quoted from the Wheel of Heaven translation of the Hebrew text." },
+    { id = "zechariah", locator = "Zechariah 4:1–14", note = "Quoted from the Wheel of Heaven translation of the Hebrew text." },
+    { title = "Exodus 26:35; 27:20–21; 37:17–24; Leviticus 24:1–4; Numbers 8:1–4; 1 Kings 7:49; Jeremiah 52:19; Revelation 1:12–20", url = "/library/exodus/", note = "Read in the American Standard Version (1901)." },
+    { title = "1 Maccabees 1:21; 4:49–50", url = "https://ebible.org/eng-web/1MA04.htm", note = "Read directly in the World English Bible." },
+    { title = "The Jewish War 5.217; 7.148–162, and Antiquities of the Jews 3.144–146, 3.182, 3.199", author = "Flavius Josephus, translated by William Whiston", date = "c. 75 and c. 93 CE", url = "https://www.gutenberg.org/ebooks/2850", note = "Read directly in Whiston's translation of 1737. War 7.148–149 and Antiquities 3.144–146 also read in Greek: Whiston's clause that the construction was “now changed” says in Greek that it differed from what was customary." },
+    { title = "Who Is the Heir of Divine Things 216–229, and On the Life of Moses 2.102–103", author = "Philo of Alexandria, translated by C. D. Yonge", date = "first half of the 1st century CE", url = "http://www.earlychristianwritings.com/yonge/book17.html", note = "Read directly in Yonge's translation of 1854–1855." },
+    { title = "Babylonian Talmud, Menahot 28b (with parallels in Rosh Hashanah 24a–b and Avodah Zarah 43a) and 86b, and Shabbat 21b", date = "compiled c. 6th century CE", url = "https://halakhah.com/", note = "Read directly in the Soncino translation." },
+    { title = "Menorah, Its “Branches” and Their Cosmic Significance", author = "Steven Fine", date = "2020", url = "https://www.thetorah.com/article/menorah-its-branches-and-their-cosmic-significance", note = "Read directly. Based on Fine's book The Menorah: From the Bible to Modern Israel (2016)." },
+    { title = "Magdala, Ami Magazine", author = "Lawrence H. Schiffman", date = "28 May 2017", locator = "pp. 162–164", url = "http://lawrenceschiffman.com/wp-content/uploads/2017/06/magdala-stone.pdf", note = "Read directly." },
+    { title = "Yeshiva University Team Discovers the Arch of Titus Menorah's Original Golden Color", author = "Yeshiva University", date = "2012", url = "https://www.yu.edu/revel/2012/07/11/yeshiva-university-team-discovers-the-arch-of-titus-menorahs-original-golden-color", note = "Read directly. The project's own report." },
+    { title = "History of the Wars 4.9.5–9", author = "Procopius of Caesarea, translated by H. B. Dewing", date = "mid-6th century CE", url = "https://www.gutenberg.org/ebooks/16765", note = "Read directly in Dewing's translation of 1916." },
+    { title = "What Happened to the Jerusalem Temple's Menorah?, The Daily Beast", author = "Candida Moss", date = "9 April 2017", url = "https://www.thedailybeast.com/what-happened-to-the-jerusalem-temples-menorah", note = "Read directly. Includes an interview with Steven Fine." },
+    { title = "Straightening Out the Menorah, Jewish Review of Books", author = "Reviel Netz", date = "25 December 2024", url = "https://jewishreviewofbooks.com/jewish-life/17870/straightening-out-the-menorah/", note = "Read directly." },
+    { title = "Israel National Symbols: The State Emblem", author = "Alec Mishory", url = "https://jewishvirtuallibrary.org/the-israeli-state-emblem-jewish-virtual-library", note = "Read directly, Jewish Virtual Library." },
+    { title = "The Menorah as the Symbol of the Jewish State, HaMizrachi", author = "Shimshon HaKohen Nadel", url = "https://mizrachi.org/hamizrachi/the-menorah-as-the-symbol-of-the-jewish-state/", note = "Read directly. Quotes Herzog's essay in translation." },
+    { title = "Asherah, the Tree of Life and the Menorah", author = "Asphodel P. Long", url = "http://www.s608487333.websitehome.co.uk/Asherah.pdf", note = "Read directly. Quotes Carol L. Meyers, The Tabernacle Menorah (1976), at length." },
+    { id = "the-book-which-tells-the-truth", locator = "3:290–294", note = "The dictated Message on the seven-branched candlestick." },
+    { title = "Let's Welcome the Extraterrestrials", author = "Raël", url = "/library/lets-welcome-the-extraterrestrials/", locator = "2:112–118", note = "Yahweh's message on the seven golden lampstands of Revelation." },
+    { title = "Menorahs, growing wild, Newsday", author = "Irene Virag", date = "10 December 2006", locator = "p. G22", url = "http://www.irenevirag.com/media/men_gw.pdf", note = "Read directly. A newspaper column on Ephraim Hareuveni's theory." },
 ]
 
 [extra.infobox]
 rows = [
-    ["type", "Seven-branched golden lampstand of the Tabernacle and Temple"],
-    ["hebrew", "<span class=\"hebrew\">מְנוֹרָה</span> *menorah* (lit. \"lampstand\", from the root *nūr* \"to give light\")"],
-    ["first_attested", "Exodus 25:31–40 (Mosaic specifications, late Age of Aries on the corpus's reckoning)"],
-    ["biblical_specifications", "Single piece of hammered pure gold; central shaft with six branches (three from each side); seven oil-lamp cups shaped like almond blossoms; intricate floral decoration; one talent of gold for the lampstand and its accessories"],
-    ["biblical_passages", "Exodus 25:31–40 (specifications); Exodus 37:17–24 (construction by Bezalel); Numbers 8:1–4 (lighting protocol); Zechariah 4:1–14 (the vision of the lampstand with seven lamps); 1 Kings 7:49 (Solomon's ten menorot)"],
-    ["mainstream_significance", "Principal furnishing of the Tabernacle and the Temple; one of the oldest continuously used Jewish religious symbols; emblem of the State of Israel since 1949"],
-    ["framework_significance", "Operational memory of the seven Elohim bases, connected through a central communications installation (the original referent of the seven-branched design)"],
-    ["related_objects", "[Ark of the Covenant](../ark-of-the-covenant/); Tabernacle; Temple of Jerusalem; the *hanukkiah* (nine-branched Hanukkah lamp, a distinct object)"],
-    ["arch_of_titus", "Surviving Roman-era depiction (c. 81 CE) showing the actual Second Temple menorah carried in triumphal procession after the destruction of Jerusalem in 70 CE"],
+    ["type", "Golden lampstand with seven lamps"],
+    ["hebrew", "<span class=\"hebrew\">מְנוֹרָה</span> *mənōrāh*, 'lampstand'"],
+    ["place", "Tabernacle; Temple of Jerusalem"],
+    ["main_texts", "Exodus 25:31–40; 37:17–24; Numbers 8:1–4; Leviticus 24:1–4; Zechariah 4"],
+    ["earliest_dated_image", "Coin of Mattathias Antigonus, 40–37 BCE"],
+    ["best_known_image", "Arch of Titus, Rome, soon after 81 CE"],
+    ["fate", "Taken to Rome after 70 CE; later history unknown"],
+    ["modern_use", "Emblem of the State of Israel since 1949"],
 ]
 +++
 
-The **Menorah** (Hebrew <span class="hebrew">מְנוֹרָה</span>, *menorah*, "lampstand") is the seven-branched golden lampstand specified in the Hebrew Bible (Exodus 25:31–40) as a principal furnishing of the Tabernacle constructed during the Israelite wilderness period and subsequently of the First and Second Temples of Jerusalem. It is among the oldest continuously preserved religious symbols in any tradition: the design has been in continuous Jewish religious use for approximately 3,200 years from the Mosaic period (conventionally dated to the 13th century BCE) to the present, and the seven-branched configuration has served as a principal emblem of Jewish identity across the destruction of the First Temple in 586 BCE, the destruction of the Second Temple in 70 CE, the long diaspora period, and the establishment of the State of Israel in 1948. The Menorah has served as the official emblem of the State of Israel since 1949.
+The **menorah** is the golden lampstand with seven lamps that stood in the {% <wiki slug="tabernacle"> %}Tabernacle{% </wiki> %}, the tent sanctuary of the Israelites, and later in the Temple of Jerusalem.
+The Book of Exodus describes it as hammered from one piece of gold, with a central shaft, six side branches and ornaments shaped like almond blossoms.
+Images of it are known from the first century BCE onward.
+In late antiquity it became the main visual emblem of Judaism, and since 1949 it has stood on the emblem of the State of Israel.
 
-{% <claim type="framework" id="woh-claim-0069"> %}In the Wheel of Heaven framework, the Menorah's specific seven-branched configuration is read as preserving the operational memory of **seven Elohim bases** on Earth.{% </claim> %} The canon gives no founding period for them and identifies no site; it says only that the creators had bases on high mountains and at the bottom of the seas, the mountain bases being progressively abandoned for undersea ones (TBWTT-3:271), and that the bases "were seven in number" (TBWTT-3:292). They were connected to one another and to an orbital craft through a central communications installation that the Raëlian source material describes as the original referent of the seven-branched design. The framework's adopted reading is developed from a specific passage in *Le Livre qui dit la vérité* (Vorilhon, 1974) in which Yahweh identifies the seven-branched candlestick's symbolism as "the origin... lost" through the centuries — the original seven-lighted-switch communications installation gradually mythologised into the iconic ritual lampstand of the Jewish religious tradition.
+Roman soldiers took the lampstand of the Second Temple when they destroyed Jerusalem in 70 CE.
+A relief on the Arch of Titus in Rome shows it carried in triumph, and what became of it afterward is unknown.
+The Hebrew text leaves several points open, among them the shape of the branches and of the base, and these have been debated from antiquity to the present.
 
-The framework's reading is classified as **framework**: the Vorilhon source material states the basic claim explicitly (seven bases, central installation with seven indicator lights, this is the origin of the seven-branched candlestick), and mainstream scholarship does not endorse it. The deeper interpretive work — connecting the Menorah's specific design details to the broader operational pattern, identifying the connection to Zechariah 4:10 and other biblical passages, integrating the reading with the broader corpus's account of the Elohim's terrestrial operations — is developed from the source material's brief account rather than directly stated in it. The classification preserves the corpus's discipline of distinguishing what the source material explicitly says from what the framework's interpretive synthesis infers.
+Jewish interpreters have seen in the seven lamps the planets, the presence of God in Israel and the powers through which God acts, and modern scholars have compared the lampstand with the sacred trees of the ancient Near East.
+The nine-light lamp of the festival of Hanukkah, often also called a menorah, is a different object.
 
-## Etymology
+## Name
 
-The Hebrew **<span class="hebrew">מְנוֹרָה</span>** (*menorah*) derives from the triliteral root **נ-ו-ר** (*n-w-r*, vocalised *nūr*) meaning "to give light, to shine." The noun is formed from the root through the standard Hebrew morphological pattern of prefixing *m-* (the *mēm* prefix) to indicate an *instrument* or *place* of the verbal action — yielding the literal meaning "thing that gives light" or "place of light," which is the philological basis of the conventional translation "lampstand." The same morphological pattern produces *mizbeach* (<span class="hebrew">מִזְבֵּחַ</span>, "altar," from the root *zābach* "to sacrifice"), *mikdash* (<span class="hebrew">מִקְדָּשׁ</span>, "sanctuary," from *qādash* "to be holy"), *mishkān* (<span class="hebrew">מִשְׁכָּן</span>, "Tabernacle," from *shākan* "to dwell"), and many other Hebrew instrument-nouns.
+The Hebrew word *mənōrāh*, related to *nēr*, “lamp”, means “lampstand”, and it can be used of an ordinary one in a private room (2 Kings 4:10).{{ <cite id="1" text="[1]" title="Menorah, col. 645" /> }}
+The object held oil lamps (*nērōt*), so the “candlestick” of older English Bibles is an anachronism.
+The base is a “thigh” (*yārēkh*), and the shaft and the branches are “reeds” (*qāneh*, plural *qānīm*).
+On them sit cups (*gəvīʿīm*), knobs (*kaftōrīm*) and flowers (*pərāḥīm*), and the cups are *məšuqqādīm*, a word formed from *šāqēd*, the almond tree.
+The whole is *miqšāh*, “hammered work”.{{ <cite id="exodus" text="[3]" title="Exodus 25:31–33" /> }}
 
-The Hebrew root *nūr* is widely attested in cognate Semitic languages: Arabic *nūr* (light, illumination — preserved in personal names such as *Noor* and *Nur* and in the divine title *al-Nūr* in Islamic theology), Aramaic *nūrā* (light, fire), Akkadian *nūru* (light). The root is part of the broader Semitic vocabulary for illumination and is among the oldest attested Semitic words.
+## In the Hebrew Bible
 
-The English transliteration *menorah* is standard. The plural form in Hebrew is *menorot* (<span class="hebrew">מְנוֹרוֹת</span>); in English the plural is conventionally formed either by the Hebrew *menorot* or by the anglicised *menorahs*.
+### The lampstand of the Tabernacle
 
-The word should not be confused with the related but distinct **hanukkiah** (<span class="hebrew">חֲנוּכִּיָּה</span>, *ḥănukkiyyāh*), the **nine-branched** lamp used in the celebration of Hanukkah, which is a much later object dating to the post-Maccabean period (after 165 BCE) and which commemorates a specific historical event (the rededication of the Temple after its desecration by Antiochus IV Epiphanes) rather than continuing the Mosaic Menorah tradition directly. The hanukkiah's nine branches consist of eight lights (one for each night of Hanukkah) plus a ninth "servant" candle (the *shamash*) used to light the others. The framework's reading engages the seven-branched Menorah specifically; the hanukkiah is a separate object with its own significance.
+In Exodus, God describes the lampstand to {% <wiki slug="moses"> %}Moses{% </wiki> %} on Mount Sinai, together with the {% <wiki slug="ark-of-the-covenant"> %}Ark{% </wiki> %} and the table for the bread of the presence:
 
-## In Jewish tradition
+> “And you shall make a lampstand of pure gold; of hammered work shall the lampstand be made, its base and its shaft; its cups, its knobs, and its flowers shall be of one piece with it.” ({% <libref book="exodus-woh" chapter={25} verse={31}> %}Exodus 25:31{% </libref> %})
 
-The Menorah's significance in Jewish religious tradition extends across nearly the entire documented history of Israelite and Jewish religion, with its construction specifications, ritual use, symbolic significance, and historical fate all extensively developed in the Hebrew Bible, the rabbinic literature, and the subsequent tradition.
+Six branches leave the shaft, three on each side.
+Each branch carries three cups “made like almond-blossoms”, the shaft carries four, and a knob sits under each pair of branches ({% <libref book="exodus-woh" chapter={25} verse={32}> %}25:32–35{% </libref> %}).
+Seven lamps are set on it, so that it “gives light over against its front” ({% <libref book="exodus-woh" chapter={25} verse={37}> %}25:37{% </libref> %}).
+The lampstand and its tools are to be made from one talent of gold, some 30 to 35 kilograms.
+The instruction ends with a reference to a model: “And see, and make them after their pattern, which you are being shown on the mountain” ({% <libref book="exodus-woh" chapter={25} verse={40}> %}25:40{% </libref> %}).
 
-### The Mosaic specifications
+A second passage, in almost the same words, reports how the craftsman Bezalel made it ({% <libref book="exodus" chapter={37} verse={17}> %}Exodus 37:17–24{% </libref> %}).
+It stood on the south side of the tent, opposite the table and outside the veil ({% <libref book="exodus" chapter={26} verse={35}> %}Exodus 26:35{% </libref> %}).
+Aaron, the first high priest, was to light the lamps so that they shone forward ({% <libref book="numbers" chapter={8} verse={2}> %}Numbers 8:1–4{% </libref> %}) and to tend them with pure olive oil “from evening to morning” ({% <libref book="leviticus" chapter={24} verse={3}> %}Leviticus 24:1–4{% </libref> %}).
 
-The Menorah is first specified in **Exodus 25:31–40**, as part of the broader instructions given to Moses on Mount Sinai for the construction of the Tabernacle. The passage provides extraordinarily detailed specifications:
+The story is set in the time of Moses, and the date of the text is debated.
+The Tabernacle chapters belong to the Priestly strand of the {% <wiki slug="hebrew-bible"> %}Torah{% </wiki> %}, which most scholars place in the sixth or fifth century BCE.
+Followers of the German scholar Julius Wellhausen (1844–1918) held that the passage projects the lampstand of the Second Temple back into the desert.
+The biblical scholar Menahem Haran held that, whatever the date of the text, the description rests on a real style of art.
+Clay lamps with seven spouts are known from the Middle Bronze Age onward, and one from Taanach stands on its own foot.
+No lampstand of the kind described in Exodus has been excavated.{{ <cite id="2" text="[2]" title="Menorah, the Tabernacle and the First Temple" /> }}
 
-- The Menorah is to be made of **pure gold**, hammered (not cast) from a **single piece**.
-- It is to have a **central shaft** with **six branches**, three extending from each side.
-- Each branch is to be decorated with three **almond-blossom-shaped cups**, with knobs and flowers (*kaftor va-feraḥ*); the central shaft is to have four such cups.
-- The total decoration count is twenty-two cups (eighteen on the branches plus four on the shaft) — a number that some interpretations connect to the twenty-two letters of the Hebrew alphabet.
-- The Menorah is to hold **seven oil lamps**, one at the top of each branch and one at the top of the central shaft, lit using pure olive oil.
-- The accessories (wick trimmers, oil trays) are also to be made of pure gold.
-- The total weight of gold for the lampstand and its accessories is to be **one talent** (approximately 33 kg / 75 lb).
-- The instructions conclude with the directive that Moses is to make the Menorah "according to the pattern (*tavnit*) that was shown to you on the mountain" (Exodus 25:40) — a phrase that recurs at several points in the Tabernacle specifications and that is theologically significant in Jewish tradition.
+### What the text leaves open
 
-The Menorah's actual construction by **Bezalel ben Uri** (described as the Tabernacle's principal craftsman, with the *ruach Elohim* — the "spirit of God" — specifically given to him for the work) is recorded in **Exodus 37:17–24**, which repeats and confirms the specifications. The lighting protocol — that the lamps are to be tended by Aaron and his sons, lit at twilight, and to burn perpetually before YHWH — is established in **Exodus 27:20–21** and developed in **Numbers 8:1–4** (where Aaron is specifically commanded to set up the lamps "so that the seven lamps may give light in front of the lampstand").
+Exodus gives a weight and no measurements.
+It says nothing about the form of the base, and it does not say whether the branches were curved or straight.
+The historian Steven Fine of Yeshiva University, author of a history of the menorah (2016), notes that neither the Bible nor the ancient rabbis give any instruction on the point.{{ <cite id="10" text="[10]" title="What Are the Menorah's Qanim?" /> }}
 
-### Placement and ritual function
+Exodus 25 has seven lamps, while other passages speak of “a lamp” that is to burn “continually” ({% <libref book="exodus" chapter={27} verse={20}> %}Exodus 27:20{% </libref> %}; {% <libref book="leviticus" chapter={24} verse={2}> %}Leviticus 24:2{% </libref> %}).
+The archaeologist Rachel Hachlili argued in 2001 that the branches are not an essential part of the lampstand in the Hebrew text.
+The biblical scholar and archaeologist Carol Meyers called the seven-branched form an early post-biblical reading of passages that disagree about the number and shape of the lamps (1992).{{ <cite id="1" text="[1]" title="Menorah, cols. 645–646" /> }}
+Haran, like Jewish tradition, takes six branches and a shaft with seven lamps as the plain sense of the chapter.{{ <cite id="2" text="[2]" title="Menorah, the Tabernacle" /> }}
 
-The Menorah was placed in the **Holy Place** of the Tabernacle, on the **south side**, opposite the **Table of Showbread** on the north side, with the **Altar of Incense** in front of the curtain (the *parochet*) separating the Holy Place from the Holy of Holies (Exodus 26:35). The arrangement made the Holy Place a small interior chamber illuminated solely by the Menorah's seven lamps during the night hours — the only continuous artificial light source in the entire Tabernacle complex.
+The Hebrew word for “continually”, *tāmīd*, can also mean “regularly”, that is, every evening.
+Exodus 30 has the lamps lit in the evening and tended in the morning ({% <libref book="exodus" chapter={30} verse={7}> %}30:7–8{% </libref> %}), and Josephus says that three of them burned all day.{{ <cite id="7" text="[7]" title="Antiquities 3.199" /> }}
+Some rabbinic texts reconcile the two senses by saying that one lamp burned without a break and the others were lit from it each evening.{{ <cite id="1" text="[1]" title="Menorah, col. 649" /> }}
 
-The ritual lighting of the Menorah was conducted by the **High Priest** (Aaron and his successors) at twilight, with the lamps trimmed and prepared by the priests during the morning incense offering. The lamps were to burn through the night and be extinguished and serviced in the morning. The continuous lighting of the Menorah was one of the principal ritual obligations of the Aaronic priesthood and continued without interruption through the Tabernacle period, the period of the First Temple (Solomon's Temple, c. 957 – 586 BCE), and the Second Temple (c. 516 BCE – 70 CE).
+### Solomon's Temple
 
-### Solomon's ten menorot
+The First Temple had ten golden lampstands, five on each side of the hall ({% <libref book="1-kings" chapter={7} verse={49}> %}1 Kings 7:49{% </libref> %}).
+The text mentions no branches.
+Haran thought it probable that each had seven lamps, because ten single lamps could hardly have lit so large a room.{{ <cite id="2" text="[2]" title="Menorah, the First Temple" /> }}
+Lampstands are among the objects the Babylonians carried off in the early sixth century BCE ({% <libref book="jeremiah" chapter={52} verse={19}> %}Jeremiah 52:19{% </libref> %}), and the list of vessels that came back to Jerusalem does not name them (Ezra 1:7–11).{{ <cite id="1" text="[1]" title="Menorah, col. 645" /> }}
 
-A significant variation on the Menorah tradition is recorded in **1 Kings 7:49**, which states that Solomon, in constructing the First Temple, had made **ten golden menorot** — five on the south side and five on the north side of the Holy Place. The relationship between the ten Solomonic menorot and the single Mosaic Menorah is contested in Jewish tradition: some readings hold that Solomon's ten supplemented but did not replace the original Mosaic Menorah; others hold that the Solomonic configuration was the standard for the First Temple period. The Second Temple, constructed after the Babylonian exile (516 BCE onward), returned to the single seven-branched Menorah configuration, which became the standard form of the symbol thereafter. The framework reads the Solomonic ten-menorot variation as potentially preserving operational content about additional installations associated with the period of greatest Israelite political development — a reading that requires substantial further work to develop.
+### Zechariah's vision
 
-### The Arch of Titus depiction
+About 520 BCE, while the Temple was being rebuilt, the prophet Zechariah saw “a lampstand all of gold, with its bowl on its top, and its seven lamps on it”, between two olive trees ({% <libref book="zechariah-woh" chapter={4} verse={2}> %}Zechariah 4:2–3{% </libref> %}).
+Branches are not mentioned, and scholars disagree about whether the prophet describes a real object.{{ <cite id="1" text="[1]" title="Menorah, col. 645" /> }}
+It is the one passage in the Hebrew Bible that says what the lamps mean.
+An angel tells the prophet: “These seven are the eyes of YHWH; they run to and fro through the whole earth” ({% <libref book="zechariah-woh" chapter={4} verse={10}> %}Zechariah 4:10{% </libref> %}).{{ <cite id="zechariah" text="[4]" title="Zechariah 4:1–14" /> }}
 
-The **Arch of Titus** in Rome, erected c. 81 CE shortly after the death of the Roman emperor Titus, commemorates the Roman conquest of Jerusalem in 70 CE and the destruction of the Second Temple. The arch contains a famous relief depicting Roman soldiers carrying the spoils of the Temple in triumphal procession, with the **seven-branched Menorah** prominently displayed as one of the principal items. The depiction is the **only surviving Roman-era visual representation of the actual Second Temple Menorah** and is the principal historical evidence for the specific physical appearance of the object. The relief shows a Menorah substantially consistent with the Exodus 25 specifications — central shaft, three branches on each side, decorated base — and is the basis for most subsequent visual representations of the Mosaic Menorah.
+## The Second Temple
 
-The depicted Menorah was carried to Rome, where it was placed in the Temple of Peace (the *Templum Pacis*) constructed by Vespasian (Titus's father) on the proceeds of the Jerusalem campaign. Its subsequent fate is contested: ancient sources record it as still present in Rome through the 4th and 5th centuries CE, with various traditions tracing its eventual loss to the Vandal sack of Rome in 455 CE, the Byzantine reconquest, the Persian sack of Jerusalem in 614 CE, or the early Islamic period. Recurring traditions hold that the Menorah is hidden somewhere — beneath the Vatican, in the catacombs of Rome, in Constantinople, or in some other location — and the question of its possible survival continues to be discussed in the broader Jewish and historical literature, without resolution.
+### From the Maccabees to Herod
 
-### Subsequent significance
+The Second Temple had one lampstand.
+The First Book of Maccabees, written in the late second century BCE, reports that the Seleucid king Antiochus IV took “the lampstand for the light” when he plundered the Temple, in 169 or 167 BCE.
+After Judah Maccabee recovered the building, in 165 or 164 BCE, new vessels were made, and “they lit the lamps that were upon the lampstand, and they gave light in the temple” (1 Maccabees 1:21; 4:50).{{ <cite id="6" text="[6]" title="1 Maccabees 1:21; 4:49–50" /> }}{{ <cite id="1" text="[1]" title="Menorah, col. 646" /> }}{{ <cite id="2" text="[2]" title="Menorah, the Second Temple" /> }}
+The Babylonian Talmud, compiled about the sixth century CE, preserves a tradition that this first replacement was made of iron bars overlaid with tin, and that silver and then gold ones followed as the dynasty grew richer.{{ <cite id="9" text="[9]" title="Menahot 28b" /> }}
 
-After the destruction of the Second Temple in 70 CE, the Menorah became one of the principal emblems of Jewish identity in the diaspora, with the seven-branched design appearing in synagogues, on tombstones, on coins, on religious manuscripts, and in countless other contexts across the subsequent two millennia. The design has been continuously used in Jewish religious practice (in stylised representational form, since the rabbinic tradition prohibited the construction of full-scale functional replicas of Temple furnishings) and has accumulated substantial subsequent symbolic associations: the seven days of creation, the seven planets of classical astronomy, the seven days of the week, the seven gifts of the Holy Spirit (in Christian interpretive tradition), and other sevenfold symbolic structures.
+The oldest dated picture is on a small bronze coin of the last Hasmonean king, Mattathias Antigonus, who reigned from 40 to 37 BCE; Fine dates it to 39.
+It shows seven branches that curve up to one level.{{ <cite id="10" text="[10]" title="Arched Branches" /> }}
+A drawing cut into the wall of a house in the Upper City of Jerusalem dates from the Herodian period, and is probably the work of someone who had seen the original.
+On both, the lampstand rests on a solid triangular base.
+Other early examples come from Jason's Tomb in Jerusalem, a sundial and ossuaries.{{ <cite id="1" text="[1]" title="Menorah, col. 646" /> }}
+A carved stone block from the synagogue of Magdala, on the Sea of Galilee, carries the earliest menorah known from a synagogue.
+It was made before 70 CE, while the Temple still stood.{{ <cite id="11" text="[11]" title="Magdala, pp. 162–164" /> }}
 
-The Menorah has served as the **emblem of the State of Israel** since 1949, formally adopted on 10 February 1949 by decision of the Israeli government. The state emblem depicts a stylised seven-branched Menorah flanked by two olive branches (a deliberate echo of the imagery of **Zechariah 4** — the prophetic vision of the lampstand with seven lamps flanked by two olive trees, treated more fully in the framework section below) with the word *Yisrael* (<span class="hebrew">יִשְׂרָאֵל</span>) inscribed at the base. The state emblem is among the most prominent contemporary uses of the symbol and connects the present-day political existence of Israel to the deepest layers of the Hebrew tradition.
+### The Arch of Titus
 
-## In the Wheel of Heaven framework
+The historian Flavius Josephus (37–c. 100 CE) describes the triumph of Vespasian and Titus in Rome in 71 CE, where the lampstand was carried through the streets.
+He writes that it was made differently from the lampstands in everyday use,{{ <cite id="2" text="[2]" title="Menorah, the Arch of Titus" /> }} and that “its middle shaft was fixed upon a basis, and the small branches were produced out of it to a great length, having the likeness of a trident in their position”.{{ <cite id="7" text="[7]" title="Jewish War 7.148–149" /> }}
+The Arch of Titus, built soon after the emperor's death in 81 CE, shows the scene in relief.
+In 2012 a team led by Fine found traces of yellow ochre on the arms and base, so the carved lampstand was once painted to look like gold.{{ <cite id="12" text="[12]" title="Arch of Titus Menorah's Original Golden Color" /> }}
 
-The framework's reading of the Menorah is developed principally from a specific passage in *Le Livre qui dit la vérité* (Vorilhon, 1974). The passage is reproduced below at length because it is the primary source for the framework's reading and load-bearing for the entire interpretive position:
+The base on the arch has been disputed since the Dutch scholar Adriaan Reland wrote on it in 1716.
+It consists of two octagonal steps decorated with eagles and sea monsters, while Jewish texts and most ancient Jewish images give the lampstand three feet.
+Isaac Halevi Herzog, chief rabbi of Israel, suggested that the original foot broke on the journey and a Roman craftsman replaced it.
+Another scholar, W. Wirgin, proposed in 1961 that the steps were a casing made to steady it in the procession.{{ <cite id="2" text="[2]" title="Menorah, the Arch of Titus" /> }}
 
-> The traces of the creators' bases on high mountains is mentioned in the Book of Amos:
->
-> *He that... treadeth upon the high places of the earth.* (Amos 4:13)
->
-> The creators had seven bases in all:
->
-> *Those seven; they are the eyes of Yahweh, which run to and fro through the whole earth.* (Zechariah 4:10)
->
-> This is the origin of the seven-branched candlestick, the meaning of which has been lost. In the beginning at the creators' headquarters, there was a switchboard with seven lighted switches enabling them to stay in contact with the other bases and with the interplanetary vessel orbiting the Earth.
->
-> — *Le Livre qui dit la vérité*, Vorilhon (1974); English in *Message from the Designers*
+### After 70 CE
 
-The framework reads the passage as making three operational claims that the corpus's interpretive work develops.
+Josephus says that Vespasian placed the golden vessels in his new Temple of Peace in Rome.{{ <cite id="7" text="[7]" title="Jewish War 7.161–162" /> }}
+Several rabbinic texts tell of second-century sages who saw the menorah there, though it is uncertain whether such visits took place.{{ <cite id="1" text="[1]" title="Menorah, col. 650" /> }}
+The Byzantine historian Procopius, writing in the mid-sixth century, reports that “the treasures of the Jews” were shown in Constantinople in 534 after the defeat of the Vandals, who had plundered Rome in 455.
+A Jew warned that because of them Rome had fallen and then the Vandals, and the emperor Justinian sent them to churches in Jerusalem.{{ <cite id="13" text="[13]" title="Wars 4.9.5–9" /> }}
+Procopius does not name the menorah, and the *Encyclopaedia Judaica* gives the story little credit.{{ <cite id="2" text="[2]" title="Menorah, History" /> }}
 
-### The seven Elohim bases
+A modern belief holds that the menorah is hidden in the Vatican.
+Riccardo Di Segni, chief rabbi of Rome, has called it an “urban myth”,{{ <cite id="11" text="[11]" title="Magdala, p. 162" /> }} and a team of the Israel Antiquities Authority that searched the storerooms in 2004 found nothing.
+Fine considers it more likely that the gold was melted down, perhaps after 455.{{ <cite id="14" text="[14]" title="What Happened to the Jerusalem Temple's Menorah?" /> }}
 
-The first claim is that the Elohim had **seven bases** on Earth. The canon quotes Amos 4:13 ("the high places of the earth") just before giving the number, and elsewhere places the creators' bases on high mountains and under the seas (TBWTT-3:271–294); it does not say where the seven were. The framework reads this claim as consistent with the broader corpus's account of the Elohim's terrestrial operations; it identifies no site and asserts no geography. Two observations follow:
+## As a symbol
 
-- **The canon's mountain bases** (TBWTT-3:271) match the pattern that the corpus reads across multiple traditions in the [List of mythemes and mythological motifs](../list-of-mythemes-and-mythological-motifs/), particularly under the "Mountain of the gods" motif (Olympus, Meru, Hara, Sinai, Zion, the Mesoamerican sacred mountains). The framework reads the cross-cultural attestation of the mountain-of-the-gods motif as preserving operational content about the Elohim's site-selection pattern, with elevated terrain providing observational advantages (visibility, communication line-of-sight, defensive position) appropriate to the kind of operational installations the source material describes.
-- **The Amos 4:13 reference** treats "the high places of the earth" not as a metaphorical reference to spiritual elevation but as a specific operational reference to the actual elevated sites the Elohim used. The passage in its broader context (Amos 4:11–13) describes YHWH as "he who forms the mountains, and creates the wind, and declares to man what is his thought; who makes the morning darkness, and treads upon the high places of the earth" — a description the framework reads as preserving operational content about the Elohim's specific terrestrial activities.
-- **The number seven** is specified by the Zechariah 4:10 quotation as the operational count of bases. The framework reads this as preserving authentic operational content about the actual number of installations — neither a symbolic seven (the seven days of creation, the seven planets, etc.) nor an indefinite "several" but a specific operational count.
+### Late antiquity
 
-The corpus does not attempt to identify the seven Elohim bases. Candidate sites proposed in the broader neo-euhemerist literature (Sinai, Zion / Mount Moriah, Mount Hermon, the Carmel complex and others) are not adopted: the canon does not say where the seven were, and the corpus identifies no site.
+After the Temple was lost, the menorah became the most important image in Jewish art.
+It appears on synagogue floors, as at Hammath Tiberias and Beth Alpha, in the wall paintings of Dura-Europos in Syria (about 245 CE),{{ <cite id="1" text="[1]" title="Menorah, cols. 657–658" /> }} on tombs at Beth She'arim, in the Jewish catacombs of Rome, and on lamps and gilded glass.{{ <cite id="2" text="[2]" title="Menorah in Art" /> }}
+Beside it often stand a ram's horn (shofar), a palm branch (lulav), a citron and an incense shovel, objects of the festivals and the Temple.{{ <cite id="16" text="[16]" title="The State Emblem" /> }}
 
-### Zechariah 4:10 and the broader Zechariah vision
+The Talmud forbids an exact copy.
+A person may make a lampstand “with five, six or eight” branches, “but with seven he may not make one, even though it be of other metal”.{{ <cite id="9" text="[9]" title="Menahot 28b" /> }}
+Steven Fraade, a scholar of rabbinic literature at Yale, concludes from the finds that the rule was broken more often than it was kept.{{ <cite id="1" text="[1]" title="Menorah, col. 649" /> }}
 
-The second framework claim is the identification of the **"seven eyes of Yahweh"** of Zechariah 4:10 with the seven Elohim bases. The Zechariah 4 passage is one of the most operationally interesting passages in the Hebrew prophetic literature for the framework's reading, and deserves more developed treatment than the Vorilhon passage gives.
+The Samaritans used it as well, for example in the mosaic floor of their synagogue at el-Khirbe (fifth century).{{ <cite id="10" text="[10]" title="Fig. 1 and Arched Branches" /> }}
+In the New Testament, the Book of Revelation (about 95 CE, disputed) opens with “seven golden candlesticks”, which stand for seven churches ({% <libref book="revelation" chapter={1} verse={12}> %}Revelation 1:12, 20{% </libref> %}).{{ <cite id="5" text="[5]" title="Revelation 1:12–20" /> }}
+Early Christian writers took the seven-branched lampstand as an image of Christ, the light of the world, and seven-branched candelabra stood in many European churches in the Middle Ages.{{ <cite id="1" text="[1]" title="Menorah, cols. 656–657" /> }}
 
-The full Zechariah 4 vision (the prophet's fifth night vision, c. 520 BCE) describes the prophet seeing a **golden lampstand with seven lamps**, with **two olive trees** standing beside it. The angel interpreting the vision identifies the seven lamps as "the eyes of YHWH, which range through the whole earth" (Zechariah 4:10) — a passage that explicitly connects the seven-lamp configuration to a global-surveillance referent. The two olive trees, on the angelic interpretation, are "the two anointed ones who stand by the Lord of the whole earth" (Zechariah 4:14), identified in subsequent Jewish and Christian tradition with the high priest Joshua and the governor Zerubbabel (the leaders of the post-exilic restoration) or, in apocalyptic interpretation, with eschatological figures.
+### Medieval pictures and Maimonides
 
-The framework reads the Zechariah vision as preserving substantial operational content:
+Hebrew Bibles were illuminated with the menorah from the tenth century on.
+The Cervera Bible (Spain, 1299–1300) sets it between the two olive trees of Zechariah.{{ <cite id="1" text="[1]" title="Menorah, col. 658" /> }}
 
-- The **lampstand with seven lamps** corresponds to the central installation of the Vorilhon account — the "switchboard with seven lighted switches"
-- The **seven lamps as the eyes of YHWH** identifies the seven lamps with the surveillance function of the seven Elohim bases — a global monitoring capability operating through the seven sites
-- The **two olive trees** are read variably; one framework reading treats them as preserving operational content about specific Elohim representatives associated with the central installation, though this reading is more speculative
-- The **vision's situation in 520 BCE** — during the rebuilding of the Second Temple after the Babylonian exile — places the vision at a moment when the post-First-Temple Jewish community was reconstructing its religious institutions, with the prophet's vision preserving content from the operational tradition that the new Temple's Menorah was being constructed to embody
+The philosopher and jurist Moses Maimonides (1138–1204) drew it with straight, slanting branches in his own manuscript of his commentary on the Mishnah.
+His son Abraham wrote that the branches ran “in a straight line, just as my father of blessed memory drew it, and not in an arc”.{{ <cite id="10" text="[10]" title="Straight Branches" /> }}
+The French commentator Rashi (1040–1105) had described them as rising “diagonally”.{{ <cite id="1" text="[1]" title="Menorah, col. 651" /> }}
+The Yemenite scholar Yosef Qafih published the drawing in the 1960s, and Menachem Mendel Schneerson (1902–1994), leader of the Chabad movement, made the straight form its standard.
+Fine and Reviel Netz, a historian of Greek mathematics at Stanford, regard the drawing as a diagram that shows where the ornaments sit, with no claim about the curve.{{ <cite id="15" text="[15]" title="Straightening Out the Menorah" /> }}
+The oldest images, including those made while the Temple stood, have curved branches.{{ <cite id="10" text="[10]" title="Arched Branches" /> }}
 
-The framework reads the Zechariah passage as one of the strongest scriptural cross-references for the Vorilhon account's seven-bases claim — a passage in which the Hebrew prophetic tradition independently records the same operational content the Raëlian source material later confirms.
+### The Hanukkah lamp
 
-### The central installation: the "switchboard with seven lighted switches"
+The lamp of Hanukkah, in modern Hebrew *hanukkiyah*, has eight lights for the eight nights and a ninth, the servant light (*shammash*), with which the others are lit.{{ <cite id="1" text="[1]" title="Menorah, col. 660" /> }}
+The Talmud connects the festival with one day's oil that burned for eight days when the Temple was recovered.{{ <cite id="9" text="[9]" title="Shabbat 21b" /> }}
 
-The third framework claim is the most operationally specific: that at the Elohim's **central headquarters** there was a **switchboard with seven lighted switches**, enabling communication with the six other bases and with the interplanetary vessel orbiting the Earth. This is the claim that the framework reads as the direct origin of the seven-branched lampstand design — the seven lights of the Menorah preserving the seven lights of the original communications installation.
+### Emblem of Israel
 
-The framework's reading of this specific claim requires careful handling of the vocabulary problem. The Vorilhon source material was transmitted in 1973–1974, using the technological vocabulary available to a French rural journalist of that period. A "switchboard with seven lighted switches" is the vocabulary of mid-twentieth-century telecommunications — the manual telephone switchboard with illuminated indicator lights, the early computer console with status indicators. The framework's reading does not treat the source material's specific vocabulary as a literal description of the Elohim's actual equipment; rather, the framework reads the source material's vocabulary as the best available approximation, in 1973 French communicative vocabulary, of the *function* that the actual installation performed.
+By the 1880s the menorah of the arch was a common sign of Jewish identity in Europe, and the Zionist movement adopted it.{{ <cite id="1" text="[1]" title="Menorah, cols. 654–655" /> }}
+The Provisional Council of State proclaimed it the emblem of Israel on 10 February 1949.
+The design is by the brothers Gavriel and Maxim Shamir.
+They had submitted a modern menorah, and the committee asked them to use the one on the Arch of Titus, between two olive branches.
+The art historian Alec Mishory reads the result as Zechariah's vision combined with the return of the menorah from Rome.{{ <cite id="16" text="[16]" title="The State Emblem" /> }}
+Herzog objected that the base with its dragons could not be that of the Temple, and that the state was copying an image “made by the hands of foreigners”.{{ <cite id="17" text="[17]" title="The Menorah as the Symbol of the Jewish State" /> }}
+A bronze menorah by the sculptor Benno Elkan (1877–1960), with reliefs from Jewish history, was given to the Knesset by the British Parliament in 1956 and stands opposite the building.{{ <cite id="1" text="[1]" title="Menorah, cols. 660–661" /> }}
+The {% <wiki slug="star-of-david"> %}Star of David{% </wiki> %} on the flag is much younger as a Jewish emblem.
 
-The function the framework reads as preserved by the description has three features:
+## Interpretation
 
-1. **A central installation** at the principal Elohim headquarters on Earth — the operational hub for the broader terrestrial work
-2. **Seven independent communications channels** corresponding to the seven distributed sites, each indicated by a separate visual signal (the "seven lighted switches" / "seven lamps")
-3. **An additional channel to the orbital craft** — extending the communications network from the terrestrial bases to the interplanetary vessel mentioned in multiple corpus entries (treated under [Noah's Ark](../noahs-ark/) for the deluge-period orbital craft and under several other entries for subsequent periods)
+**The heavens.** Philo of Alexandria, a Jewish philosopher of the first half of the first century CE, called the lampstand an imitation of “the wandering of the seven planets through the heaven”, with the sun in the middle place.{{ <cite id="8" text="[8]" title="Heir 221–225; Moses 2.102–103" /> }}
+Josephus says the same: “the seven lamps signified the seven planets”.{{ <cite id="7" text="[7]" title="Jewish War 5.217" /> }}
+In his *Antiquities* (about 93 CE) he gives it seventy parts, which he also connects with the planets, and calls it cast and hollow, where Exodus has hammered work.{{ <cite id="7" text="[7]" title="Antiquities 3.144–146, 3.182" /> }}
+Fine sees the root of this reading in Zechariah's seven eyes, and finds it again in the synagogue poet Yannai in the sixth century.{{ <cite id="10" text="[10]" title="Cosmic Interpretation" /> }}
+It remained common in the Middle Ages.{{ <cite id="1" text="[1]" title="Menorah, col. 653" /> }}
 
-The specific technological form of the installation — whether based on radio, on directed-beam communications, on quantum-entanglement signalling, or on technology entirely beyond contemporary terrestrial science — is left underdetermined by the source material's account. The framework's adopted position is that the *function* preserved by the source material is operationally clear (central communications hub with seven channels plus orbital connection) while the *specific technology* is appropriately underdetermined.
+**The presence of God.** The Talmud asks whether God needs light, and answers that the lamp is “a testimony to mankind that the Divine Presence rests in Israel”.{{ <cite id="9" text="[9]" title="Menahot 86b" /> }}
+In a story of the Midrash Tanhuma (about the eighth century CE), Moses cannot understand the instructions until God shows him a menorah of fire, and in the end Bezalel makes it.{{ <cite id="10" text="[10]" title="Moses Doesn't Understand What to Do" /> }}
 
-### The seven-branched Menorah as preserved memory
+**The tree.** Meyers argued in 1976 that the lampstand, “in form and detail”, follows the usual Near Eastern way of depicting sacred plant life, and that its form of an axis with six branches was at home in the Late Bronze Age.{{ <cite id="18" text="[18]" title="Long, quoting Meyers, pp. 118–119, 133" /> }}
+The botanist Ephraim Hareuveni proposed a living model, a wild sage of the region (*Salvia*) with a straight stalk and side branches that curve upward.{{ <cite id="21" text="[21]" title="Menorahs, growing wild" /> }}
+Others have linked it with the {% <wiki slug="tree-of-life"> %}tree of life{% </wiki> %}, a meaning that Exodus does not give it.
 
-The framework's synthetic reading is that the Menorah's specific design preserves the operational memory of the original communications installation through the following pathway:
+**The sefirot.** In the {% <wiki slug="kabbalah"> %}Kabbalah{% </wiki> %}, from Asher ben David in the thirteenth century, the seven branches are the seven lower *sefirot*, the powers through which God acts, and the middle branch is *Tiferet*, “beauty” or “glory”.
+That the whole is hammered from one piece shows the unity of the divine powers.{{ <cite id="2" text="[2]" title="Menorah in Kabbalah" /> }}
 
-- **The Mosaic period (c. 13th century BCE on the conventional dating; late Age of Aries on the corpus's reckoning)** — the original installation is in active operational use, with the Tabernacle Menorah constructed during the wilderness period as an iconographic representation of the installation
-- **The First Temple period (c. 957 – 586 BCE)** — Solomon's Temple maintains the Menorah tradition, possibly with the ten-menorot variation preserving content about additional installations
-- **The Babylonian exile and Second Temple period (586 BCE – 70 CE)** — the operational connection becomes increasingly attenuated; the Menorah's specific significance as a memory-instrument is gradually replaced by the symbolic significance that subsequent rabbinic tradition develops
-- **The post-Temple diaspora (70 CE – present)** — the Menorah persists as a symbolic emblem of Jewish identity, with the original operational referent fully lost from the conscious tradition, recoverable only through the kind of source-material-based reconstruction the Raëlian account permits
+## In Wheel of Heaven
 
-The framework reads the long persistence of the seven-branched configuration across the entire 3,200-year history of Jewish religious symbolism as evidence of the strength of the original referent — the operational content is preserved in the iconographic form even after the conscious memory of its meaning is lost. The corpus reads this as a recurring pattern in the framework's broader work: the operationally significant content of the ancient traditions persists in iconographic and ritual form long after the discursive memory of its meaning has been lost, recoverable through the operational interpretive method the framework develops.
+*The Book Which Tells the Truth* (1974) gives the lampstand a technical origin, in words attributed to Yahweh.
+It says that “The bases of the creators were seven in number”, and takes Zechariah's seven “eyes of Yahweh” to refer to them ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={292}> %}3:292–293{% </libref> %}).
+{% <claim type="framework" id="woh-claim-0069"> %}The book adds that the seven-branched candlestick, “whose meaning was lost”, was originally a central console at the creators' headquarters, with seven indicator lights that kept them in contact with the other bases and with craft in orbit{% </claim> %} ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={294}> %}3:294{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[19]" title="3:290–294" /> }}
+The creators are the {% <wiki slug="elohim"> %}Elohim{% </wiki> %}.
 
-## Connections to the broader framework
+A later message (1979) explains the “seven golden lampstands” of Revelation as seven flying machines, linked to a device with seven luminous signals in the hand of the figure John sees ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={118}> %}*Let's Welcome the Extraterrestrials* 2:118{% </libref> %}).{{ <cite id="20" text="[20]" title="2:112–118" /> }}
 
-The Menorah's framework reading connects to several specific aspects of the broader corpus.
-
-**The seven-bases pattern.** The seven-bases reading connects to the broader corpus's treatment of operational installations across multiple entries: the [List of megalithic sites](../list-of-megalithic-sites/) catalogues sites whose construction may preserve operational content from periods of Elohim involvement; the broader [Archaeoastronomy](../archaeoastronomy/) entry develops the astronomical-orientation content that the operational sites preserve.
-
-**The communications-installation pattern.** The "switchboard with seven lighted switches" reading connects to the broader corpus's treatment of operational communication devices. The framework reads several biblical objects as preserving operational content about working communication devices of Elohim manufacture: the **Ark of the Covenant** (treated in the [List of exegetic readings](../list-of-exegetic-readings/) and the dedicated [Ark of the Covenant](../ark-of-the-covenant/) entry) as a sustained-communication device used by Moses and subsequent prophets; the **Urim and Thummim** as a binary-decision divination instrument; the **pillar of cloud and fire** as a visible operational presence. The Menorah's framework reading places the central seven-channel installation within this broader pattern of operational equipment.
-
-**The orbital-craft pattern.** The Vorilhon passage's reference to "the interplanetary vessel orbiting the Earth" connects the Menorah reading to the broader corpus's account of orbital operations during the relevant period. The framework reads the orbital craft as a persistent feature of the Elohim's operational pattern across the Earth project — present during the deluge period (where it served the genetic-preservation function of the Noah's Ark account), present during the Mosaic period, present during the broader Hebrew biblical period. The Menorah reading provides specific evidence of the orbital craft's operational integration into the broader terrestrial communications network.
-
-**The Zechariah 4 vision and the apocalyptic tradition.** The Zechariah 4 passage's two olive trees flanking the seven-lamp lampstand is one of the principal source-texts for the apocalyptic two-witnesses tradition (developed in Revelation 11:3–4, which explicitly cites Zechariah 4 in identifying its two witnesses as "the two olive trees and the two lampstands that stand before the Lord of the earth"). The framework's reading of the apocalyptic tradition (developed in the [Apocalypse](../apocalypse/) entry) connects to the Menorah reading through this shared Zechariah substrate — the seven-lamp installation and the two-witnesses figures are part of the same operational complex preserved across the Hebrew prophetic and Christian apocalyptic traditions.
-
-**The framework's broader symbol system.** The Menorah is one of several symbols the framework reads as preserving operational or cosmological content. The [Star of David](../star-of-david/) (the Elohimian symbol of infinity of space), the [Swastika](../swastika/) (the Elohimian symbol of infinity of time), and the Raëlian movement's compound symbol (combining the two from 1973 through 1991, modified to the swirled-galaxy variant after 1991) together constitute the framework's principal symbolic system. The Menorah's seven-branched configuration is a fourth symbol within this broader system, preserving operational rather than cosmological content — the specific seven-bases pattern of the Elohim's terrestrial operations during the relevant period. The corpus's broader symbolic engagement is treated in the [List of exegetic readings](../list-of-exegetic-readings/) under the symbols-and-iconographic-motifs section.
-
-## Open questions
-
-The Menorah entry surfaces several open questions for the framework's broader interpretive work.
-
-- **The identification of the seven specific bases.** The source material specifies that there were seven bases but does not identify them, and the corpus identifies no site and asserts no geography for them.
-- **The chronological scope of the seven-bases operation.** The Vorilhon source material does not specify when the seven bases were operationally active. The Mosaic-period framing of the source material's account suggests at least the late Age of Aries (c. 13th century BCE), but the broader pattern of Elohim terrestrial operations spans a much longer period. The framework's adopted position is open on whether all seven bases were continuously active throughout the relevant period or whether the operational pattern shifted across time.
-- **The relationship between the ten Solomonic menorot and the seven-bases pattern.** Solomon's reported construction of ten menorot in the First Temple (1 Kings 7:49) is in tension with the seven-bases framework reading. Possibilities include: (a) the ten Solomonic menorot preserved content about additional installations beyond the original seven; (b) the Solomonic variation was an artistic-political departure from the operational tradition rather than a preservation of operational content; (c) some other explanation. The framework's adopted position is open.
-- **The Arch of Titus Menorah and its fate.** The actual Second Temple Menorah depicted on the Arch of Titus was carried to Rome after 70 CE and disappeared from the historical record in late antiquity. The recurring tradition that the object survives somewhere is unverifiable on present evidence but is registered as a continuing question in both mainstream Jewish-historical and alternative-tradition literature.
-- **The specific operational technology of the original installation.** The framework's reading treats the "switchboard with seven lighted switches" as the source material's best available approximation of the function the original installation performed, with the specific technological form appropriately underdetermined. The corpus's broader work may eventually permit a more developed reading of what the actual installation involved technologically, but the present corpus is appropriately open on the specifics.
-
-## See also
-
-- [Star of David](../star-of-david/)
-- [Swastika](../swastika/)
-- [Raelian Symbol of Infinity](../raelian-symbol-of-infinity/)
-- [Ark of the Covenant](../ark-of-the-covenant/)
-- [Moses](../moses/)
-- [Zechariah 4:10](/library/zechariah-woh/#c4p10)
-- [Apocalypse](../apocalypse/)
-- [Yahweh](../yahweh/)
-- [Elohim](../elohim/)
-- [Genesis](../genesis/)
-- [Age of Aries](../../timeline/age-of-aries/)
-- [Age of Pisces](../../timeline/age-of-pisces/)
-- [List of exegetic readings](../list-of-exegetic-readings/)
-- [List of megalithic sites](../list-of-megalithic-sites/)
-- [List of mythemes and mythological motifs](../list-of-mythemes-and-mythological-motifs/)
-
-## Read more
-
-- [Timeline › Age of Aries](../../timeline/age-of-aries/)
-
-## External links
-
-- [Menorah | Britannica](https://www.britannica.com/topic/menorah)
-- [Temple menorah | Wikipedia](https://en.wikipedia.org/wiki/Temple_menorah)
-- [Candlestick | Jewish Encyclopedia](https://www.jewishencyclopedia.com/articles/3964-candlestick)
-- [Menorah | Jewish Encyclopedia](https://www.jewishencyclopedia.com/articles/10685-menorah)
-- [Arch of Titus | Wikipedia](https://en.wikipedia.org/wiki/Arch_of_Titus)
-- [Hanukkah menorah | Wikipedia](https://en.wikipedia.org/wiki/Hanukkah_menorah)
-
-## References
-
-Vorilhon, Claude (Raël). *Le Livre qui dit la vérité* (1974) and *Les extra-terrestres m'ont emmené sur leur planète* (1976), collected as *Message from the Designers* (Raëlian Foundation, current English edition). [Primary source for the framework's reading of the seven-bases content and the central communications installation.]
-
-Sendy, Jean. *La Lune, clé de la Bible*. Julliard, 1968. [The principal philological-historiographic engagement with the Hebrew Bible's operational vocabulary that the framework's broader Menorah reading depends on.]
-
-Sendy, Jean. *Ces dieux qui firent le ciel et la terre*. Robert Laffont, 1969.
-
-Dhorme, Édouard. *La Bible: L'Ancien Testament*. Tome I (1956), Tome II (1959). Paris: Gallimard, Bibliothèque de la Pléiade. [The philologically rigorous French translation that preserves the operational vocabulary of the Hebrew Bible; the source through which Vorilhon read the relevant passages during the 1973 contact.]
-
-Brown, Francis, S. R. Driver, and Charles A. Briggs. *A Hebrew and English Lexicon of the Old Testament*. Oxford: Clarendon Press, 1906. Revised edition, Hendrickson, 1979. [For the etymology of *menorah* from the root *nūr*.]
-
-Koehler, Ludwig, and Walter Baumgartner. *The Hebrew and Aramaic Lexicon of the Old Testament* (HALOT). Revised by Johann Jakob Stamm. Translated by M. E. J. Richardson. Brill, 1994–2000.
-
-Hachlili, Rachel. *The Menorah, the Ancient Seven-Armed Candelabrum: Origin, Form and Significance*. Brill, 2001. [The principal academic monograph on the Menorah's history and significance, drawing on archaeological, textual, and iconographic evidence.]
-
-Fine, Steven. *The Menorah: From the Bible to Modern Israel*. Harvard University Press, 2016. [Contemporary academic treatment of the Menorah's symbolic history from antiquity to the present, including the State of Israel emblem.]
-
-Yarden, Leon. *The Tree of Light: A Study of the Menorah*. East and West Library, 1971.
-
-Sperber, Daniel. *The History of the Menorah*. *Journal of Jewish Studies* 16 (1965): 135–159.
-
-Biglino, Mauro. *La Bibbia non è un libro sacro*. Mondadori, 2012. [The contemporary philological reading of the Hebrew Bible that informs the framework's broader interpretive work.]
-
-Wallis, Paul. *Escaping from Eden: Does Genesis Teach That the Human Race Was Created by God or Engineered by ETs?* 6th Books, 2020.
-
-"Menorah (Temple)." *Wikipedia*. <https://en.wikipedia.org/wiki/Temple_menorah>
-
-"Arch of Titus." *Wikipedia*. <https://en.wikipedia.org/wiki/Arch_of_Titus>
-
-"Emblem of Israel." *Wikipedia*. <https://en.wikipedia.org/wiki/Emblem_of_Israel>
-
-"Zechariah 4." Biblical text and commentary. Available in standard editions of the Hebrew Bible.
+In the Wheel of Heaven reading, the lampstand kept the memory of a device after its use had been forgotten, and Zechariah 4 is the biblical passage closest to it.
+Exodus describes the object in the language of almond blossoms and worship, and Jewish tradition reads it in its own terms.
