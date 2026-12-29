@@ -43,7 +43,7 @@ references = [
     { id = "enuma-elish", locator = "I 1–9; IV 135–140; VI 5–8, 31–36", note = "Quoted from the Wheel of Heaven translation of Tablet I and passages of Tablets IV–VI." },
     { id = "atrahasis", locator = "Tablet I (creation of humankind); Tablet II, opening", note = "Quoted from the Wheel of Heaven translation. Provisional; not checked by an Assyriologist." },
     { title = "Epic of Gilgamesh, Tablet XI", url = "/library/gilgamesh-woh/", locator = "lines 142–157", note = "Wheel of Heaven translation from the Nineveh tablets." },
-    { title = "Sumerian King List", url = "/library/sumerian-king-list-woh/", locator = "lines 1–42", note = "Wheel of Heaven translation." },
+    { title = "Sumerian King List", url = "/library/sumerian-king-list-woh/", locator = "i:1–42", note = "Wheel of Heaven translation from the Weld-Blundell prism as drawn by Langdon in 1923." },
     { id = "book-of-jubilees", locator = "2:1–3; 3:1–8", note = "Quoted from the Wheel of Heaven translation of the Ge'ez. Provisional." },
     { title = "On the Creation (De opificio mundi), in The Works of Philo Judaeus, volume 1", author = "Philo of Alexandria, translated by C. D. Yonge", date = "1854", locator = "I–III (1–13)", url = "https://www.earlychristianwritings.com/yonge/book1.html", note = "Read directly." },
     { title = "Antiquities of the Jews, in The Works of Flavius Josephus", author = "Flavius Josephus, translated by William Whiston", date = "1737", locator = "1.1.1", url = "https://www.gutenberg.org/ebooks/2848", note = "Read directly." },
@@ -310,7 +310,7 @@ The flood story in Tablet XI of the {% <wiki slug="epic-of-gilgamesh"> %}Epic of
 Its hero sends out a dove, a swallow and a raven from a ship grounded on Mount Nimush ({% <libref book="gilgamesh-woh"> %}Gilgamesh XI 142–156{% </libref> %}).{{ <cite id="15" text="[15]" title="Gilgamesh XI 142–156" /> }}
 Noah sends a raven and then a dove three times from an ark that has come to rest “on the mountains of Ararat” ({% <libref book="genesis-woh" chapter={8} verse={4}> %}8:4–12{% </libref> %}).
 
-The {% <wiki slug="sumerian-king-list"> %}Sumerian King List{% </wiki> %} names eight kings who ruled for 241,200 years in all, and continues: “Then the flood swept over” ({% <libref book="sumerian-king-list-woh" chapter={1} verse={39}> %}line 39{% </libref> %}).{{ <cite id="16" text="[16]" title="Sumerian King List, lines 1–42" /> }}
+The {% <wiki slug="sumerian-king-list"> %}Sumerian King List{% </wiki> %} names eight kings who ruled for 241,200 years in all, and continues: “After the flood had swept over” ({% <libref book="sumerian-king-list-woh" chapter={1} verse={25}> %}i:39{% </libref> %}).{{ <cite id="16" text="[16]" title="Sumerian King List, i:1–42" /> }}
 Genesis 5 has ten ancestors before the Flood, with lives of up to 969 years.
 Carr holds that the *toledot* book took its pattern of a time before and a time after the flood from a late form of this king list tradition.{{ <cite id="4" text="[4]" title="Carr 2021, note 25" /> }}
 

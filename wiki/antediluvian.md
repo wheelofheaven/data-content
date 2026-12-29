@@ -40,7 +40,7 @@ references = [
     { id = "city-of-god", locator = "15.9–14; 15.23", note = "The chapters cited were read directly in Marcus Dods's translation at New Advent." },
     { title = "Some Aspects of the Textual History of the Torah, in Reading a Tendentious Bible: Essays in Honor of Robert B. Coote", author = "Emanuel Tov", date = "2014", locator = "p. 186", url = "http://www.emanueltov.info/docs/varia/264.textualhistory-torah.pdf", note = "Read directly, in the author's version." },
     { title = "A Hasmonean Edition of MT Genesis? The Implications of the Editions of the Chronology in Genesis 5, Hebrew Bible and Ancient Israel 1 (4)", author = "Ronald Hendel", date = "2012", locator = "pp. 448–464", url = "https://www.mohrsiebeck.com/en/article/a-hasmonean-edition-of-mt-genesis-the-implications-of-the-editions-of-the-chronology-in-genesis-5-101628219222712805363999", note = "Known from its published abstract." },
-    { title = "The Sumerian King List", url = "/library/sumerian-king-list-woh/", locator = "lines 1–45", note = "Wheel of Heaven translation, made from the composite text of the Electronic Text Corpus of Sumerian Literature (c.2.1.1), which follows the Weld-Blundell prism here." },
+    { title = "The Sumerian King List", url = "/library/sumerian-king-list-woh/", locator = "i:1–45", note = "Wheel of Heaven translation from the Weld-Blundell prism as drawn by Langdon in 1923. Cited by column and line." },
     { title = "The Sumerian King List (Assyriological Studies 11)", author = "Thorkild Jacobsen", date = "1939", locator = "pp. 55–68", url = "https://isac-assets.s3.amazonaws.com/isac-publications/as11.pdf", note = "The section cited was read directly in the open-access edition of the Institute for the Study of Ancient Cultures, University of Chicago." },
     { title = "The Story of the Watchers as a Counter Narrative: Enochic Responses to the Authority of Mesopotamian Sages, Religions 15, 1024", author = "Amar Annus", date = "2024", url = "https://doi.org/10.3390/rel15091024", note = "Read in the open-access version. Y. S. Chen's thesis of 2012 on the flood in the King List is cited through it." },
     { title = "Deluge, First Things, 23 July 2014 (on Y. S. Chen, The Primeval Flood Catastrophe, Oxford University Press)", author = "Peter J. Leithart", date = "2014", url = "https://firstthings.com/deluge/", note = "Read directly. Chen's conclusion, from p. 254 of the book, is cited through this review." },
@@ -185,13 +185,13 @@ It does not say how a world of such long and orderly lives came to this, and Ski
 The King List survives in more than a dozen copies, of which the fullest is the Weld-Blundell prism in Oxford, written about 1800 BCE.
 It begins:
 
-> “After kingship had descended from heaven, kingship was in Eridug.
-> In Eridug, Alulim became king; he ruled for 28800 years.”
-> ({% <libref book="sumerian-king-list-woh" chapter={1} verse={1}> %}Sumerian King List, lines 1–4{% </libref> %})
+> “When kingship had come down from heaven, the kingship was in Eridu.
+> In Eridu Alulim was king; he ruled 28,800 years.”
+> ({% <libref book="sumerian-king-list-woh" chapter={1} verse={1}> %}Sumerian King List, i:1–4{% </libref> %})
 
 Kingship then passes through four more cities, Bad-tibira, Larak, Sippar and Shuruppak.
-The section ends: “These are 5 cities. 8 kings; they ruled for 241200 years. Then the flood swept over” (lines 36–39).
-Kingship has to come down from heaven a second time, and the first king after the flood, at Kish, rules 1,200 years (lines 40–45).{{ <cite id="12" text="[12]" title="lines 1–45" /> }}
+The section ends: “Five cities; eight kings; they ruled 241,200 years. After the flood had swept over, …” ({% <libref book="sumerian-king-list-woh" chapter={1} verse={24}> %}i:36–39{% </libref> %}).
+Kingship has to come down from heaven a second time, and the first king after the flood, at Kish, rules 1,200 years (i:40–45).{{ <cite id="12" text="[12]" title="i:1–45" /> }}
 Every reign is a multiple of 600, a round number in the Sumerian system of counting by sixties.
 
 The opening section was not always part of the list.

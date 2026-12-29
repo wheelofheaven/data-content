@@ -1,19 +1,19 @@
 +++
 title = "Wheel of Heaven Parallel Corpus"
-description = "13,504 verse-aligned rows across 70 ancient texts, from Hebrew, Greek and Akkadian to Hittite, Sanskrit and Egyptian, beside new English translations. Free."
+description = "13,731 verse-aligned rows across 71 ancient texts, from Hebrew, Greek and Akkadian to Hittite, Sanskrit and Egyptian, beside new English translations. Free."
 template = "dataset-page.html"
 
 [extra]
 dataset_name = "Wheel of Heaven Parallel Corpus"
-dataset_version = "1.29"
+dataset_version = "1.30"
 license = "CC-BY-SA-4.0"
 license_url = "https://creativecommons.org/licenses/by-sa/4.0/"
 updated = "2026-12-29"
 keywords = ["parallel corpus", "ancient languages dataset", "biblical Hebrew parallel text", "Koine Greek", "Ge'ez", "Coptic", "Akkadian", "cuneiform", "Ugaritic", "Avestan", "Hittite", "Latin", "Classical Chinese", "Japanese", "Prakrit", "Pāli", "Vedic Sanskrit", "Middle Egyptian", "Aramaic", "machine translation", "transliteration", "religious texts dataset", "Hugging Face", "open data"]
 
 stats = [
-    { label = "Rows", value = "13,504" },
-    { label = "Books", value = "70" },
+    { label = "Rows", value = "13,731" },
+    { label = "Books", value = "71" },
     { label = "Source languages", value = "19" },
     { label = "License", value = "CC BY-SA 4.0" },
 ]
@@ -23,12 +23,12 @@ downloads = [
     { label = "Kaggle", url = "https://www.kaggle.com/datasets/zarazinsfuss/woh-parallel-corpus", format = "application/jsonl", note = "The same files as a single Kaggle download." },
 ]
 
-citation_text = "Zinsfuss, Zara. Wheel of Heaven Parallel Corpus, version 1.29. Wheel of Heaven, 2026. CC BY-SA 4.0. https://www.wheelofheaven.world/datasets/woh-parallel-corpus/"
+citation_text = "Zinsfuss, Zara. Wheel of Heaven Parallel Corpus, version 1.30. Wheel of Heaven, 2026. CC BY-SA 4.0. https://www.wheelofheaven.world/datasets/woh-parallel-corpus/"
 citation_bibtex = '''@misc{woh-parallel-corpus,
   title  = {Wheel of Heaven Parallel Corpus},
   author = {Zinsfuss, Zara},
   year   = {2026},
-  note   = {Version 1.29; CC BY-SA 4.0, per-row source licences},
+  note   = {Version 1.30; CC BY-SA 4.0, per-row source licences},
   url    = {https://www.wheelofheaven.world/datasets/woh-parallel-corpus/}
 }'''
 +++
@@ -92,7 +92,9 @@ the Song of the Hoe): part of their English followed the Oxford translation
 Version 1.29 brings back the Flood Story in a new translation, made from the
 Nippur tablet as drawn in 1914; no Sumerologist has checked it yet. It takes
 out the Baal Cycle and Tablet III of Atrahasis, which were made from modern
-editions under copyright and will be redone.
+editions under copyright and will be redone. Version 1.30 brings back the
+King List in a new translation, made from the Weld-Blundell prism as drawn in
+1923; no Sumerologist has checked it yet.
 
 ## What each row holds
 

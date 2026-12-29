@@ -44,8 +44,8 @@ every number anchored to a primary-text locator.
 ## The four lists
 
 - **`sumerian-king-list-wb444`** — Alulim of Eridu through Ubara-Tutu of
-  Shuruppak, reign lengths as the prism gives them, ending "then the flood
-  swept over." Verified line-by-line against the corpus's own
+  Shuruppak, reign lengths as the prism gives them, ending "after the flood
+  had swept over." Verified line-by-line against the corpus's own
   [digitized King List](/library/sumerian-king-list-woh/), which every row
   deep-links.
 - **`berossos`** — Aloros through Xisouthros (= Ziusudra), reigns counted in

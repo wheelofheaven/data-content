@@ -30,7 +30,7 @@ see_also = [
 ]
 
 references = [
-    { title = "The Sumerian King List", url = "/library/sumerian-king-list-woh/", locator = "lines 1–431", note = "Wheel of Heaven translation, made from the composite text of the Electronic Text Corpus of Sumerian Literature (c.2.1.1), with the variants of other copies." },
+    { title = "The Sumerian King List", url = "/library/sumerian-king-list-woh/", locator = "i:1–viii:46, and the totals on the Nippur tablets", note = "Wheel of Heaven translation from the Weld-Blundell prism as drawn by Langdon in 1923, with tablets from Nippur published in 1914 and 1922. Cited by column and line of the prism." },
     { title = "The Sumerian King List (Assyriological Studies 11)", author = "Thorkild Jacobsen", date = "1939", locator = "pp. 1–13, 55–77, 92–93, 104–105, 127, 136–141, 164–167, 183–184", url = "https://isac-assets.s3.amazonaws.com/isac-publications/as11.pdf", note = "The pages cited were read directly in the open-access edition of the Institute for the Study of Ancient Cultures, University of Chicago." },
     { title = "Sumerian King List, AN1923.444", author = "Ashmolean Museum, Oxford", url = "https://ashmolean.org/node/178641", note = "The museum's page on the Weld-Blundell prism, read directly." },
     { title = "Philological Data for a Historical Chronology of Mesopotamia in the 3rd Millennium, in ARCANE III: History & Philology (Brepols)", author = "Walther Sallaberger and Ingo Schrakamp", date = "2015", locator = "pp. 13–22, 90–110", url = "https://www.assyriologie.uni-muenchen.de/personen/professoren/sallaberger/publ_sallaberger/wasa_schrakamp_2015_arcane1.pdf", note = "Read directly. The work of Piotr Steinkeller (2003), Piotr Michalowski (1983), Claus Wilcke (1989, 2001), Gianni Marchesi (2010) and Jacob Klein (2008) is cited through it." },
@@ -72,7 +72,7 @@ rows = [
 The **Sumerian King List** is a text from ancient Mesopotamia that follows kingship from its descent from heaven through one city after another, down to the kings of Isin around 1800 BCE.
 It gives each king's name and the length of his reign.
 Its fullest copy, a clay prism in Oxford, opens with eight {% <wiki slug="antediluvian"> %}antediluvian{% </wiki> %} kings in five cities who rule 241,200 years in all, until a flood sweeps over the land.
-After the {% <wiki slug="great-flood"> %}Flood{% </wiki> %} kingship comes down a second time, the reigns shrink from centuries to ordinary lengths, and the list ends among kings known from their own records.{{ <cite id="1" text="[1]" title="Sumerian King List, lines 1–376" /> }}{{ <cite id="4" text="[4]" title="Sallaberger and Schrakamp 2015, pp. 13–14" /> }}
+After the {% <wiki slug="great-flood"> %}Flood{% </wiki> %} kingship comes down a second time, the reigns shrink from centuries to ordinary lengths, and the list ends among kings known from their own records.{{ <cite id="1" text="[1]" title="Sumerian King List, i:1–viii:46" /> }}{{ <cite id="4" text="[4]" title="Sallaberger and Schrakamp 2015, pp. 13–14" /> }}
 
 More than a dozen copies survive, and they differ.
 The oldest, written in the twenty-first century BCE, begins with the city of Kish and has neither the Flood nor kings before it.
@@ -99,13 +99,12 @@ Later editions are those of the Electronic Text Corpus of Sumerian Literature at
 
 The prism begins:
 
-> “After kingship had descended from heaven,\
-> kingship was in Eridug.\
-> In Eridug, Alulim became king;\
-> he ruled for 28800 years.”\
-> ({% <libref book="sumerian-king-list-woh" chapter={1} verse={1}> %}lines 1–4{% </libref> %}; Eridug is Eridu)
+> “When kingship had come down from heaven,\
+> the kingship was in Eridu.\
+> In Eridu Alulim was king; he ruled 28,800 years.”\
+> ({% <libref book="sumerian-king-list-woh" chapter={1} verse={1}> %}i:1–4{% </libref> %})
 
-Each city is then “abandoned”, and its kingship passes to the next.{{ <cite id="1" text="[1]" title="Sumerian King List, lines 8–31" /> }}
+Each city then “fell”, and its kingship was “carried” to the next.{{ <cite id="1" text="[1]" title="Sumerian King List, i:8–31" /> }}
 A second tablet from the Weld-Blundell collection, W-B 62, is a separate list of kings before the Flood with different figures.
 The German Assyriologist Heinrich Zimmern dated it to the end of the third millennium BCE, and Jacobsen agreed.{{ <cite id="2" text="[2]" title="Jacobsen 1939, pp. 58, 70–76, with note 106" /> }}{{ <cite id="10" text="[10]" title="Bailey 1996, table 2" /> }}
 
@@ -127,40 +126,37 @@ A fragment in Philadelphia, published in 2008, has a third total, 360,000 years.
 The prism does not mention Ziusudra, though it ends with Ubara-Tutu, who is the father of the Flood hero in the *Epic of Gilgamesh* ({% <libref book="gilgamesh-woh"> %}tablet XI, line 23{% </libref> %}).
 Its section closes:
 
-> “These are 5 cities.\
-> 8 kings;\
-> they ruled for 241200 years.\
-> Then the flood swept over.”\
-> ({% <libref book="sumerian-king-list-woh" chapter={1} verse={36}> %}lines 36–39{% </libref> %})
+> “Five cities; eight kings; they ruled 241,200 years.\
+> After the flood had swept over, …”\
+> ({% <libref book="sumerian-king-list-woh" chapter={1} verse={24}> %}i:36–39{% </libref> %})
 
 ### From Kish to Isin
 
-Kingship now descends again, to Kish in the north (lines 40–42).
-The first king there, Ĝušur, rules 1,200 years, and the list gives the 23 kings of the dynasty a total of 24,510 years, 3 months and 3½ days (lines 43–92).
+Kingship now descends again, to Kish in the north (i:40–42).
+The first king there, whose name is usually read Ĝušur, rules 1,200 years, and the list gives the 23 kings of the dynasty a total of 24,510 years, 3 months and 3½ days (i:43–ii:44).
 Short notes interrupt the names.
-{% <wiki slug="etana"> %}Etana{% </wiki> %} is “the shepherd, the one who ascended to heaven” ({% <libref book="sumerian-king-list-woh" chapter={1} verse={64}> %}line 64{% </libref> %}), a story told at length in the Akkadian {% <libref book="etana-woh" chapter={1}> %}poem of Etana{% </libref> %}.
-Enmebaragesi “carried off” the weapons of Elam “as spoil” (lines 83–86).{{ <cite id="1" text="[1]" title="Sumerian King List, lines 40–92" /> }}
+{% <wiki slug="etana"> %}Etana{% </wiki> %} is “the shepherd, who went up to heaven” ({% <libref book="sumerian-king-list-woh" chapter={1} verse={40}> %}ii:16{% </libref> %}), a story told at length in the Akkadian {% <libref book="etana-woh" chapter={1}> %}poem of Etana{% </libref> %}.
+Enmebaragesi “bowed down the weapons of the land of Elam” ({% <libref book="sumerian-king-list-woh" chapter={1} verse={50}> %}ii:35–37{% </libref> %}).{{ <cite id="1" text="[1]" title="Sumerian King List, i:40–ii:44" /> }}
 
-From this point a city no longer loses kingship by being abandoned but by war: “Then Kiš was defeated by force of arms” ({% <libref book="sumerian-king-list-woh" chapter={1} verse={93}> %}line 93{% </libref> %}).
-The first dynasty of Uruk includes Enmerkar, the founder of the city, Lugalbanda, and {% <wiki slug="epic-of-gilgamesh"> %}Gilgamesh{% </wiki> %}, “whose father was a phantom”, with 126 years (lines 112–115).
+From this point a city loses kingship in war: “Kish was struck down with weapons” ({% <libref book="sumerian-king-list-woh" chapter={1} verse={54}> %}ii:45{% </libref> %}).
+The first dynasty of Uruk includes Enmerkar, the founder of the city, Lugalbanda, and {% <wiki slug="epic-of-gilgamesh"> %}Gilgamesh{% </wiki> %}, “whose father was a wind spirit(?)”, with 126 years ({% <libref book="sumerian-king-list-woh" chapter={1} verse={62}> %}iii:17–20{% </libref> %}).
 His son rules 30 years, and most later reigns at Uruk are of human length.
-Kingship then moves among Ur, Awan, Kish, Hamazi, Adab, Mari and Akshak.{{ <cite id="1" text="[1]" title="Sumerian King List, lines 95–243" /> }}
+Kingship then moves among Ur, Awan, Kish, Hamazi, Adab, Mari and Akshak.{{ <cite id="1" text="[1]" title="Sumerian King List, ii:45–vi:5" /> }}
 
 The third dynasty of Kish consists of a single ruler, the only woman in the list:
 
-> “In Kiš, Kug-Bau,\
-> the woman tavern-keeper,\
-> who made firm the foundations of Kiš,\
-> became king; she ruled for 100 years.”\
-> ({% <libref book="sumerian-king-list-woh" chapter={1} verse={224}> %}lines 224–227{% </libref> %})
+> “In Kish Ku-Bau, the woman who sold beer,\
+> who made the foundation of Kish firm,\
+> became king; she ruled 100 years.”\
+> ({% <libref book="sumerian-king-list-woh" chapter={1} verse={117}> %}v:36–39{% </libref> %})
 
 She is usually called Kubaba.
 Jacobsen explained her hundred years as a repair: the author had placed the dynasty of Akshak, with its 99 years, between her and her son, and stretched her reign to bridge it.{{ <cite id="2" text="[2]" title="Jacobsen 1939, pp. 104–105, note 203" /> }}
 
-With Sargon of Agade, whose father was a gardener, the list reaches the empire founded about 2300 BCE.
-For the confusion at the empire's end it has a famous line: “Who was king? Who was not king?” ({% <libref book="sumerian-king-list-woh" chapter={1} verse={284}> %}line 284{% </libref> %}).
-There follow the “horde of Gutium”, the kings of the Third Dynasty of Ur and those of Isin.
-A closing summary, found in copies from Nippur, counts 11 cities and 134 or 139 kings (lines 426–428).{{ <cite id="1" text="[1]" title="Sumerian King List, lines 266–428" /> }}{{ <cite id="2" text="[2]" title="Jacobsen 1939, pp. 5–7, note 9" /> }}
+With Sargon of Akkad, once the cupbearer of Ur-Zababa of Kish, the list reaches the empire founded about 2300 BCE.
+For the confusion at the empire's end it has a famous line: “Who was king? Who was not king?” ({% <libref book="sumerian-king-list-woh" chapter={1} verse={150}> %}vii:1{% </libref> %}).
+There follow the “army of Gutium”, the kings of the Third Dynasty of Ur and those of Isin.
+A closing summary, found in copies from Nippur, counts 11 cities and 134 or 139 kings ({% <libref book="sumerian-king-list-woh" chapter={1} verse={226}> %}the grand totals{% </libref> %}).{{ <cite id="1" text="[1]" title="Sumerian King List, vi:31–viii:46 and the Nippur totals" /> }}{{ <cite id="2" text="[2]" title="Jacobsen 1939, pp. 5–7, note 9" /> }}
 
 ## The numbers
 
@@ -207,7 +203,7 @@ He saw further that it is close in wording to the Sumerian {% <wiki slug="sumeri
 The Ur III copy, unknown to Jacobsen, confirmed his view.
 Its opening reads, in the translation of the Assyriologists Walther Sallaberger and Ingo Schrakamp, “When kingship descended from heaven, (the city of) Kish was king.”{{ <cite id="4" text="[4]" title="Sallaberger and Schrakamp 2015, p. 13" /> }}
 Its first king, Ĝušur (Gushur), reigns 2,160 years.{{ <cite id="4" text="[4]" title="Sallaberger and Schrakamp 2015, p. 13" /> }}
-The Weld-Blundell prism gives him 1,200 ({% <libref book="sumerian-king-list-woh" chapter={1} verse={45}> %}1:45{% </libref> %}).
+The Weld-Blundell prism gives him 1,200 ({% <libref book="sumerian-king-list-woh" chapter={1} verse={29}> %}i:43{% </libref> %}).
 The descent of kingship from heaven is thus older in the list than the Flood.
 Y. S. Chen, who studied the Flood in Sumerian literature, concludes that the kings before it entered the list in the Old Babylonian period.{{ <cite id="7" text="[7]" title="Annus 2024, citing Chen 2012" /> }}
 
@@ -227,7 +223,7 @@ Contemporary records test the list at several points:
 
 - **Enmebaragesi** of Kish, with 900 years, is known from inscriptions of his own time, where he is simply Mebaragesi; the title *en*, “lord”, was added to his name later.{{ <cite id="5" text="[5]" title="Dalley 2023, pp. 27–28" /> }}
 - **Mesannepada**, founder of the first dynasty of Ur, was found in an inscription at al-Ubaid in the 1920s. Its spelling showed that he lived far later than his place in the list suggests. The list omits his son A'annepada, and Jacobsen thought that its 80 years combine both reigns.{{ <cite id="2" text="[2]" title="Jacobsen 1939, pp. 2, 92–93, 184" /> }}
-- **Enshakushana** of Uruk captured Enbi-Eshtar, king of Kish, as his own inscription reports. In the list a king of Kish whose name survives as “Ibi-…”, probably the same man, stands before him with two reigns of 360 years between them (lines 171–187).{{ <cite id="2" text="[2]" title="Jacobsen 1939, p. 183" /> }}{{ <cite id="4" text="[4]" title="Sallaberger and Schrakamp 2015, p. 97" /> }}{{ <cite id="1" text="[1]" title="Sumerian King List, lines 171–187" /> }}
+- **Enshakushana** of Uruk captured Enbi-Eshtar, king of Kish, as his own inscription reports. In the list a king of Kish whose name survives as “Ibi-…”, probably the same man, stands before him with two reigns of 360 years between them (iv:31–46).{{ <cite id="2" text="[2]" title="Jacobsen 1939, p. 183" /> }}{{ <cite id="4" text="[4]" title="Sallaberger and Schrakamp 2015, p. 97" /> }}{{ <cite id="1" text="[1]" title="Sumerian King List, iv:31–46" /> }}
 - **Ibbi-Suen** of Ur and **Ishbi-Erra** of Isin, listed one after the other, ruled at the same time for 17 years.{{ <cite id="4" text="[4]" title="Sallaberger and Schrakamp 2015, p. 14" /> }}
 
 The rulers of Lagash and Umma are missing, as is King Mesalim of Kish, although their inscriptions survive.{{ <cite id="4" text="[4]" title="Sallaberger and Schrakamp 2015, p. 13" /> }}{{ <cite id="5" text="[5]" title="Dalley 2023, p. 26" /> }}
