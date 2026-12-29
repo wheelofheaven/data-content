@@ -146,7 +146,7 @@ The {% <wiki slug="sumerian-king-list"> %}Sumerian King List{% </wiki> %} calls 
 > “In Sippar Enmenduranna was king; he ruled 21,000 years.”
 > ({% <libref book="sumerian-king-list-woh" chapter={1}> %}Sumerian King List, i:26–27{% </libref> %})
 
-He is the seventh king in this version of the list.{{ <cite id="9" text="[9]" title="Sumerian King List, lines 1–29" /> }}
+He is the seventh king in this version of the list.{{ <cite id="9" text="[9]" title="Sumerian King List, i:1–29" /> }}
 {% <wiki slug="berossus"> %}Berossus{% </wiki> %}, a Babylonian priest who wrote a history in Greek in the early third century BCE, has him under Greek forms of the same name, Euedorachos or Edoranchus, again seventh of ten, but as a king from Pantibiblon and without a link to Sippar.{{ <cite id="10" text="[10]" title="Berossus, the Armenian king list" /> }}
 
 A separate Akkadian text gives this king a story.

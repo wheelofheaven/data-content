@@ -39,7 +39,7 @@ references = [
     { id = "atrahasis", locator = "Tablet II, column i, lines 1–8", note = "Wheel of Heaven translation of the Old Babylonian tablets. Only Tablet II is quoted; the course of the flood is told after Day." },
     { title = "Epic of Gilgamesh, Tablet XI", url = "/library/gilgamesh-woh/", locator = "lines 8–206", note = "Wheel of Heaven translation from the Nineveh tablets of the seventh century BCE, which prints the hero's name as Utnapishtim." },
     { title = "Berossus, Babyloniaca (fragments)", url = "/library/berossus-woh/", locator = "Polyhistor 32–48", note = "Wheel of Heaven translation of the Greek and Armenian witnesses." },
-    { title = "The Sumerian King List", url = "/library/sumerian-king-list-woh/", locator = "lines 36–42", note = "Wheel of Heaven translation, made from the composite text of the Electronic Text Corpus of Sumerian Literature (c.2.1.1)." },
+    { title = "The Sumerian King List", url = "/library/sumerian-king-list-woh/", locator = "i:36–42", note = "Wheel of Heaven translation from the Weld-Blundell prism as drawn by Langdon in 1923." },
     { title = "The Library, book 1, chapter 7, section 2", author = "Apollodorus, translated by James George Frazer", date = "1921", url = "https://www.theoi.com/Text/Apollodorus1.html", note = "Read directly in the online copy of the Loeb edition." },
     { title = "Folk-lore in the Old Testament, volume 1, chapter 4: The Great Flood", author = "James George Frazer", date = "1918", locator = "pp. 104–361, here pp. 147–155, 183–191, 214–215, 332–334, 359–360", url = "https://archive.org/details/folkloreinoldtes01fraz_1", note = "Read directly (Internet Archive)." },
     { title = "Shatapatha Brahmana 1.8.1: Manu and the fish", url = "/library/shatapatha-flood-woh/", locator = "paragraphs 1–11", note = "Wheel of Heaven translation of the Sanskrit." },
@@ -240,8 +240,8 @@ Three times he lets birds go; the second time they come back “with their feet 
 The vessel grounds on a mountain in Armenia, Xisouthros vanishes to live with the gods, and people later scrape bitumen from the wreck to ward off evil ({% <libref book="berossus-woh" chapter={1} verse={34}> %}Berossus, Polyhistor 34–47{% </libref> %}).{{ <cite id="8" text="[8]" title="Berossus, Polyhistor 32–48" /> }}
 
 The {% <wiki slug="sumerian-king-list"> %}Sumerian King List{% </wiki> %} divides history at the same point.
-After eight kings in five cities it says: “Then the flood swept over.”
-Kingship then comes down from heaven a second time, to the city of Kish ({% <libref book="sumerian-king-list-woh" chapter={1} verse={39}> %}lines 39–42{% </libref> %}).{{ <cite id="9" text="[9]" title="Sumerian King List, lines 36–42" /> }}
+After eight kings in five cities it continues: “After the flood had swept over”.
+Kingship then comes down from heaven a second time, to the city of Kish ({% <libref book="sumerian-king-list-woh" chapter={1} verse={25}> %}i:39–42{% </libref> %}).{{ <cite id="9" text="[9]" title="Sumerian King List, i:36–42" /> }}
 
 ### Relation to Genesis
 
