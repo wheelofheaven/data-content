@@ -8,8 +8,8 @@ draft = false
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-21"
-source_updated = "2026-11-07"
-translation_stale = false
+source_updated = "2026-12-29"
+translation_stale = true
 translation_sync = 100
 card_summary = "《創世記》1:21 的大龍、第一部《訊息》從未引用的那節經文，以及這段關於龍的文字對其作者身分可能透露了什麼。"
 claim_type = "speculative"

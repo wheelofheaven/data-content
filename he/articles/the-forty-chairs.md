@@ -8,8 +8,8 @@ draft = false
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-11-29"
-source_updated = "2026-11-29"
-translation_stale = false
+source_updated = "2026-12-29"
+translation_stale = true
 translation_sync = 100
 card_summary = "האורחים חסרי השם אל שולחנו של יהוה, וסולם היוריסטי להשוואת המסורות שהסיפור עשוי לכלול."
 claim_type = "inferred"

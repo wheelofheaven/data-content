@@ -8,8 +8,8 @@ draft = false
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-11-07"
-source_updated = "2026-11-07"
-translation_stale = false
+source_updated = "2026-12-29"
+translation_stale = true
 translation_sync = 100
 card_summary = "Die großen Drachen aus Genesis 1,21, der Vers, den die erste Botschaft nie zitiert, und was die Drachenpassage über ihren Verfasser nahelegt."
 claim_type = "speculative"

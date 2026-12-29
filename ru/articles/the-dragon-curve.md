@@ -8,8 +8,8 @@ draft = false
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-11-07"
-source_updated = "2026-11-07"
-translation_stale = false
+source_updated = "2026-12-29"
+translation_stale = true
 translation_sync = 100
 card_summary = "Великие драконы Бытия 1:21, стих, который первое Послание ни разу не цитирует, и что фрагмент о драконах говорит о том, кто его написал."
 claim_type = "speculative"

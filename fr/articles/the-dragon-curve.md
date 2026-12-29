@@ -8,8 +8,8 @@ draft = false
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-11-11"
-source_updated = "2026-11-07"
-translation_stale = false
+source_updated = "2026-12-29"
+translation_stale = true
 translation_sync = 100
 card_summary = "Les grands dragons de Genèse 1:21, le verset que le premier Message ne cite jamais, et ce que le passage des dragons laisse entrevoir de celui qui l’a écrit."
 claim_type = "speculative"

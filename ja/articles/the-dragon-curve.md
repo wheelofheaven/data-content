@@ -8,8 +8,8 @@ draft = false
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-21"
-source_updated = "2026-11-07"
-translation_stale = false
+source_updated = "2026-12-29"
+translation_stale = true
 translation_sync = 100
 card_summary = "創世記1章21節の大いなる竜、最初のメッセージが決して引用しないその節、そして竜の一節がその書き手について示唆するものを読みます。"
 claim_type = "speculative"
