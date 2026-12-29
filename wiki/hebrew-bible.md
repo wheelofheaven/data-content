@@ -11,7 +11,7 @@ category = "Texts & Sources"
 entry_type = "text"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0053", "woh-claim-0076"]
-core_versions = { woh-claim-0053 = "0.1.0", woh-claim-0076 = "0.1.2" }
+core_versions = { woh-claim-0053 = "0.1.0", woh-claim-0076 = "0.2.0" }
 editorial_pass = "2026-12"
 summary = "The Hebrew Bible, or Tanakh, is the collection of twenty-four books that Judaism holds sacred, written in Hebrew with some passages in Aramaic. The same writings, counted and arranged differently, form the Old Testament of the Christian Bible. They were written, revised and collected over many centuries, and the list of books was settled in all but its details by the end of the first century CE."
 alternative_names = ["Tanakh", "Mikra", "Hebrew Scriptures"]

@@ -15,7 +15,7 @@ category = "Biblical Figures"
 entry_type = "figure"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0037"]
-core_versions = { woh-claim-0037 = "0.1.0" }
+core_versions = { woh-claim-0037 = "0.2.0" }
 editorial_pass = "2026-12"
 timeline = ["pisces"]
 summary = "Jesus of Nazareth was a Jewish preacher and healer from Galilee who announced the kingdom of God and was crucified in Jerusalem under Pontius Pilate, about 30 CE. His followers believed that God had raised him from the dead, and their movement became Christianity. He is worshipped by most Christians as the Son of God, honored in Islam as the Messiah and a prophet, and studied by historians through the letters of Paul, the Gospels, Josephus and Tacitus."

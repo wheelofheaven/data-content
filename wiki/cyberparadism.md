@@ -11,7 +11,7 @@ category = "Culture & Aesthetics"
 entry_type = "concept"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0033"]
-core_versions = { woh-claim-0033 = "0.1.0" }
+core_versions = { woh-claim-0033 = "0.2.0" }
 editorial_pass = "2026-12"
 timeline = ["aquarius"]
 summary = "Cyberparadism is a term developed by the author of Wheel of Heaven for a style of futuristic imagery in which a small, highly advanced settlement stands in wild nature. It is recorded in a community wiki of visual styles and set out in a manifesto of 2023 and a field guide of 2026. Its name resembles Paradism, Raël's term for a society without work or money, but its texts do not refer to it."

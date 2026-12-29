@@ -7,7 +7,7 @@ toc = true
 
 [extra]
 core_claim_ids = ["woh-claim-0003"]
-core_versions = { woh-claim-0003 = "0.2.0" }
+core_versions = { woh-claim-0003 = "0.2.1" }
 summary = "The zodiac is the belt of sky along the yearly path of the Sun, in which the Moon and the planets also move. Babylonian astronomers divided it during the fifth century BCE into twelve equal signs, named after constellations that lie along it. Greek astronomers took over the scheme, and from them it spread to Egypt, India, the Islamic world and Europe."
 tldr = "The zodiac is the belt of twelve equal signs along the Sun's yearly path, devised in Babylonia in the fifth century BCE."
 keywords = ["zodiac", "zodiac signs", "zodiac constellations", "Babylonian astronomy", "Dendera zodiac", "tropical zodiac", "sidereal zodiac", "Ophiuchus"]

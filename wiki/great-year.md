@@ -8,7 +8,7 @@ toc = true
 [extra]
 keywords = ["Great Year", "Platonic year", "Perfect year", "Complete year", "Annus magnus (Latin)", "astronomy"]
 core_claim_ids = ["woh-claim-0003"]
-core_versions = { woh-claim-0003 = "0.2.0" }
+core_versions = { woh-claim-0003 = "0.2.1" }
 same_as = ["https://www.wikidata.org/wiki/Q10862179", "https://en.wikipedia.org/wiki/Great_Year"]
 featured_order = 6
 category = "Cosmic Chronology"

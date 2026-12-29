@@ -21,7 +21,7 @@ see_also = [
     { title = "The Reporter at the Razor's Edge", path = "/articles/the-reporter-at-the-razors-edge/" },
 ]
 core_claim_ids = ["woh-claim-0003"]
-core_versions = { woh-claim-0003 = "0.2.0" }
+core_versions = { woh-claim-0003 = "0.2.1" }
 same_as = ["https://www.wikidata.org/wiki/Q1569944", "https://en.wikipedia.org/wiki/Age_of_Aquarius"]
 symbol = "♒"
 color = "cyan"

@@ -12,7 +12,7 @@ editorial_pass = "2026-12"
 entry_type = "biographical and methodological"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0066", "woh-claim-0073"]
-core_versions = { woh-claim-0066 = "0.1.0", woh-claim-0073 = "0.1.0" }
+core_versions = { woh-claim-0066 = "0.2.0", woh-claim-0073 = "0.1.0" }
 summary = "The Dhorme Bible is a French translation of the Old Testament in two volumes, published by Gallimard in 1956 and 1959 under the direction of the Assyriologist Édouard Dhorme (1881–1966), who translated most of it. It stays close to the Hebrew, explains its choices in notes, and leaves the divine names Élohim and Iahvé in the text. The French Raëlian books take their Old Testament quotations from it."
 alternative_names = ["Bible de la Pléiade", "Bible Dhorme", "La Bible: Ancien Testament (Pléiade)"]
 see_also = [

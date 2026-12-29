@@ -10,7 +10,7 @@ category = "Methodology"
 entry_type = "concept"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0064"]
-core_versions = { woh-claim-0064 = "0.1.0" }
+core_versions = { woh-claim-0064 = "0.2.0" }
 editorial_pass = "2026-12"
 summary = "Neo-euhemerism is a name for modern theories that explain the gods of myth as real beings who came to be taken for gods. It renews euhemerism, named after Euhemerus of Messene, who around 300 BCE described Zeus as a former king. Scholars writing in French used the word from 1888 at the latest, above all for Herbert Spencer's theory of ancestor worship, and since 1980 it has also meant the idea that the gods were visitors from other planets."
 alternative_names = ["Néo-évhémérisme (French)", "Ufological euhemerism", "Euhemerism (the older theory)"]

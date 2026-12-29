@@ -11,7 +11,7 @@ editorial_pass = "2026-12"
 entry_type = "reference list"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0053", "woh-claim-0059", "woh-claim-0066"]
-core_versions = { woh-claim-0053 = "0.1.0", woh-claim-0059 = "0.1.0", woh-claim-0066 = "0.1.0" }
+core_versions = { woh-claim-0053 = "0.1.0", woh-claim-0059 = "0.1.0", woh-claim-0066 = "0.2.0" }
 summary = "The books of Raël explain many passages of the Bible as reports of human visitors from another planet, the Elohim. This list takes them from Genesis to Revelation and sets three things side by side: the usual reading in tradition or scholarship, the reading in the Raëlian books with its paragraph, and what that reading rests on. A short section names other authors who have read the same passages in a similar way."
 alternative_names = ["Raëlian readings of the Bible", "Raëlian exegesis of the Bible"]
 see_also = [

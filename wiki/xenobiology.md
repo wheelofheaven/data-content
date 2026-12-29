@@ -10,7 +10,7 @@ category = "Science & Technology"
 entry_type = "concept"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0074"]
-core_versions = { woh-claim-0074 = "0.1.1" }
+core_versions = { woh-claim-0074 = "0.2.0" }
 editorial_pass = "2026-12"
 summary = "Xenobiology has two meanings. In the older one, known from science fiction since 1954, it is the biology of life on other worlds. Since about 2009 it has been a branch of synthetic biology that builds living systems with a chemistry not found in nature: artificial relatives of DNA, extra genetic letters and altered genetic codes. One aim is safety, by keeping artificial life unable to mix with natural life. Mirror life, a related idea, has been the subject of warnings since 2024."
 alternative_names = ["Xénobiologie (French)", "Xenobiologie (German)"]

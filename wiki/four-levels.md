@@ -10,7 +10,7 @@ category = "Raëlism"
 entry_type = "concept"
 claim_type = "framework"
 core_claim_ids = ["woh-claim-0041"]
-core_versions = { woh-claim-0041 = "0.1.0" }
+core_versions = { woh-claim-0041 = "0.1.1" }
 editorial_pass = "2026-12"
 summary = "The Four Levels are a rule of judgment in the books of Raël, the founder of Raëlism. Everything is to be considered in relation to the infinite, the Elohim, human society and the individual, with love as the constant. The rule stands in “The Keys” (1975), a chapter that Raël presents as dictated, and he applied it in 1979 to the question of the purpose of life."
 alternative_names = ["Quatre plans (French, 1975)", "Quatre niveaux (French, 1979)"]

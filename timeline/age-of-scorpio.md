@@ -13,7 +13,7 @@ see_also = [
     { title = "The Signature and the Designers", path = "/articles/the-signature-and-the-designers/" },
 ]
 core_claim_ids = ["woh-claim-0003"]
-core_versions = { woh-claim-0003 = "0.2.0" }
+core_versions = { woh-claim-0003 = "0.2.1" }
 symbol = "♏"
 color = "red"
 claim_type = "inferred"

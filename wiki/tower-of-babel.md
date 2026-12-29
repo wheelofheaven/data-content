@@ -13,6 +13,6 @@ alternative_names = ["Mīgdal Bāḇel", "מִגְדַּל בָּבֶל"]
 timeline = ["gemini"]
 claim_type = "inferred"
 core_claim_ids = ["woh-claim-0017"]
-core_versions = { woh-claim-0017 = "0.1.0" }
+core_versions = { woh-claim-0017 = "0.2.0" }
 editorial_pass = "2026-12"
 +++

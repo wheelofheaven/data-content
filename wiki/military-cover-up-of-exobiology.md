@@ -16,7 +16,7 @@ timeline = ["aquarius"]
 claim_type = "direct"
 editorial_pass = "2026-12"
 core_claim_ids = ["woh-claim-0057"]
-core_versions = { woh-claim-0057 = "0.1.0" }
+core_versions = { woh-claim-0057 = "0.2.0" }
 see_also = [
     { title = "Ufology", path = "/wiki/ufology/", description = "The study of UFO reports, its history and its standing in science." },
     { title = "PURSUE", path = "/wiki/pursue/", description = "The release of United States government files on unidentified phenomena in 2026." },

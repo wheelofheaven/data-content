@@ -16,7 +16,7 @@ category = "Biblical Figures"
 entry_type = "figure"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0045", "woh-claim-0062"]
-core_versions = { woh-claim-0045 = "0.1.0", woh-claim-0062 = "0.1.0" }
+core_versions = { woh-claim-0045 = "0.2.0", woh-claim-0062 = "0.2.0" }
 editorial_pass = "2026-12"
 timeline = ["taurus"]
 summary = "Abraham (Hebrew Avraham, Arabic Ibrāhīm) is the first of the patriarchs of Genesis: he leaves Mesopotamia for Canaan, is promised land and descendants, receives circumcision as the sign of a covenant and is tested by the command to sacrifice his son Isaac. Judaism, Christianity and Islam each count him as an ancestor, in different ways. No source outside the Bible names him, and most historians date the written stories to the first millennium BCE."

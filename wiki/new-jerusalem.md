@@ -11,7 +11,7 @@ category = "Places & Locations"
 entry_type = "concept"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0016"]
-core_versions = { woh-claim-0016 = "0.1.0" }
+core_versions = { woh-claim-0016 = "0.2.0" }
 editorial_pass = "2026-12"
 timeline = ["aquarius"]
 summary = "The New Jerusalem is the restored, transformed or heavenly city that Jewish and Christian writings expect at the end of the present age. The hope begins with the prophets of the exile, above all Ezekiel, and its best-known form is the jeweled city that comes down from heaven in Revelation 21. Interpreters have understood it as a future city, as the Church and as a symbol of the redeemed, and several movements have tried to build it."

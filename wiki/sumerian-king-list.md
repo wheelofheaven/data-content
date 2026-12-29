@@ -12,7 +12,7 @@ editorial_pass = "2026-12"
 entry_type = "text"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0019"]
-core_versions = { woh-claim-0019 = "0.1.0" }
+core_versions = { woh-claim-0019 = "0.2.0" }
 alternative_names = ["SKL", "Chronicle of the One Monarchy"]
 summary = "The Sumerian King List is a Mesopotamian text that follows kingship from its descent from heaven through one city after another, down to the kings of Isin about 1800 BCE. Its fullest copy, the Weld-Blundell prism in Oxford, opens with eight kings who rule 241,200 years before the Flood; the oldest copy known has no such section. Contemporary inscriptions confirm some of its later kings and show that dynasties it lists in turn ruled side by side."
 tldr = "The Sumerian King List names the kings of Mesopotamia city by city, from the descent of kingship from heaven to about 1800 BCE."

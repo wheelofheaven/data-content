@@ -9,7 +9,7 @@ draft = false
 card_summary = "The canon’s remarks about Kabbalah traced to the measurements and textual history of the Shi’ur Qomah."
 claim_type = "inferred"
 core_claim_ids = ["woh-claim-0021"]
-core_versions = { woh-claim-0021 = "0.1.0" }
+core_versions = { woh-claim-0021 = "0.2.0" }
 editorial_pass = "2026-05"
 article_type = "explainer"
 category = "Comparative"

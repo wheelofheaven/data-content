@@ -12,7 +12,7 @@ editorial_pass = "2026-12"
 entry_type = "text"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0021"]
-core_versions = { woh-claim-0021 = "0.1.0" }
+core_versions = { woh-claim-0021 = "0.2.0" }
 summary = "Kabbalah is the main body of mystical and esoteric teaching in Judaism. It took shape in Provence and Spain in the 12th and 13th centuries, and its central work is the Zohar. It describes a hidden God, Ein Sof, who becomes manifest through ten powers called sefirot, and it was given a new form by Isaac Luria in 16th-century Safed."
 alternative_names = ["Qabbalah", "Cabala", "Qabalah", "Kabbala"]
 see_also = [

@@ -9,7 +9,7 @@ draft = false
 card_summary = "Land, money, and technological organization: economic reformers considered alongside the canon’s forty-nine-year lease."
 claim_type = "inferred"
 core_claim_ids = ["woh-claim-0055"]
-core_versions = { woh-claim-0055 = "0.1.0" }
+core_versions = { woh-claim-0055 = "0.2.0" }
 editorial_pass = "2026-05"
 article_type = "explainer"
 category = "Comparative"

@@ -17,7 +17,7 @@ see_also = [
     { title = "The Dragon Curve", path = "/articles/the-dragon-curve/" },
 ]
 core_claim_ids = ["woh-claim-0003", "woh-claim-0071"]
-core_versions = { woh-claim-0003 = "0.2.0", woh-claim-0071 = "0.3.1" }
+core_versions = { woh-claim-0003 = "0.2.1", woh-claim-0071 = "0.4.0" }
 symbol = "♊"
 color = "blue"
 claim_type = "inferred"

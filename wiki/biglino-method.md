@@ -12,7 +12,7 @@ editorial_pass = "2026-12"
 entry_type = "concept"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0064"]
-core_versions = { woh-claim-0064 = "0.1.0" }
+core_versions = { woh-claim-0064 = "0.2.0" }
 alternative_names = ["Fare finta che…", "Let's pretend"]
 summary = "The Biglino Method is the way of reading the Hebrew Bible proposed by the Italian writer Mauro Biglino: work from the Hebrew, set theology and allegory aside, and “pretend” that the authors meant literally what they wrote. Biglino presents it as a working hypothesis and tests it by the coherence of the story that results. Critics answer that the literal sense of a text depends on its genre and conventions, and that the method decides in advance what it finds."
 see_also = [

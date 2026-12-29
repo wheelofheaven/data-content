@@ -13,7 +13,7 @@ category = "Ufology"
 entry_type = "concept"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0057"]
-core_versions = { woh-claim-0057 = "0.1.0" }
+core_versions = { woh-claim-0057 = "0.2.0" }
 editorial_pass = "2026-12"
 summary = "Ufology is the study of reports of unidentified flying objects (UFOs), which officials now call unidentified anomalous phenomena (UAP). It began with the flying saucer reports of 1947 and has been carried on by civilian groups, a few scientists and government offices in several countries. Most reports have ordinary explanations, a small share stays unexplained, and no official inquiry in the United States or Britain has found evidence of extraterrestrial craft."
 alternative_names = ["UFO studies", "UAP studies", "Ufologie (French, German)"]

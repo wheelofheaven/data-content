@@ -14,7 +14,7 @@ editorial_pass = "2026-12"
 entry_type = "biographical"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0042"]
-core_versions = { woh-claim-0042 = "0.1.0" }
+core_versions = { woh-claim-0042 = "0.2.0" }
 alternative_names = ["Paul Anthony Wallis"]
 summary = "Paul Wallis is an author and speaker on the idea that visitors from space shaped early humanity. By his own account he worked for thirty-three years in Christian ministry and served as an archdeacon of the Anglican Church in Australia before he published *Escaping from Eden* (2020). He reads the Hebrew word Elohim as “Powerful Ones” and Genesis as a shortened form of older Mesopotamian stories; biblical scholars explain the same words and passages differently."
 see_also = [

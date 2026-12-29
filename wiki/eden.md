@@ -13,7 +13,7 @@ category = "Places & Locations"
 entry_type = "place"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0018", "woh-claim-0076"]
-core_versions = { woh-claim-0018 = "0.1.0", woh-claim-0076 = "0.1.2" }
+core_versions = { woh-claim-0018 = "0.1.0", woh-claim-0076 = "0.2.0" }
 editorial_pass = "2026-12"
 summary = "Eden is the region in which, according to Genesis 2 and 3, God planted a garden and placed the first human beings, who were driven out after eating from a forbidden tree. The text ties it to four rivers, of which only the Tigris and the Euphrates are known. As paradise, the garden became an image of the first state of humankind and of the life to come in Judaism, Christianity and Islam."
 alternative_names = ["Garden of Eden", "gan-ʿĒden", "גַּן־עֵדֶן", "Paradise"]

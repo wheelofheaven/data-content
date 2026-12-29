@@ -9,7 +9,7 @@ draft = false
 card_summary = "Annie Jacobsen’s investigations of institutions built after 1945, read through the canon’s account of the Apocalypse."
 claim_type = "inferred"
 core_claim_ids = ["woh-claim-0057"]
-core_versions = { woh-claim-0057 = "0.1.0" }
+core_versions = { woh-claim-0057 = "0.2.0" }
 editorial_pass = "2026-05"
 article_type = "explainer"
 category = "Comparative"

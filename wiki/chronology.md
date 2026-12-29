@@ -10,6 +10,6 @@ redirect_to = { title = "World Age", path = "/wiki/world-age/" }
 category = "Cosmic Chronology"
 claim_type = "inferred"
 core_claim_ids = ["woh-claim-0003"]
-core_versions = { woh-claim-0003 = "0.2.0" }
+core_versions = { woh-claim-0003 = "0.2.1" }
 editorial_pass = "2026-12"
 +++

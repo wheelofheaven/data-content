@@ -9,7 +9,7 @@ event_date = 2026-05-08
 event_type = "announcement"
 claim_type = "inferred"
 core_claim_ids = ["woh-claim-0057"]
-core_versions = { woh-claim-0057 = "0.1.0" }
+core_versions = { woh-claim-0057 = "0.2.0" }
 editorial_pass = "2026-05"
 summary = "The U.S. Department of War opened a public portal at war.gov/UFO with the first tranche of declassified UAP records — sensor returns, operator reports, and a 1972 Apollo 17 frame. The Wheel of Heaven corpus registers the release as context for reading the canon, not as a sign: no released file is evidence for the framework, whose anticipated contact is official, conditional, and undated."
 filed_under = "The Context of the Present"

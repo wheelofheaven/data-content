@@ -12,7 +12,7 @@ category = "Meta"
 entry_type = "concept"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0003"]
-core_versions = { woh-claim-0003 = "0.2.0" }
+core_versions = { woh-claim-0003 = "0.2.1" }
 editorial_pass = "2026-12"
 summary = "The wheel of heaven is an image in which the sky, the sun or the year is pictured as a turning wheel. It occurs in the Rig Veda, the Babylonian Talmud, Greek and Roman writing and Persian poetry, with different meanings in each. It is also the name of a website that takes the cycle of precession as its scheme of world ages."
 alternative_names = ["Wheel of the sky", "Galgal (Hebrew)", "Charkh (Persian)"]

@@ -11,7 +11,7 @@ category = "Ufology"
 entry_type = "concept"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0057"]
-core_versions = { woh-claim-0057 = "0.1.0" }
+core_versions = { woh-claim-0057 = "0.2.0" }
 editorial_pass = "2026-12"
 summary = "PURSUE, the Presidential Unsealing and Reporting System for UAP Encounters, is a United States program that publishes federal files on unidentified anomalous phenomena. President Donald Trump directed the release in February 2026, and nine batches with 602 files appeared between May 8 and December 11, 2026. The Department of War describes the cases as unresolved and leaves their assessment to the public."
 alternative_names = ["Presidential Unsealing and Reporting System for UAP Encounters", "UAP files", "UFO files"]

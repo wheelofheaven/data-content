@@ -12,7 +12,7 @@ category = "Events & Narratives"
 entry_type = "event/period"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0062"]
-core_versions = { woh-claim-0062 = "0.1.0" }
+core_versions = { woh-claim-0062 = "0.2.0" }
 editorial_pass = "2026-12"
 timeline = ["taurus"]
 summary = "Sodom and Gomorrah are two cities of the book of Genesis, destroyed by sulfur and fire from heaven for the wickedness of their people. The Bible, Judaism, Christianity and Islam made them a standing example of judgment, and their sin has been understood as violence against strangers, as neglect of the poor and as sexual acts between men. No excavated site has been shown to be either city."

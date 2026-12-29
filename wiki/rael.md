@@ -12,7 +12,7 @@ category = "Raëlism"
 entry_type = "figure"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0020", "woh-claim-0078"]
-core_versions = { woh-claim-0020 = "0.1.0", woh-claim-0078 = "0.1.1" }
+core_versions = { woh-claim-0020 = "0.2.0", woh-claim-0078 = "0.1.1" }
 editorial_pass = "2026-12"
 timeline = ["aquarius"]
 summary = "Raël is the name used by Claude Vorilhon, a French former singer and motor-sport journalist born in 1946. He reports two meetings with visitors from another planet, in December 1973 and October 1975, published three books about them, and founded the Raëlian movement, which he still leads. Scholars study him as the founder of a new religion, and he is the only witness to the meetings."

@@ -9,7 +9,7 @@ toc = true
 editorial_pass = "2026-12"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0076"]
-core_versions = { woh-claim-0076 = "0.1.2" }
+core_versions = { woh-claim-0076 = "0.2.0" }
 same_as = ["https://en.wikipedia.org/wiki/Hebrews"]
 category = "Peoples & Groups"
 entry_type = "people"

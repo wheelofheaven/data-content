@@ -9,7 +9,7 @@ draft = false
 card_summary = "Jean Sendy’s technological reading of Genesis and the lunar prediction on which he staked his interpretation."
 claim_type = "inferred"
 core_claim_ids = ["woh-claim-0042"]
-core_versions = { woh-claim-0042 = "0.1.0" }
+core_versions = { woh-claim-0042 = "0.2.0" }
 editorial_pass = "2026-05"
 article_type = "explainer"
 category = "Comparative"

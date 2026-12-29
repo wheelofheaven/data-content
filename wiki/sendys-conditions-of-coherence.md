@@ -12,7 +12,7 @@ entry_type = "concept"
 claim_type = "direct"
 keywords = ["Jean Sendy", "conditions of coherence", "L'Ère du Verseau", "biblical interpretation", "ancient astronauts", "literal reading", "Hebrew Bible"]
 core_claim_ids = ["woh-claim-0064"]
-core_versions = { woh-claim-0064 = "0.1.0" }
+core_versions = { woh-claim-0064 = "0.2.0" }
 alternative_names = ["Sendy's five conditions"]
 timeline = ["aquarius"]
 summary = "Sendy's conditions of coherence is the name Wheel of Heaven gives to a short list in Jean Sendy's L'Ère du Verseau (1970). Sendy says what a reader needs for the Bible to appear as a coherent record: knowledge of the Bible, of space travel and of the sciences, and refusal of the supernatural. He adds, as implied, belief in a universe that reason can understand."

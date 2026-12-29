@@ -19,7 +19,7 @@ see_also = [
     { title = "The Book Closest to the Truth", path = "/articles/the-book-closest-to-the-truth/" },
 ]
 core_claim_ids = ["woh-claim-0003"]
-core_versions = { woh-claim-0003 = "0.2.0" }
+core_versions = { woh-claim-0003 = "0.2.1" }
 symbol = "♈"
 color = "pink"
 claim_type = "inferred"

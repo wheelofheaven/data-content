@@ -13,7 +13,7 @@ see_also = [
     { title = "The Mill That Grinds the Ages", path = "/articles/the-mill-that-grinds-the-ages/" },
 ]
 core_claim_ids = ["woh-claim-0003"]
-core_versions = { woh-claim-0003 = "0.2.0" }
+core_versions = { woh-claim-0003 = "0.2.1" }
 symbol = "♎"
 color = "green"
 claim_type = "inferred"

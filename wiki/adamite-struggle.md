@@ -11,6 +11,6 @@ category = "Events & Narratives"
 timeline = ["cancer", "gemini", "taurus"]
 claim_type = "inferred"
 core_claim_ids = ["woh-claim-0019"]
-core_versions = { woh-claim-0019 = "0.1.0" }
+core_versions = { woh-claim-0019 = "0.2.0" }
 editorial_pass = "2026-12"
 +++

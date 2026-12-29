@@ -11,7 +11,7 @@ category = "Cosmology & Framework"
 entry_type = "concept"
 claim_type = "framework"
 core_claim_ids = ["woh-claim-0047"]
-core_versions = { woh-claim-0047 = "0.1.0" }
+core_versions = { woh-claim-0047 = "0.2.0" }
 editorial_pass = "2026-12"
 timeline = ["aries", "pisces", "aquarius"]
 summary = "Cosmic Competition is Wheel of Heaven's name for a teaching of the first Raëlian book. The creators of life on Earth made human beings on two other planets as well, and the three humanities compete for the creators' scientific inheritance. The book draws this from three parables in the Gospel of Matthew and does not say who the other two are or how far they have come."

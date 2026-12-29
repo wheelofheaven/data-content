@@ -12,7 +12,7 @@ category = "Cosmic Chronology"
 entry_type = "concept"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0031", "woh-claim-0033"]
-core_versions = { woh-claim-0031 = "0.1.0", woh-claim-0033 = "0.1.0" }
+core_versions = { woh-claim-0031 = "0.1.0", woh-claim-0033 = "0.2.0" }
 editorial_pass = "2026-12"
 timeline = ["aquarius"]
 summary = "The golden age is the first and happiest age of mankind in Greek and Roman myth, when people lived without toil, war or law and the earth fed them of its own accord. Hesiod told of a golden race about 700 BCE, and Virgil announced its return about 40 BCE. India, Iran and other cultures have related stories, and modern writers from the early nineteenth century on have placed the golden age in the future."

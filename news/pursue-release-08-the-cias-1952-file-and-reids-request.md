@@ -9,7 +9,7 @@ event_date = 2026-11-20
 event_type = "announcement"
 claim_type = "inferred"
 core_claim_ids = ["woh-claim-0057"]
-core_versions = { woh-claim-0057 = "0.1.0" }
+core_versions = { woh-claim-0057 = "0.2.0" }
 editorial_pass = "2026-05"
 summary = "Four weeks after Release 07, the U.S. Department of War posted Release 08 at war.gov/UFO: 43 files — 40 documents and three infrared videos — of which 37 come from the Department and six from the Central Intelligence Agency. The CIA files are the agency's own record of the summer and autumn of 1952, when a wave of sightings over Washington led its Office of Scientific Intelligence to study the subject, keep its interest secret, and propose a panel of scientists; one memorandum states that \"interplanetary aspects and alien origin\" had not been \"thoroughly excluded from consideration.\" The release also completes the paper trail of the Defense Intelligence Agency's 2008–2012 AAWSAP program from the government's side: Senator Harry Reid's 2009 request to place it under a restricted special access program, and the DIA's finding that there were \"insufficient grounds\" to do so. Beside them sit the contractor's 538-page ten-month report, the two file numbers Release 07 had skipped, a 1953 sighting by Lockheed's chief engineer Clarence \"Kelly\" Johnson, and seventeen Air Force reports from the weeks after Sputnik, among them the Levelland engine stoppages and the Kearney contact claim of Reinhold Schmidt. The corpus registers Release 08 as context for reading the canon, not as a sign of the return."
 filed_under = "The Context of the Present"

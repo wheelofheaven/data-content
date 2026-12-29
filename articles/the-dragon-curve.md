@@ -9,7 +9,7 @@ draft = false
 card_summary = "Genesis 1:21's great dragons, the verse the first Message never quotes, and what the dragons passage suggests about who wrote it."
 claim_type = "speculative"
 core_claim_ids = ["woh-claim-0022", "woh-claim-0039", "woh-claim-0066", "woh-claim-0072", "woh-claim-0073"]
-core_versions = { woh-claim-0022 = "0.1.0", woh-claim-0039 = "0.1.0", woh-claim-0066 = "0.1.0", woh-claim-0072 = "0.2.0", woh-claim-0073 = "0.1.0" }
+core_versions = { woh-claim-0022 = "0.1.0", woh-claim-0039 = "0.1.0", woh-claim-0066 = "0.2.0", woh-claim-0072 = "0.2.0", woh-claim-0073 = "0.1.0" }
 editorial_pass = "2026-05"
 article_type = "explainer"
 category = "Comparative"

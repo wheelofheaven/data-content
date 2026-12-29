@@ -11,7 +11,7 @@ category = "Symbolism & Motifs"
 entry_type = "concept"
 claim_type = "framework"
 core_claim_ids = ["woh-claim-0043"]
-core_versions = { woh-claim-0043 = "0.1.0" }
+core_versions = { woh-claim-0043 = "0.1.1" }
 editorial_pass = "2026-12"
 timeline = ["aquarius"]
 summary = "The Raëlian symbol of infinity is the emblem of Raëlism, a Star of David with a swastika at its center. Raël says that he saw it on the craft of the Elohim in 1973, and his movement reads the star as infinity in space and the swastika as infinity in time. After Jewish protests the swastika was replaced with a spiral in the West in the early 1990s, and it was restored in 2007."

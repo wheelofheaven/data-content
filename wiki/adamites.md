@@ -14,7 +14,7 @@ category = "Peoples & Groups"
 entry_type = "people group"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0019"]
-core_versions = { woh-claim-0019 = "0.1.0" }
+core_versions = { woh-claim-0019 = "0.2.0" }
 editorial_pass = "2026-12"
 timeline = ["leo", "cancer", "gemini", "taurus"]
 alternative_names = ["Adamians", "Benei adam (Hebrew)", "Bani Adam (Arabic)"]

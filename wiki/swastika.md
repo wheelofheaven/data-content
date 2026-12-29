@@ -12,7 +12,7 @@ category = "Symbolism & Motifs"
 entry_type = "concept"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0043"]
-core_versions = { woh-claim-0043 = "0.1.0" }
+core_versions = { woh-claim-0043 = "0.1.1" }
 editorial_pass = "2026-12"
 summary = "The swastika is a cross with four arms bent at right angles. It has been in use for seven thousand years or more and is a sacred sign of good fortune for Hindus, Buddhists and Jains. The National Socialists made it their emblem in 1920 and murdered six million Jews and millions of others under it, and several countries now forbid its display as a Nazi symbol."
 alternative_names = ["स्वस्तिक", "Svastika", "Gammadion", "Fylfot", "Hakenkreuz", "Manji", "Wàn"]

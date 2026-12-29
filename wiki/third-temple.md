@@ -12,7 +12,7 @@ category = "Places & Locations"
 entry_type = "place"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0016"]
-core_versions = { woh-claim-0016 = "0.1.0" }
+core_versions = { woh-claim-0016 = "0.2.0" }
 editorial_pass = "2026-12"
 timeline = ["aquarius"]
 image = "https://assets.wheelofheaven.world/images/wiki/third-temple-embassy-v1.webp"

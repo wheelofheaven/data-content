@@ -7,7 +7,7 @@ toc = true
 
 [extra]
 core_claim_ids = ["woh-claim-0003"]
-core_versions = { woh-claim-0003 = "0.2.0" }
+core_versions = { woh-claim-0003 = "0.2.1" }
 summary = "A Great Month is one-twelfth of the cycle of the precession of the equinoxes: the time in which the March equinox moves through one sign of the zodiac. It lasts about 2,150 years, or 2,160 in the usual round figure, and is better known as an astrological age, such as the Age of Pisces or the Age of Aquarius. The unit is modern, and its boundaries depend on where the signs are taken to begin."
 tldr = "A Great Month is one-twelfth of the precession cycle, about 2,150 years, or 2,160 in round figures."
 keywords = ["Great Month", "Platonic month", "astrological age", "precession", "Great Year", "Age of Aquarius", "2160 years"]

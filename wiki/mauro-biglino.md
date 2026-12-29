@@ -13,7 +13,7 @@ editorial_pass = "2026-12"
 entry_type = "biographical"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0064", "woh-claim-0042"]
-core_versions = { woh-claim-0064 = "0.1.0", woh-claim-0042 = "0.1.0" }
+core_versions = { woh-claim-0064 = "0.2.0", woh-claim-0042 = "0.2.0" }
 summary = "Mauro Biglino (born 1950) is an Italian writer who translated seventeen books of the Old Testament for the interlinear Hebrew Bible of the Catholic publisher San Paolo. In his books on the Bible, from 2010 on, he argues that the Bible does not speak of God, and that its Elohim were a group of flesh-and-blood individuals with flying machines. The scholars and church writers who have answered him reject the reading on grounds of grammar, comparative Semitic evidence and method."
 see_also = [
     { title = "Biglino Method", path = "/wiki/biglino-method/", description = "His rule of reading the Bible as if its authors meant literally what they wrote." },

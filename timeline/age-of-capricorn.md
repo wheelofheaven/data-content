@@ -18,7 +18,7 @@ see_also = [
     { title = "The Man Who Bet the Bible on the Moon", path = "/articles/the-man-who-bet-the-bible-on-the-moon/" },
 ]
 core_claim_ids = ["woh-claim-0003", "woh-claim-0059"]
-core_versions = { woh-claim-0003 = "0.2.0", woh-claim-0059 = "0.1.0" }
+core_versions = { woh-claim-0003 = "0.2.1", woh-claim-0059 = "0.1.0" }
 symbol = "♑"
 color = "mauve"
 claim_type = "inferred"

@@ -13,7 +13,7 @@ editorial_pass = "2026-12"
 entry_type = "symbol"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0044"]
-core_versions = { woh-claim-0044 = "0.1.0" }
+core_versions = { woh-claim-0044 = "0.2.0" }
 alternative_names = ["Mithraic bull-slaying", "Mithras Tauroctonos", "Bull-wounding scene"]
 summary = "The tauroctony is the scene of the god Mithras stabbing a bull, set up in the sanctuaries of his cult across the Roman Empire from about 100 CE to the 4th century. A dog, a snake, a scorpion and a raven attend, and two torchbearers stand at the sides. No ancient text explains it. Scholars have read it as an Iranian creation myth, as a map of the stars and as a protective image."
 see_also = [

@@ -11,7 +11,7 @@ category = "Ufology"
 entry_type = "concept"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0057"]
-core_versions = { woh-claim-0057 = "0.1.0" }
+core_versions = { woh-claim-0057 = "0.2.0" }
 editorial_pass = "2026-12"
 summary = "Crop circles are patterns made by flattening standing crops, usually wheat or barley. They became famous in southern England in the 1980s, and in 1991 two men, Doug Bower and Dave Chorley, showed how they had been making them since 1978. Scientists regard them as human work, and they are now also a form of land art; a minority of researchers and several religious groups look for other makers."
 alternative_names = ["Crop formations", "Corn circles", "Kornkreise (German)", "Agroglyphes (French)"]

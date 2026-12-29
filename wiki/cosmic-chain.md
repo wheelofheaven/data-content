@@ -11,7 +11,7 @@ category = "Cosmology & Framework"
 entry_type = "concept"
 claim_type = "framework"
 core_claim_ids = ["woh-claim-0030"]
-core_versions = { woh-claim-0030 = "0.1.0" }
+core_versions = { woh-claim-0030 = "0.1.1" }
 editorial_pass = "2026-12"
 timeline = ["aries", "pisces", "aquarius"]
 summary = "The Cosmic Chain is Wheel of Heaven's name for a teaching of the Raëlian books. The people who created life on Earth had themselves been created by others, and human beings will one day create life elsewhere. The page gives the passages, the old objection that such a series explains nothing, and related ideas in philosophy, religion and science."

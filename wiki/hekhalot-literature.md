@@ -12,7 +12,7 @@ editorial_pass = "2026-12"
 entry_type = "text"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0021"]
-core_versions = { woh-claim-0021 = "0.1.0" }
+core_versions = { woh-claim-0021 = "0.2.0" }
 summary = "The Hekhalot literature is a group of Hebrew and Aramaic texts about the passage of a visionary through seven heavenly palaces to the throne of God. It took shape in Palestine and Babylonia between about the 3rd and the 9th century CE and survives mainly in medieval manuscripts. Scholars debate its age and whether it records a mystical practice."
 alternative_names = ["Heikhalot literature", "Merkavah literature", "Merkabah mysticism"]
 see_also = [

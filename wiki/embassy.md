@@ -10,7 +10,7 @@ category = "Cosmology & Framework"
 entry_type = "concept"
 claim_type = "framework"
 core_claim_ids = ["woh-claim-0016", "woh-claim-0015"]
-core_versions = { woh-claim-0016 = "0.1.0", woh-claim-0015 = "0.1.0" }
+core_versions = { woh-claim-0016 = "0.2.0", woh-claim-0015 = "0.1.0" }
 editorial_pass = "2026-12"
 timeline = ["aquarius"]
 summary = "In the Raëlian books, the embassy is a residence that the Elohim ask humanity to build on neutral ground, so that they can arrive openly and meet the governments of the Earth. The request is made in The Book Which Tells the Truth (1974), and a second message (1975) asks Israel for land near Jerusalem. The International Raëlian Movement has sought a site since 1991, first in Israel and then elsewhere, and no state is known to have granted one."

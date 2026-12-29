@@ -11,7 +11,7 @@ category = "Events & Narratives"
 entry_type = "event/period"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0017"]
-core_versions = { woh-claim-0017 = "0.1.0" }
+core_versions = { woh-claim-0017 = "0.2.0" }
 editorial_pass = "2026-12"
 timeline = ["gemini"]
 summary = "Babel is the city of Genesis 11:1–9, where a humankind of one language builds a city and a tower until God confuses its speech and scatters it over the earth. The name is the Hebrew name of Babylon, and most scholars connect the tower with the ziggurat Etemenanki. The story has been read as a lesson about pride, a criticism of empire and an account of how the world's languages and cultures began."

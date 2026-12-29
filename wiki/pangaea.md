@@ -19,7 +19,7 @@ editorial_pass = "2026-12"
 entry_type = "place"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0071"]
-core_versions = { woh-claim-0071 = "0.3.1" }
+core_versions = { woh-claim-0071 = "0.4.0" }
 alternative_names = ["Pangea", "Pangäa (German)"]
 timeline = ["sagittarius", "gemini"]
 

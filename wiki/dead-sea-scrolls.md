@@ -12,7 +12,7 @@ category = "Texts & Sources"
 entry_type = "text"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0026"]
-core_versions = { woh-claim-0026 = "0.1.0" }
+core_versions = { woh-claim-0026 = "0.2.0" }
 editorial_pass = "2026-12"
 summary = "The Dead Sea Scrolls are the remains of some 900 to 1,000 Jewish manuscripts found between 1946/47 and 1956 in caves near Qumran, copied between about 250 BCE and 70 CE. About a quarter are copies of biblical books, the oldest known; others include Enoch, Jubilees and the rules, hymns and commentaries of a strict Jewish movement usually identified with the Essenes."
 alternative_names = ["Qumran scrolls", "Qumran manuscripts", "DSS"]

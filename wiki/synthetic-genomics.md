@@ -11,7 +11,7 @@ editorial_pass = "2026-12"
 entry_type = "discipline"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0065", "woh-claim-0074"]
-core_versions = { woh-claim-0065 = "0.1.0", woh-claim-0074 = "0.1.1" }
+core_versions = { woh-claim-0065 = "0.1.0", woh-claim-0074 = "0.2.0" }
 timeline = ["aquarius"]
 summary = "Synthetic genomics is the design and chemical synthesis of whole genomes. Virus genomes were made in 2002 and 2003, a bacterial cell was run by a synthesized genome in 2010, and bacteria with a shortened genetic code followed. As of December 2026 every chromosome of baker's yeast exists in synthetic form, though not yet together in one cell, and a human genome is expected to take decades."
 alternative_names = ["Genome synthesis", "Genome writing", "Whole-genome synthesis"]

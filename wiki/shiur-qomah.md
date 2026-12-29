@@ -12,7 +12,7 @@ editorial_pass = "2026-12"
 entry_type = "text"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0021"]
-core_versions = { woh-claim-0021 = "0.1.0" }
+core_versions = { woh-claim-0021 = "0.2.0" }
 summary = "The Shi'ur Qomah (“measure of the body”) is an early Jewish mystical text in which the angel Metatron reveals the size and the secret names of the limbs of God. Its date is disputed between the 2nd and the 8th century CE. Karaites and Maimonides condemned it, while other Jewish thinkers and the Kabbalists read it as symbol or allegory."
 alternative_names = ["Shiʿur Qomah", "Shiur Komah", "Sefer Haqqomah", "Measure of the Divine Body"]
 see_also = [

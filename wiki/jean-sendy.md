@@ -13,7 +13,7 @@ entry_type = "biographical"
 claim_type = "direct"
 keywords = ["Jean Sendy", "Dimitri Abelson", "La lune, clé de la Bible", "L'Ère du Verseau", "Those Gods Who Made Heaven and Earth", "ancient astronauts", "Elohim plural", "Hebrew Bible"]
 core_claim_ids = ["woh-claim-0064", "woh-claim-0072"]
-core_versions = { woh-claim-0064 = "0.1.0", woh-claim-0072 = "0.2.0" }
+core_versions = { woh-claim-0064 = "0.2.0", woh-claim-0072 = "0.2.0" }
 alternative_names = ["Dimitri Abelson (birth name)"]
 timeline = ["aquarius"]
 summary = "Jean Sendy (1910–1978) was a Russian-born French translator, journalist and writer. In books published between 1963 and 1975 he read the Elohim of Genesis as human beings from another planet, counted the days of creation by the precession of the equinoxes, and proposed that a find on the Moon would prove or disprove his reading. His books are often compared with the first Raëlian book."

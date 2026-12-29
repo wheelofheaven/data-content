@@ -10,7 +10,7 @@ category = "Raëlism"
 entry_type = "concept"
 claim_type = "framework"
 core_claim_ids = ["woh-claim-0033", "woh-claim-0055"]
-core_versions = { woh-claim-0033 = "0.1.0", woh-claim-0055 = "0.1.0" }
+core_versions = { woh-claim-0033 = "0.2.0", woh-claim-0055 = "0.2.0" }
 editorial_pass = "2026-12"
 timeline = ["aquarius"]
 summary = "Paradism is the name that Raël, founder of the Raëlian Movement, has used since 2009 for a society in which machines do all the work, goods are free and money no longer exists. The idea goes back to his books of 1974 and 1975, which describe such a life on the planet of the Elohim. The Raëlian Movement campaigns for it, and critics question its economics and its biological robots."

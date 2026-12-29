@@ -19,7 +19,7 @@ see_also = [
     { title = "Unsealed in Year One", path = "/articles/unsealed-in-year-one/" },
 ]
 core_claim_ids = ["woh-claim-0003"]
-core_versions = { woh-claim-0003 = "0.2.0" }
+core_versions = { woh-claim-0003 = "0.2.1" }
 symbol = "♓"
 color = "turquoise"
 claim_type = "inferred"

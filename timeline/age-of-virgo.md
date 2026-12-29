@@ -14,7 +14,7 @@ see_also = [
     { title = "The Filing Cabinet of the Gods", path = "/articles/the-filing-cabinet-of-the-gods/" },
 ]
 core_claim_ids = ["woh-claim-0003"]
-core_versions = { woh-claim-0003 = "0.2.0" }
+core_versions = { woh-claim-0003 = "0.2.1" }
 symbol = "♍"
 color = "brown"
 claim_type = "inferred"

@@ -13,7 +13,7 @@ category = "Elohim"
 entry_type = "civilization"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0001", "woh-claim-0009", "woh-claim-0030"]
-core_versions = { woh-claim-0001 = "1.0.0", woh-claim-0009 = "0.1.1", woh-claim-0030 = "0.1.0" }
+core_versions = { woh-claim-0001 = "1.0.0", woh-claim-0009 = "0.1.1", woh-claim-0030 = "0.1.1" }
 editorial_pass = "2026-12"
 summary = "Elohim is the most common word for a god in the Hebrew Bible, where it occurs about 2,600 times. It is plural in form, yet as a name of the God of Israel it normally takes singular verbs, and it is also used of other gods, of the members of the divine council and once of a dead man's spirit. Its root is unknown, and its plural form is usually explained as a plural of majesty or abstraction with parallels in Canaanite letters of the fourteenth century BCE."
 alternative_names = ["ʾĕlōhîm", "ha-Elohim", "Eloah (singular)"]

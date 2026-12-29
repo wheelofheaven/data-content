@@ -9,7 +9,7 @@ event_date = 2026-10-23
 event_type = "announcement"
 claim_type = "inferred"
 core_claim_ids = ["woh-claim-0057"]
-core_versions = { woh-claim-0057 = "0.1.0" }
+core_versions = { woh-claim-0057 = "0.2.0" }
 editorial_pass = "2026-05"
 summary = "Five weeks after Release 06, the U.S. Department of War posted Release 07 at war.gov/UFO: 28 documents and nothing else — no video, no audio, no images — the smallest tranche so far and the first made entirely of paper. Twenty-five files come from the Department itself, one from the FBI, one from the Executive Office of the President, and one carries a new \"U.S. Government\" prefix. The lead file is recent: an All-domain Anomaly Resolution Office debrief of federal agents who watched a matte-black triangle rise silently over a ridge at a sensitive site in the western United States in June 2026, hover, and dive into a canyon — published four months after the event, with an FBI interview record that disagrees with it on duration, size, and heat. Behind it sits the operating record of the contractor that ran the Defense Intelligence Agency's AAWSAP program in 2008–2010: its plans to acquire recovered hardware and biological samples, an underground vault designed to hold them, a deployment to Brazil, a data warehouse of 234,364 sighting reports, and its investigation of a Utah ranch whose \"Skinwalker\" hair samples came back as the witness's own dog. A 1962–1964 White House file shows the government drafting procedures for objects that fall from space, with NASA as the public face and the Department of Defense as the analyst. The corpus registers Release 07 as context for reading the canon, not as a sign of the return."
 filed_under = "The Context of the Present"

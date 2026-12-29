@@ -15,7 +15,7 @@ see_also = [
     { title = "The Flood Was a Reset, Not a Punishment", path = "/articles/the-flood-was-a-reset-not-a-punishment/" },
 ]
 core_claim_ids = ["woh-claim-0003", "woh-claim-0076"]
-core_versions = { woh-claim-0003 = "0.2.0", woh-claim-0076 = "0.1.2" }
+core_versions = { woh-claim-0003 = "0.2.1", woh-claim-0076 = "0.2.0" }
 symbol = "♋"
 color = "teal"
 claim_type = "inferred"

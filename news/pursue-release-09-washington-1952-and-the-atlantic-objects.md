@@ -9,7 +9,7 @@ event_date = 2026-12-11
 event_type = "announcement"
 claim_type = "inferred"
 core_claim_ids = ["woh-claim-0057"]
-core_versions = { woh-claim-0057 = "0.1.0" }
+core_versions = { woh-claim-0057 = "0.2.0" }
 editorial_pass = "2026-05"
 summary = "Three weeks after Release 08, the U.S. Department of War posted Release 09 at war.gov/UFO: 81 files — 78 documents and three audio recordings — from the Department of War (67), the Federal Aviation Administration (12), and the National Archives and Records Administration (2), the last two contributing for the first time. Most of the tranche is the U.S. Air Force's own record of the summer of 1952, when radar targets and lights over Washington drew fighter interceptors, a call from the White House, and an Air Force press conference whose transcript and audio are released complete. In it, the Air Force's Director of Intelligence, Major General John A. Samford, spoke of \"credible observers of relatively incredible things\" and said reports of this kind \"go back to biblical times.\" The rest runs from 2013 to 2026: Navy hazard reports of small objects in a training area off Virginia, FAA reports of \"basketball sized\" objects near Mach 1 in the same airspace, two informal emails from the George W. Bush presidential records, and an AARO memorandum on a silent, smoke-like object seen at a sensitive site this year. The corpus registers Release 09 as context for reading the canon, not as a sign of the return."
 filed_under = "The Context of the Present"

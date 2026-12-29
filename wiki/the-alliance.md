@@ -10,7 +10,7 @@ category = "Cosmology & Framework"
 entry_type = "concept"
 claim_type = "speculative"
 core_claim_ids = ["woh-claim-0045"]
-core_versions = { woh-claim-0045 = "0.1.0" }
+core_versions = { woh-claim-0045 = "0.2.0" }
 editorial_pass = "2026-12"
 timeline = ["gemini", "taurus", "aries", "pisces", "aquarius"]
 summary = "The Alliance is a term used by Wheel of Heaven for the bond between the Elohim, the creators of humanity in the Raëlian books, and the human beings they made. It takes its name from the French word for the biblical covenant and starts from the promise made to Noah after the Flood. The article gives the passages behind it, the covenants of the Bible, their comparison with ancient treaties, and the earlier use of the word by Jean Sendy."

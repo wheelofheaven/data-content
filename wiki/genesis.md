@@ -13,7 +13,7 @@ category = "Texts & Sources"
 entry_type = "text"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0039", "woh-claim-0059", "woh-claim-0076"]
-core_versions = { woh-claim-0039 = "0.1.0", woh-claim-0059 = "0.1.0", woh-claim-0076 = "0.1.2" }
+core_versions = { woh-claim-0039 = "0.1.0", woh-claim-0059 = "0.1.0", woh-claim-0076 = "0.2.0" }
 editorial_pass = "2026-12"
 summary = "Genesis is the first book of the Hebrew Bible and of the Christian Old Testament. Its fifty chapters tell of the creation of the world, the garden of Eden, the Flood and the tower of Babel, and then of Abraham, Isaac, Jacob and Joseph, the ancestors of Israel. Scholars regard it as a work that grew from Priestly and other, mostly older writings and was joined into one book after the Babylonian exile of the sixth century BCE."
 alternative_names = ["Bereshit", "Book of Genesis", "First Book of Moses"]

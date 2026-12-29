@@ -11,7 +11,7 @@ editorial_pass = "2026-12"
 entry_type = "concept"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0001", "woh-claim-0065", "woh-claim-0074"]
-core_versions = { woh-claim-0001 = "1.0.0", woh-claim-0065 = "0.1.0", woh-claim-0074 = "0.1.1" }
+core_versions = { woh-claim-0001 = "1.0.0", woh-claim-0065 = "0.1.0", woh-claim-0074 = "0.2.0" }
 summary = "Life engineering is this site's umbrella term for the design and alteration of living things, from molecules and genes to ecosystems and planets. The nearest established terms are bioengineering, engineering biology, ecological engineering and geoengineering. The Raëlian books describe the making of life on Earth as work of this kind."
 see_also = [
     { title = "Genetic Engineering", path = "/wiki/genetic-engineering/", description = "The direct alteration of an organism's DNA, its history and its uses." },

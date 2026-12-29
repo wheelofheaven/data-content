@@ -12,7 +12,7 @@ category = "Symbolism & Motifs"
 entry_type = "concept"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0043"]
-core_versions = { woh-claim-0043 = "0.1.0" }
+core_versions = { woh-claim-0043 = "0.1.1" }
 editorial_pass = "2026-12"
 timeline = ["pisces", "aquarius"]
 summary = "The Star of David is a six-pointed star of two interlocked triangles, the best-known symbol of Judaism and the central figure on the flag of Israel. The figure is ancient and was used by many peoples, and among Jews it served as ornament and protective sign before the community of Prague put it on a flag in 1354. It became the general symbol of Judaism in the nineteenth century, and Nazi Germany forced Jews to wear it as a badge."

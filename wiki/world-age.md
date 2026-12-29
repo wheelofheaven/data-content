@@ -11,7 +11,7 @@ category = "Cosmic Chronology"
 entry_type = "concept"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0003"]
-core_versions = { woh-claim-0003 = "0.2.0" }
+core_versions = { woh-claim-0003 = "0.2.1" }
 editorial_pass = "2026-12"
 summary = "A world age is one of a series of long periods into which a tradition divides the past, and often the future, of the world. The best-known schemes are Hesiod's five races, the Indian yugas and kalpas, the Zoroastrian twelve thousand years, the ages of Jewish and Christian writers and the five suns of the Aztecs. Ages measured by the precession of the equinoxes, such as the Age of Aquarius, are a modern idea that goes back to the late eighteenth century."
 alternative_names = ["Age of the world", "Cosmic age", "Precessional age", "Zodiacal age"]

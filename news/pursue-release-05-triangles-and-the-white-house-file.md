@@ -9,7 +9,7 @@ event_date = 2026-08-07
 event_type = "announcement"
 claim_type = "inferred"
 core_claim_ids = ["woh-claim-0057"]
-core_versions = { woh-claim-0057 = "0.1.0" }
+core_versions = { woh-claim-0057 = "0.2.0" }
 editorial_pass = "2026-05"
 summary = "Four weeks after Release 04, the U.S. Department of War posted Release 05 at war.gov/UFO: 41 files — documents, images, and videos, by press tally — from the Pentagon, FBI, and CIA, joined for the first time by the State Department and the Executive Office of the President. The headline cases: a 2024 FBI interview in which a former military pilot recalls an equilateral triangle, silent and an estimated 500 feet across, blacking out the stars over Bagram, Afghanistan in 2002; a 2021 Gulf of Oman gunship encounter with some 25 “cold orbs” that appeared to react to the aircraft firing its main cannon; and a November 1963 file cluster in which a sensational Brazilian radio report of a crashed sphere with a dead crewman travels from a CIA monitoring transcript through a White House space-council inquiry to a State Department verdict: fabricated. The corpus registers Release 05 as context for reading the canon, not as a sign of the return — and registers the Bahia file, which dissolves under its own documents, at full documentary strength."
 filed_under = "The Context of the Present"
