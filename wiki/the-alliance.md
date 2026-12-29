@@ -174,3 +174,8 @@ With their pardon in the Age of Taurus the bond had “a world behind it”.
 The timeline takes the covenants with Abraham and at Sinai as renewals with one people, and the new covenant of the Gospels as its opening to all others.
 It names as members the exiles, the people they saved, and in the end the majority of the {% <wiki slug="council-of-the-eternals"> %}Council of the Eternals{% </wiki> %}, who believe that humankind will never seek to destroy its makers ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={64}> %}5:64{% </libref> %}).
 On the other side stands {% <wiki slug="satan"> %}Satan{% </wiki> %}, for whom the human creation is a danger.
+
+The message of 1997 says that “the new Alliance” with Israel “is coming to an end”, and that Israel has “very little time to understand their mistake before being dispersed once again”.{{ <cite id="intelligent-design-message-from-the-designers" text="[22]" title="Intelligent Design, p. 359" /> }}
+Wheel of Heaven reads this as the timeline reads the warning of 1975: an appeal with its consequence named, in the manner of Jeremiah, for whom a threat against a nation is lifted when the nation changes course ({% <libref book="jeremiah" chapter={18} verse={7}> %}Jeremiah 18:7–8{% </libref> %}).
+It concerns the request for an {% <wiki slug="embassy"> %}embassy{% </wiki> %}, which the same message opens to all nations, and leaves the bond with humankind as a whole untouched.
+No harm that comes to Israel or to Jews is explained by these words, and nobody should use them to excuse it.

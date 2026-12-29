@@ -29,7 +29,7 @@ references = [
     { id = "the-book-which-tells-the-truth", locator = "3:36; 3:102; 3:199; 5:66; 6:19–25; 7:21; 7:83", note = "First published in French in 1974. Quoted from the English text in the Wheel of Heaven library; 7:83 is from Raël's own closing words." },
     { id = "extraterrestrials-took-me-to-their-planet", locator = "2:23; 2:104; 2:120; 2:122–128; 3:69", note = "First published in French in 1975. The speeches of chapter 2 and chapter 3, The Keys, are presented as dictation." },
     { id = "lets-welcome-the-extraterrestrials", locator = "1:23; 1:87", note = "First published in French in 1979. Raël's own answers to questions." },
-    { id = "intelligent-design-message-from-the-designers", locator = "pp. 358–360 (text dated December 13, 1997); pp. 367–369 (Author's Postscript)", note = "Read directly in the English edition of 2005. The text of 1997 is printed there as a message of the Elohim; the postscript is Raël's own." },
+    { id = "intelligent-design-message-from-the-designers", locator = "pp. 358–361 (text dated December 13, 1997); pp. 367–369 (Author's Postscript)", note = "Read directly in the English edition of 2005. The text of 1997 is printed there as a message of the Elohim; the postscript is Raël's own." },
     { title = "Raëlians, in Encyclopedia of Religion, 2nd edition", author = "Susan J. Palmer", date = "2005", url = "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/raelians", note = "Read in the online reprint at Encyclopedia.com. Has a section on the embassy." },
     { title = "International Raelian Movement, World Religions and Spirituality Project", author = "Susan J. Palmer", date = "2012", url = "https://wrldrels.org/2016/10/08/international-raelian-movement/", note = "Read directly." },
     { title = "Raelian UFO Peace Park and UFOland, World Religions and Spirituality Project", author = "David G. Bromley", date = "2018", url = "https://wrldrels.org/2018/01/19/raelian-ufo-peace-park-and-ufoland/", note = "Read directly." },
@@ -67,7 +67,7 @@ The request is made in the first book of {% <wiki slug="rael"> %}Raël{% </wiki>
 The second, *Extraterrestrials Took Me to Their Planet* (1975), asks the State of Israel for land near Jerusalem.{{ <cite id="the-book-which-tells-the-truth" text="[1]" title="The Book Which Tells the Truth 6:19–25" /> }}{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet 2:122" /> }}
 
 Building the embassy is one of the two declared aims of the International Raëlian Movement, the organization of {% <wiki slug="raelism"> %}Raëlism{% </wiki> %}, and it has not been built.{{ <cite id="5" text="[5]" title="Palmer, Raëlians" /> }}
-By the Movement's account Israel was asked repeatedly from 1991 and did not agree, and a message dated 1997 opened the request to every country.{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, pp. 358–360, 367–369" /> }}
+By the Movement's account Israel was asked repeatedly from 1991 and did not agree, and a message dated 1997 opened the request to every country.{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, pp. 358–361, 367–369" /> }}
 The Movement now campaigns for an “Embassy for Extraterrestrials” under a proposed protocol to the Vienna Convention on Diplomatic Relations, and no state is known to have accepted.{{ <cite id="8" text="[8]" title="Flaherty, International Raëlian Movement" /> }}{{ <cite id="13" text="[13]" title="An Embassy to Welcome an Extraterrestrial Civilization to Earth" /> }}
 
 Scholars of new religious movements treat the embassy as the practical goal of a millenarian hope, the movement's expected {% <wiki slug="great-return"> %}return of the Elohim{% </wiki> %}.{{ <cite id="5" text="[5]" title="Palmer, Raëlians" /> }}{{ <cite id="8" text="[8]" title="Flaherty, International Raëlian Movement" /> }}
@@ -166,7 +166,7 @@ For its Western branches the Movement replaced the swastika with a spiral, in 19
 A text dated December 13, 1997, twenty-four years to the day after the {% <wiki slug="puy-de-lassolas-encounter"> %}encounter{% </wiki> %} that the first book describes, and printed in the edition of 2005 as a “Message of the Elohim”, changed the terms.
 It is not part of the three books.
 It says that the authorities of Israel “have refused several times”, calls the preference for Jerusalem “merely sentimental”, and tells the Movement to ask “all nations on Earth”.
-It relaxes one measure: “the radius of one kilometer can be composed of water as well as firm land, with the condition that navigation be prohibited.”{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, pp. 358–360" /> }}{{ <cite id="5" text="[5]" title="Palmer, Raëlians" /> }}
+It relaxes one measure: “the radius of one kilometer can be composed of water as well as firm land, with the condition that navigation be prohibited.”{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, pp. 358–361" /> }}{{ <cite id="5" text="[5]" title="Palmer, Raëlians" /> }}
 Flaherty reports later “negotiations with other nations, including Canada and Russia”.{{ <cite id="8" text="[8]" title="Flaherty, International Raëlian Movement" /> }}
 
 ### Embassy for Extraterrestrials campaign
@@ -214,7 +214,7 @@ On the date, the books give conditions and no year, Palmer writes that Raëlians
 
 The address to Israel has drawn objection.
 Palmer summarizes the Raëlian position at the time of the letters of 1991: “the sole purpose of Israel is to recognize the messiah (Raël) and build an embassy (the third temple)”.{{ <cite id="5" text="[5]" title="Palmer, Raëlians" /> }}
-The text of 1997 goes further: “The real Jews on Earth are no longer the people of Israel but those who recognize us as their creators”.{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, p. 359" /> }}
+The text of 1997 goes further: “The real Jews on Earth are no longer the people of Israel but those who recognize us as their creators and wish to see us return”.{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, p. 359" /> }}
 In both statements the standing of Israel depends on its recognition of Raël and of the Elohim.
 Amelia Thomas, reporting from Tel Aviv for the *Middle East Times*, heard “Orwellian overtones” in the accompanying teaching that Jews stand closer to the Elohim than other people.{{ <cite id="11" text="[11]" title="Thomas, Raelians want to establish ET embassy in Jerusalem" /> }}
 
@@ -225,7 +225,7 @@ Raël's own statement is that “finance is not the chief obstacle to the comple
 ## In Wheel of Heaven
 
 *The Book Which Tells the Truth* asks for a residence on ground recognized as neutral ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={21}> %}6:21–22{% </libref> %}), and the message of 1975 asks Israel for a site near Jerusalem ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={122}> %}*Extraterrestrials* 2:122{% </libref> %}).
-The message of 1997 opens the request to every nation.{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, pp. 358–360" /> }}
+The message of 1997 opens the request to every nation.{{ <cite id="intelligent-design-message-from-the-designers" text="[4]" title="Intelligent Design, pp. 358–361" /> }}
 {% <claim type="framework" id="woh-claim-0015"> %}The Messages make the open arrival depend on conditions, among them that humanity want it, that its warlike forces no longer threaten and that the embassy stand, and they give no date{% </claim> %} ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={25}> %}6:25{% </libref> %}).
 Wheel of Heaven gives none either, and takes no government's answer as the last word on the request.
 

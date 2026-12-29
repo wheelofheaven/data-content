@@ -49,12 +49,14 @@ translation.
 
 ## How the readings are made
 
-The canon decides which words change. Only the dictated Messages count:
-*The Book Which Tells the Truth*, the paragraphs Yahweh speaks in the
-second chapter of *Extra-Terrestrials Took Me to Their Planet*, and that
-book's third chapter, "The Keys". Raël's own
-commentary in his later books is cited as his opinion and never decodes a
-word by itself.
+The canon decides which words change, and only the dictated Messages count.
+For these eleven chapters the readings rest on two of them:
+*The Book Which Tells the Truth* and the paragraphs Yahweh speaks in the
+second chapter of *Extra-Terrestrials Took Me to Their Planet*.
+"The Keys", the words of the Elohim in the third book and the messages of
+1978 and 1997 are Messages too, but the glossary takes no entry from them.
+Raël's own commentary is cited as his opinion and never decodes a word by
+itself.
 
 The swaps in the Reading come from a decoding glossary that was signed off
 before any Reading was written. Each entry cites the paragraph of the

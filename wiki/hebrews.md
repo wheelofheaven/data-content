@@ -293,10 +293,10 @@ The Message of 1975 says the Jews descend from “the sons of Elohim and the dau
 Raël adds the “perhaps”, answering a reader: the success may explain the unions ({% <libref book="lets-welcome-the-extraterrestrials" chapter={1} verse={18}> %}*Let's Welcome the Extraterrestrials* 1:17–18{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[38]" title="Let's Welcome the Extraterrestrials 1:17–18" /> }}
 
 Wheel of Heaven's timeline reads the first as the makers' verdict on their own work, which ranks no people now living.
-It reads the second as a statement about descent and a task, a message for everyone; it is no claim about genes and places no people above another.
+It reads the second as a statement about descent and “a particular destiny”, does not take it for a claim about genes, and draws no ranking of peoples from it.
 Genesis draws no line from those marriages to Israel, and Deuteronomy grounds the choice in love and an oath.
 The same paragraph of the 1975 Message explains the sufferings of the Jews by an “original fault”; the timeline quotes it in full and answers it in the [Age of Cancer](/timeline/age-of-cancer/#vii-the-sons-of-the-elohim).
 For the conditions the Messages set the State of Israel, see {% <wiki slug="embassy"> %}Embassy{% </wiki> %}.
 
-The Message of 1997 gives the title to others: it calls the Raëlians “our new Chosen People”, and says: “The real Jews on Earth are no longer the people of Israel but those who recognize us as their creators”.{{ <cite id="intelligent-design-message-from-the-designers" text="[43]" title="Intelligent Design, p. 359" /> }}
+The Message of 1997 gives the title to others: it calls the Raëlians “our new Chosen People”, and says: “The real Jews on Earth are no longer the people of Israel but those who recognize us as their creators and wish to see us return”.{{ <cite id="intelligent-design-message-from-the-designers" text="[43]" title="Intelligent Design, p. 359" /> }}
 Wheel of Heaven reads this as a statement about a task that has changed hands. Who is a Jew is for Jews to say.
