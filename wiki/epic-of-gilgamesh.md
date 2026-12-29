@@ -11,7 +11,7 @@ category = "Texts & Sources"
 entry_type = "text"
 claim_type = "framework"
 core_claim_ids = ["woh-claim-0010"]
-core_versions = { woh-claim-0010 = "0.2.0" }
+core_versions = { woh-claim-0010 = "0.3.0" }
 editorial_pass = "2026-12"
 summary = "The Epic of Gilgamesh is a poem from ancient Mesopotamia, known in several versions between about 1800 and 100 BCE. Gilgamesh, king of Uruk, wins a friend, Enkidu, and loses him. In fear of death he travels to the end of the world to learn the secret of eternal life from Uta-napishti, the survivor of the Flood, and comes home without it. Its eleventh tablet holds the flood story closest to the one in Genesis, and its discovery in 1872 changed the study of the Bible."
 tldr = "The great Babylonian poem of friendship, death and the search for eternal life, with the flood story closest to Genesis."

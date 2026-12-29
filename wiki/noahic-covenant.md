@@ -11,7 +11,7 @@ category = "Events & Narratives"
 entry_type = "event"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0010", "woh-claim-0045"]
-core_versions = { woh-claim-0010 = "0.2.0", woh-claim-0045 = "0.2.0" }
+core_versions = { woh-claim-0010 = "0.3.0", woh-claim-0045 = "0.2.0" }
 editorial_pass = "2026-12"
 timeline = ["gemini"]
 summary = "The Noahic Covenant is the agreement that God makes in Genesis 9 with Noah, his descendants and every living creature after the Flood. It promises that no flood will destroy the Earth again and has the bow in the cloud as its sign; the same passage allows meat and forbids eating blood and killing people. Jewish tradition connects with it seven laws for all humankind."

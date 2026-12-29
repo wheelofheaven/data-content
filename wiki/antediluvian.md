@@ -16,7 +16,7 @@ timeline = ["leo", "cancer"]
 editorial_pass = "2026-12"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0019"]
-core_versions = { woh-claim-0019 = "0.2.0" }
+core_versions = { woh-claim-0019 = "0.2.1" }
 alternative_names = ["Pre-diluvian", "Pre-Flood period", "The time before the Flood"]
 see_also = [
     { title = "Great Flood", path = "/wiki/great-flood/", description = "The deluge that ends the period in Genesis and in Mesopotamian texts." },

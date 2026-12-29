@@ -12,7 +12,7 @@ editorial_pass = "2026-12"
 entry_type = "biographical"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0038", "woh-claim-0077"]
-core_versions = { woh-claim-0038 = "0.1.1", woh-claim-0077 = "0.1.0" }
+core_versions = { woh-claim-0038 = "0.1.2", woh-claim-0077 = "0.2.0" }
 summary = "Muhammad (c. 570–632 CE) was the Arab religious leader whose preaching gave rise to Islam. Muslims believe that God revealed the Qur'an to him and that he was the last of the prophets. Historians agree that he existed and led a movement, and debate how much of the traditional biography is reliable."
 timeline = ["pisces"]
 alternative_names = ["Muḥammad ibn ʿAbd Allāh", "Mohammed", "Mahomet", "Aḥmad"]

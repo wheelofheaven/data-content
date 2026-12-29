@@ -9,7 +9,7 @@ toc = true
 editorial_pass = "2026-12"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0038"]
-core_versions = { woh-claim-0038 = "0.1.1" }
+core_versions = { woh-claim-0038 = "0.1.2" }
 category = "Places & Locations"
 entry_type = "place"
 summary = "Mecca is a city in western Saudi Arabia and the holiest city of Islam. Muslims pray toward the Kaaba in its great mosque and make the pilgrimage to it. By Muslim tradition Muhammad was born there about 570 CE and took the city for Islam in 630."

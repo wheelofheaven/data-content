@@ -12,7 +12,7 @@ category = "Texts & Sources"
 entry_type = "text"
 claim_type = "framework"
 core_claim_ids = ["woh-claim-0010", "woh-claim-0034"]
-core_versions = { woh-claim-0010 = "0.2.0", woh-claim-0034 = "0.1.0" }
+core_versions = { woh-claim-0010 = "0.3.0", woh-claim-0034 = "0.1.0" }
 editorial_pass = "2026-12"
 summary = "Atra-ḫasīs is a Babylonian poem in three tablets, known from copies of the seventeenth century BCE. It joins the creation of humankind and the Flood in one story. The lesser gods refuse to go on working, so humans are made from clay and the flesh and blood of a slain god to take over the labour. Their noise disturbs the god Enlil, who tries to destroy them, at last by a flood. The god Enki saves one man, Atra-ḫasīs. The flood story in the Epic of Gilgamesh was taken from this poem."
 tldr = "The Babylonian poem that tells the making of humankind and the Flood as one story, and the source of the flood in Gilgamesh."

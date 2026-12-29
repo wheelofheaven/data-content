@@ -16,7 +16,7 @@ editorial_pass = "2026-12"
 entry_type = "event"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0010", "woh-claim-0071"]
-core_versions = { woh-claim-0010 = "0.2.0", woh-claim-0071 = "0.4.0" }
+core_versions = { woh-claim-0010 = "0.3.0", woh-claim-0071 = "0.4.0" }
 alternative_names = ["The Flood", "The Deluge", "Noah's Flood", "Genesis flood", "mabbul"]
 timeline = ["gemini"]
 

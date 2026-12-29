@@ -12,7 +12,7 @@ category = "Texts & Sources"
 entry_type = "text"
 claim_type = "framework"
 core_claim_ids = ["woh-claim-0010"]
-core_versions = { woh-claim-0010 = "0.2.0" }
+core_versions = { woh-claim-0010 = "0.3.0" }
 editorial_pass = "2026-12"
 summary = "The Sumerian Flood Story, also called the Eridu Genesis, is a poem known mainly from one broken tablet from Nippur, written in about the seventeenth century BCE. About a third of it survives. It tells how the gods made the people, how kingship came down from heaven and the first five cities were founded, and how the gods decided to send a flood. King Ziusudra is warned, survives in a great boat and receives eternal life in the land of Dilmun."
 tldr = "The Sumerian account of the first people, the first cities and the Flood, whose hero Ziusudra is given eternal life."

@@ -11,7 +11,7 @@ category = "Events & Narratives"
 entry_type = "event"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0010"]
-core_versions = { woh-claim-0010 = "0.2.0" }
+core_versions = { woh-claim-0010 = "0.3.0" }
 editorial_pass = "2026-12"
 timeline = ["gemini", "cancer"]
 summary = "Noah's Ark is the vessel in which Noah, his family and the animals survive the Flood in Genesis. The text describes a closed, three-level box of wood and pitch, 300 cubits long, and older Mesopotamian flood stories describe round and cube-shaped boats of the same kind. Its landing place was sought on several mountains from antiquity on, and no claimed remains have been confirmed."

@@ -9,7 +9,7 @@ draft = false
 card_summary = "Sumerian, Babylonian, Hebrew, and Enochic flood accounts compared through divine decisions, survival, and the preservation of life."
 claim_type = "inferred"
 core_claim_ids = ["woh-claim-0010"]
-core_versions = { woh-claim-0010 = "0.2.0" }
+core_versions = { woh-claim-0010 = "0.3.0" }
 editorial_pass = "2026-05"
 article_type = "explainer"
 category = "Comparative"

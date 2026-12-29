@@ -16,7 +16,7 @@ category = "Biblical Figures"
 entry_type = "biographical"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0038"]
-core_versions = { woh-claim-0038 = "0.1.1" }
+core_versions = { woh-claim-0038 = "0.1.2" }
 editorial_pass = "2026-12"
 timeline = ["aries"]
 summary = "Moses (Hebrew Mosheh, Arabic Mūsā) is the central human figure of the Torah, who leads the Israelites out of Egypt, receives the law at Mount Sinai and dies within sight of Canaan. No Egyptian text names him, and scholars differ on whether a historical leader stands behind the story. Judaism, Christianity and Islam all count him among the greatest prophets."

@@ -12,7 +12,7 @@ editorial_pass = "2026-12"
 entry_type = "reference list"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0038", "woh-claim-0054", "woh-claim-0077"]
-core_versions = { woh-claim-0038 = "0.1.1", woh-claim-0054 = "0.1.0", woh-claim-0077 = "0.1.0" }
+core_versions = { woh-claim-0038 = "0.1.2", woh-claim-0054 = "0.1.0", woh-claim-0077 = "0.2.0" }
 summary = "Prophets and founders are the people to whom religions trace their revelation, their teaching or their beginning. The list gives their dates and what each tradition says of them, first for the figures named in the books of Raël and then for others whom those books do not name. The dates of the ancient figures are estimates, and some traditions recognize no founder at all."
 alternative_names = ["List of founders of religions", "Prophets and founders of religions"]
 see_also = [

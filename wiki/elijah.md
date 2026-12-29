@@ -17,7 +17,7 @@ editorial_pass = "2026-12"
 entry_type = "biographical"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0038"]
-core_versions = { woh-claim-0038 = "0.1.1" }
+core_versions = { woh-claim-0038 = "0.1.2" }
 timeline = ["aries"]
 summary = "Elijah is a prophet of the northern kingdom of Israel in the 9th century BCE, known from the books of Kings as the opponent of King Ahab and of the worship of Baal. He goes up to the heavens in a whirlwind and is not said to die, and the book of Malachi announces his return. Jewish, Christian and Muslim traditions have given him a long later history."
 alternative_names = ["Eliyyahu, Eliyahu (Hebrew אֵלִיָּהוּ)", "Elias (Greek and Latin)", "Ilyās (Arabic)", "Elijah the Tishbite"]

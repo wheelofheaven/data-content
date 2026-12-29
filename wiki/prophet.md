@@ -13,7 +13,7 @@ editorial_pass = "2026-12"
 entry_type = "concept"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0038"]
-core_versions = { woh-claim-0038 = "0.1.1" }
+core_versions = { woh-claim-0038 = "0.1.2" }
 summary = "A prophet is a person who is believed to receive messages from a god and to pass them on. Prophets are recorded at Mari in the 18th century BCE, in Assyria, Greece and ancient Israel, and they stand at the center of Judaism, Christianity and Islam. Later traditions disagree about whether prophecy has ended."
 alternative_names = ["Navi (Hebrew נָבִיא)", "Prophētēs (Greek προφήτης)", "Nabī (Arabic نبي)", "Prophetess"]
 see_also = [

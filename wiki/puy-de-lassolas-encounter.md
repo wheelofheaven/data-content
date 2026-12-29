@@ -10,7 +10,7 @@ category = "Raëlism"
 entry_type = "event"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0020", "woh-claim-0028", "woh-claim-0035", "woh-claim-0072"]
-core_versions = { woh-claim-0020 = "0.2.0", woh-claim-0028 = "0.1.0", woh-claim-0035 = "0.2.0", woh-claim-0072 = "0.2.0" }
+core_versions = { woh-claim-0020 = "0.2.0", woh-claim-0028 = "0.1.0", woh-claim-0035 = "0.3.0", woh-claim-0072 = "0.2.0" }
 editorial_pass = "2026-12"
 timeline = ["aquarius"]
 summary = "The Puy-de-Lassolas encounter is a series of six meetings that Claude Vorilhon, later known as Raël, reports for 13 to 18 December 1973 in a volcanic crater near Clermont-Ferrand in France. By his account a visitor from another planet dictated to him the text he published in 1974 as The Book Which Tells the Truth, the founding text of Raëlism. The book and the movement are documented; that the meetings took place rests on his word alone."

@@ -12,7 +12,7 @@ editorial_pass = "2026-12"
 entry_type = "biographical"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0077", "woh-claim-0079", "woh-claim-0027", "woh-claim-0038"]
-core_versions = { woh-claim-0077 = "0.1.0", woh-claim-0079 = "0.1.1", woh-claim-0027 = "0.1.0", woh-claim-0038 = "0.1.1" }
+core_versions = { woh-claim-0077 = "0.2.0", woh-claim-0079 = "0.1.1", woh-claim-0027 = "0.1.0", woh-claim-0038 = "0.1.2" }
 summary = "Joseph Smith was the American religious leader who published the Book of Mormon in 1830 and founded the Latter Day Saint movement. He reported visions, dictated new scriptures, taught plural marriage in private and was killed by a mob in 1844. Latter-day Saints honor him as a prophet, critics have called him an impostor, and historians still disagree about how to explain him."
 alternative_names = ["Joseph Smith Jr.", "Joseph the Seer"]
 see_also = [

@@ -15,7 +15,7 @@ category = "Biblical Figures"
 entry_type = "figure"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0010"]
-core_versions = { woh-claim-0010 = "0.2.0" }
+core_versions = { woh-claim-0010 = "0.3.0" }
 editorial_pass = "2026-12"
 timeline = ["cancer", "gemini"]
 summary = "Noah (Hebrew Noach) is the tenth patriarch from Adam in Genesis, the righteous man who builds an ark, survives the Flood with his family, receives a covenant and plants a vineyard. His story has older counterparts in the Mesopotamian flood heroes Ziusudra, Atra-ḫasīs and Uta-napishti. Jewish, Christian and Islamic tradition made him a preacher, a priest, an author of books and a prophet."

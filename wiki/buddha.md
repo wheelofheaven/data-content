@@ -12,7 +12,7 @@ category = "Theology & Traditions"
 entry_type = "biographical"
 claim_type = "direct"
 core_claim_ids = ["woh-claim-0077", "woh-claim-0078", "woh-claim-0038", "woh-claim-0048", "woh-claim-0027"]
-core_versions = { woh-claim-0077 = "0.1.0", woh-claim-0078 = "0.1.1", woh-claim-0038 = "0.1.1", woh-claim-0048 = "0.2.0", woh-claim-0027 = "0.1.0" }
+core_versions = { woh-claim-0077 = "0.2.0", woh-claim-0078 = "0.1.1", woh-claim-0038 = "0.1.2", woh-claim-0048 = "0.2.0", woh-claim-0027 = "0.1.0" }
 editorial_pass = "2026-12"
 timeline = ["aries"]
 summary = "The Buddha, Siddhārtha Gautama, was a wandering teacher of northern India in the fifth century BCE or somewhat earlier and the founder of Buddhism. He taught a path to the end of suffering and of rebirth. His dates are debated, and the accounts of his life were passed on by word of mouth before they were written down."
