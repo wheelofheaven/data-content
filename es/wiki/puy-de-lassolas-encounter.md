@@ -8,9 +8,9 @@ toc = true
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-16"
-source_updated = "2026-12-16"
-translation_stale = false
-translation_sync = 100
+source_updated = "2026-12-29"
+translation_stale = true
+translation_sync = 12
 seo_description = "El encuentro relatado por Raël en el cráter del Puy de Lassolas en diciembre de 1973: las seis mañanas, el dictado del primer Mensaje y cómo se lee."
 summary = "El encuentro del Puy de Lassolas es la serie de seis reuniones matinales, del 13 al 18 de diciembre de 1973, en las que Claude Vorilhon —llamado después Raël— relata que una pequeña nave se posó en el cráter del Puy de Lassolas, un volcán de la Chaîne des Puys cerca de Clermont-Ferrand, y que su ocupante, uno de los Elohim, le dictó el texto publicado en 1974 como *El libro que dice la verdad*. El encuentro es el relato fundacional del canon raeliano. Su fecha, su lugar y su historia editorial están documentados; que las reuniones tuvieran lugar descansa únicamente en el relato de Raël."
 tldr = "Seis mañanas de diciembre de 1973 en un cráter volcánico de Auvernia: las reuniones relatadas de las que procede el primer Mensaje raeliano."

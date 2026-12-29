@@ -8,9 +8,9 @@ toc = true
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-20"
-source_updated = "2026-12-16"
-translation_stale = false
-translation_sync = 100
+source_updated = "2026-12-29"
+translation_stale = true
+translation_sync = 12
 seo_description = "雷尔所报告的 1973 年 12 月 Puy-de-Lassolas 火山口会面：六个早晨、第一部讯息的口授，以及对它的各种解读。"
 summary = "Puy-de-Lassolas 会面是指 1973 年 12 月 13 日至 18 日的一系列六次早晨会面。克洛德·沃里隆——后来称为雷尔——报告说，一架小型飞行器降落在克莱蒙费朗附近普伊山脉（Chaîne des Puys）的 Puy de Lassolas 火山口中，其乘员是耶洛因中的一位，向他口授了 1974 年以《揭示真相之书》为名出版的文本。这次会面是雷尔派正典的奠基性报告。其日期、地点与出版经过均有记载；会面是否发生，则仅以雷尔本人的叙述为依据。"
 tldr = "1973 年 12 月，奥弗涅一座火山口中的六个早晨：第一部雷尔派讯息所由出的那些被报告的会面。"

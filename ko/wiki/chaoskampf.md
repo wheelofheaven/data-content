@@ -7,8 +7,8 @@ toc = true
 [extra]
 translation_status = "metadata_only"
 translation_updated = "2026-11-12"
-source_updated = "2026-10-25"
-translation_stale = false
+source_updated = "2026-12-29"
+translation_stale = true
 translation_sync = 100
 redirect_to = { title = "테오마키", path = "/wiki/theomachy/" }
 category = "Events & Narratives"

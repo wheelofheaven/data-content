@@ -8,8 +8,8 @@ draft = false
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-21"
-source_updated = "2026-11-25"
-translation_stale = false
+source_updated = "2026-12-29"
+translation_stale = true
 translation_sync = 100
 card_summary = "土地、貨幣與技術組織：經濟改革者與正典的四十九年租期並讀。"
 claim_type = "inferred"

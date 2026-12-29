@@ -8,9 +8,9 @@ toc = true
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-11-11"
-source_updated = "2026-11-10"
-translation_stale = false
-translation_sync = 100
+source_updated = "2026-12-29"
+translation_stale = true
+translation_sync = 17
 same_as = ["https://www.wikidata.org/wiki/Q19014", "https://en.wikipedia.org/wiki/Garden_of_Eden", "https://www.britannica.com/topic/Garden-of-Eden"]
 core_versions = { woh-claim-0018 = "0.1.0", woh-claim-0076 = "0.1.2" }
 core_claim_ids = ["woh-claim-0018", "woh-claim-0076"]

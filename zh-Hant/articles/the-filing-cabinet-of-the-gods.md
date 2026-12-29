@@ -8,8 +8,8 @@ draft = false
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-28"
-source_updated = "2026-12-28"
-translation_stale = false
+source_updated = "2026-12-29"
+translation_stale = true
 translation_sync = 100
 card_summary = "以雷爾運動典籍的詮釋框架，審視斯蒂斯·湯普森母題索引中反覆出現的場景。"
 claim_type = "speculative"

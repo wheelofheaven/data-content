@@ -8,8 +8,8 @@ draft = false
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-11-25"
-source_updated = "2026-11-25"
-translation_stale = false
+source_updated = "2026-12-29"
+translation_stale = true
 translation_sync = 100
 card_summary = "土地、貨幣、そして技術による組織化。経済改革者たちを、カノンの四十九年の賃借と並べて考察します。"
 claim_type = "inferred"

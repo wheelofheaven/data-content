@@ -8,9 +8,9 @@ toc = true
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-21"
-source_updated = "2026-11-10"
-translation_stale = false
-translation_sync = 100
+source_updated = "2026-12-29"
+translation_stale = true
+translation_sync = 13
 seo_description = "라엘리즘: 운동의 기원, 엘로힘에 관한 가르침, 실천과 대사관 프로젝트, 그리고 Wheel of Heaven 해석 틀 안에서의 위치."
 same_as = ["https://www.wikidata.org/wiki/Q631897", "https://en.wikipedia.org/wiki/Ra%C3%ABlism"]
 featured_order = 3

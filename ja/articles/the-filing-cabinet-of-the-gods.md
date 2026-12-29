@@ -8,8 +8,8 @@ draft = false
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-28"
-source_updated = "2026-12-28"
-translation_stale = false
+source_updated = "2026-12-29"
+translation_stale = true
 translation_sync = 100
 card_summary = "スティス・トンプソンのモチーフ索引に繰り返し現れる場面を、ラエリアン正典の解釈的枠組みを通して検討します。"
 claim_type = "speculative"

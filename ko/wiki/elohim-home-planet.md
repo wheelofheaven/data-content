@@ -7,9 +7,9 @@ toc = true
 [extra]
 translation_status = "metadata_only"
 translation_updated = "2026-12-23"
-source_updated = "2026-11-25"
-translation_stale = false
-translation_sync = 100
+source_updated = "2026-12-29"
+translation_stale = true
+translation_sync = 9
 image = "https://assets.wheelofheaven.world/images/wiki/elohim-home-planet-v1.webp"
 image_avif = "https://assets.wheelofheaven.world/images/wiki/elohim-home-planet-v1.avif"
 image_alt = "크고 낮게 뜬 태양 아래 무성한 이국적 식생과 푸른 바다가 펼쳐진 고요한 외계 해안."

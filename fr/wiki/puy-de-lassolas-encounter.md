@@ -8,9 +8,9 @@ toc = true
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-16"
-source_updated = "2026-12-16"
-translation_stale = false
-translation_sync = 100
+source_updated = "2026-12-29"
+translation_stale = true
+translation_sync = 12
 seo_description = "La rencontre rapportée par Raël en décembre 1973 dans le cratère du Puy de Lassolas : les six matins, la dictée du premier Message et ses lectures."
 summary = "La rencontre du Puy-de-Lassolas désigne la série de six rencontres matinales, du 13 au 18 décembre 1973, au cours desquelles Claude Vorilhon — appelé ensuite Raël — rapporte qu'un petit engin se posa dans le cratère du Puy de Lassolas, un volcan de la Chaîne des Puys près de Clermont-Ferrand, et que son occupant, l'un des Élohim, lui dicta le texte publié en 1974 sous le titre *Le Livre qui dit la vérité*. La rencontre est le récit fondateur du canon raëlien. Sa date, son lieu et l'histoire de sa publication sont documentés ; la réalité des rencontres repose sur le seul témoignage de Raël."
 tldr = "Six matins de décembre 1973 dans un cratère volcanique d'Auvergne : les rencontres rapportées dont provient le premier Message raëlien."

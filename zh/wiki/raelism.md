@@ -8,9 +8,9 @@ toc = true
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-21"
-source_updated = "2026-11-10"
-translation_stale = false
-translation_sync = 100
+source_updated = "2026-12-29"
+translation_stale = true
+translation_sync = 13
 seo_description = "雷尔派:该运动的起源、关于耶洛因的教导、实践与大使馆计划,以及它在 Wheel of Heaven 诠释框架中的位置。"
 same_as = ["https://www.wikidata.org/wiki/Q631897", "https://en.wikipedia.org/wiki/Ra%C3%ABlism"]
 featured_order = 3

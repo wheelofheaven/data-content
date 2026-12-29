@@ -8,9 +8,9 @@ toc = true
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-21"
-source_updated = "2026-12-13"
-translation_stale = false
-translation_sync = 100
+source_updated = "2026-12-29"
+translation_stale = true
+translation_sync = 12
 claim_type = "direct"
 core_versions = { woh-claim-0057 = "0.1.0" }
 core_claim_ids = ["woh-claim-0057"]

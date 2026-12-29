@@ -8,8 +8,8 @@ draft = false
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-11-25"
-source_updated = "2026-11-25"
-translation_stale = false
+source_updated = "2026-12-29"
+translation_stale = true
 translation_sync = 100
 card_summary = "Земля, деньги и технологическая организация: экономические реформаторы, рассмотренные рядом с сорокадевятилетней арендой канона."
 claim_type = "inferred"

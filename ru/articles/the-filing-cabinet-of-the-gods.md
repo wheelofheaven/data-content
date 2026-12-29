@@ -8,8 +8,8 @@ draft = false
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-28"
-source_updated = "2026-12-28"
-translation_stale = false
+source_updated = "2026-12-29"
+translation_stale = true
 translation_sync = 100
 card_summary = "Повторяющиеся сцены в указателе мотивов Стита Томпсона, рассмотренные через интерпретационную рамку раэлианского канона."
 claim_type = "speculative"

@@ -8,9 +8,9 @@ toc = true
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-23"
-source_updated = "2026-12-23"
-translation_stale = false
-translation_sync = 100
+source_updated = "2026-12-29"
+translation_stale = true
+translation_sync = 16
 seo_description = "כיצד פועלת נקיפת הציר, כיצד נמדד המחזור שלה, וכיצד Wheel of Heaven משתמש בעידני הנקיפה כדי לארגן את פרשנותו למסורות העתיקות."
 core_claim_ids = ["woh-claim-0003"]
 core_versions = { woh-claim-0003 = "0.2.0" }

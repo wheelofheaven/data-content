@@ -7,9 +7,9 @@ toc = true
 [extra]
 translation_status = "metadata_only"
 translation_updated = "2026-11-12"
-source_updated = "2026-11-10"
-translation_stale = false
-translation_sync = 100
+source_updated = "2026-12-29"
+translation_stale = true
+translation_sync = 15
 image = "https://assets.wheelofheaven.world/images/wiki/pangaea-supercontinent-v1.webp"
 image_avif = "https://assets.wheelofheaven.world/images/wiki/pangaea-supercontinent-v1.avif"
 image_alt = "一つの世界海に囲まれた巨大な単一超大陸を高空から望む——大洪水前の陸塊。"

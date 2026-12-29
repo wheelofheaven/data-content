@@ -7,9 +7,9 @@ toc = true
 [extra]
 translation_status = "metadata_only"
 translation_updated = "2026-12-23"
-source_updated = "2026-11-25"
-translation_stale = false
-translation_sync = 100
+source_updated = "2026-12-29"
+translation_stale = true
+translation_sync = 9
 image = "https://assets.wheelofheaven.world/images/wiki/elohim-home-planet-v1.webp"
 image_avif = "https://assets.wheelofheaven.world/images/wiki/elohim-home-planet-v1.avif"
 image_alt = "宁静的太阳系外海岸——繁茂的异域植被与蔚蓝海洋，笼罩在一轮巨大而低垂的太阳之下。"

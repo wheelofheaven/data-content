@@ -7,8 +7,8 @@ toc = true
 [extra]
 translation_status = "metadata_only"
 translation_updated = "2026-11-12"
-source_updated = "2026-08-06"
-translation_stale = false
+source_updated = "2026-12-29"
+translation_stale = true
 translation_sync = 100
 redirect_to = { title = "Kosmische Kette", path = "/wiki/cosmic-chain/" }
 category = "Science & Technology"

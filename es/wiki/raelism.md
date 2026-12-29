@@ -8,9 +8,9 @@ toc = true
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-11-11"
-source_updated = "2026-11-10"
-translation_stale = false
-translation_sync = 100
+source_updated = "2026-12-29"
+translation_stale = true
+translation_sync = 13
 seo_description = "Raelismo: los orígenes del movimiento, sus enseñanzas sobre los Elohim, sus prácticas y su proyecto de embajada, y su lugar en el marco interpretativo de Wheel of Heaven."
 same_as = ["https://www.wikidata.org/wiki/Q631897", "https://en.wikipedia.org/wiki/Ra%C3%ABlism"]
 featured_order = 3

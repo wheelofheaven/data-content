@@ -7,9 +7,9 @@ toc = true
 [extra]
 translation_status = "metadata_only"
 translation_updated = "2026-12-20"
-source_updated = "2026-12-19"
-translation_stale = false
-translation_sync = 100
+source_updated = "2026-12-29"
+translation_stale = true
+translation_sync = 12
 image = "https://assets.wheelofheaven.world/images/wiki/noah-portrait-v1.webp"
 image_avif = "https://assets.wheelofheaven.world/images/wiki/noah-portrait-v1.avif"
 image_alt = "挪亞的詮釋性肖像。"

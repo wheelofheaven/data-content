@@ -8,9 +8,9 @@ toc = true
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-16"
-source_updated = "2026-12-16"
-translation_stale = false
-translation_sync = 100
+source_updated = "2026-12-29"
+translation_stale = true
+translation_sync = 12
 seo_description = "Raëls berichtete Begegnung im Krater des Puy de Lassolas im Dezember 1973: die sechs Morgen, das Diktat der ersten Botschaft und wie sie gelesen wird."
 summary = "Die Begegnung am Puy de Lassolas ist die Folge von sechs morgendlichen Treffen vom 13. bis 18. Dezember 1973, bei denen nach dem Bericht Claude Vorilhons, später Raël genannt, ein kleines Fluggerät im Krater des Puy de Lassolas landete, eines Vulkans der Chaîne des Puys bei Clermont-Ferrand, und sein Insasse, einer der Elohim, ihm den Text diktierte, der 1974 als *Das Buch, das die Wahrheit sagt* erschien. Die Begegnung ist der Gründungsbericht des raëlianischen Kanons. Datum, Ort und Publikationsgeschichte sind belegt; dass die Treffen stattfanden, beruht allein auf Raëls Bericht."
 tldr = "Sechs Morgen im Dezember 1973 in einem Vulkankrater der Auvergne: die berichteten Treffen, auf die die erste raëlianische Botschaft zurückgeht."

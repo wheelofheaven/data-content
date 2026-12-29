@@ -8,9 +8,9 @@ toc = true
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-20"
-source_updated = "2026-12-16"
-translation_stale = false
-translation_sync = 100
+source_updated = "2026-12-29"
+translation_stale = true
+translation_sync = 12
 seo_description = "雷爾所報告的 1973 年 12 月拉索拉山火山口相遇：六個早晨、第一部《訊息》的口授，以及此一報告如何被解讀。"
 summary = "拉索拉山相遇，是 1973 年 12 月 13 日至 18 日的一連六次早晨會面。克勞德·沃里隆——其後稱為雷爾——報告說，一架小型飛行器降落在法國克萊蒙費朗附近多姆山鏈（Chaîne des Puys）中的拉索拉山（Puy de Lassolas）火山口，其乘員，一位耶洛因，向他口授了 1974 年出版為《揭示真相之書》的文本。此一相遇是雷爾派正典的奠基報告。其日期、地點與出版經過皆有文獻可考；會面是否發生，則僅繫於雷爾本人的陳述。"
 tldr = "1973 年 12 月，奧弗涅一座火山口中的六個早晨：第一部雷爾派《訊息》即出自這些被報告的會面。"

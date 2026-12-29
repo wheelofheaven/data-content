@@ -7,7 +7,7 @@ template = "news-page.html"
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-20"
-source_updated = "2026-07-02"
+source_updated = "2026-12-05"
 translation_stale = false
 translation_sync = 100
 event_date = 2026-07-01

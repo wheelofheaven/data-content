@@ -8,9 +8,9 @@ toc = true
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-24"
-source_updated = "2026-12-24"
-translation_stale = false
-translation_sync = 100
+source_updated = "2026-12-29"
+translation_stale = true
+translation_sync = 17
 seo_description = "路西法、晨星與伊甸之蛇：聖經與基督教傳統，以及雷爾派源典所發展的獨特解讀。"
 same_as = ["https://www.wikidata.org/wiki/Q185498", "https://en.wikipedia.org/wiki/Lucifer", "https://www.britannica.com/topic/Lucifer-classical-mythology"]
 core_versions = { woh-claim-0008 = "0.1.0", woh-claim-0013 = "0.1.0" }

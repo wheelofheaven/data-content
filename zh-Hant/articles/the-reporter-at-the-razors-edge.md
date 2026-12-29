@@ -8,8 +8,8 @@ draft = false
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-21"
-source_updated = "2026-12-16"
-translation_stale = false
+source_updated = "2026-12-29"
+translation_stale = true
 translation_sync = 100
 card_summary = "安妮·雅各布森對 1945 年後所建機構的調查，透過正典對啟示時代的記述來閱讀。"
 claim_type = "inferred"

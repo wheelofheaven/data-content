@@ -7,10 +7,10 @@ toc = true
 
 [extra]
 translation_status = "ai_reviewed"
-translation_updated = "2026-11-10"
-source_updated = "2026-11-08"
-translation_stale = false
-translation_sync = 100
+translation_updated = "2026-12-05"
+source_updated = "2026-12-29"
+translation_stale = true
+translation_sync = 11
 seo_description = "Die Hebräische Bibel und ihre Texttradition, mit einer Einführung, wie Wheel of Heaven ihre Berichte über die Elohim neben dem raëlianischen Bericht liest."
 same_as = ["https://www.wikidata.org/wiki/Q83367", "https://en.wikipedia.org/wiki/Tanakh", "https://www.britannica.com/topic/Tanakh", "https://viaf.org/viaf/8394148997616159870005"]
 category = "Texts & Sources"

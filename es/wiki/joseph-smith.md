@@ -8,9 +8,9 @@ toc = true
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-11-08"
-source_updated = "2026-11-08"
-translation_stale = false
-translation_sync = 100
+source_updated = "2026-12-29"
+translation_stale = true
+translation_sync = 14
 same_as = ["https://www.wikidata.org/wiki/Q42904", "https://en.wikipedia.org/wiki/Joseph_Smith", "https://www.britannica.com/biography/Joseph-Smith-American-religious-leader-1805-1844"]
 editorial_pass = "2026-05"
 claim_type = "direct"

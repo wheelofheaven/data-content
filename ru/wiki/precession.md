@@ -8,9 +8,9 @@ toc = true
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-23"
-source_updated = "2026-12-23"
-translation_stale = false
-translation_sync = 100
+source_updated = "2026-12-29"
+translation_stale = true
+translation_sync = 16
 seo_description = "Как устроена осевая прецессия, как измеряется её цикл и как Wheel of Heaven использует прецессионные эпохи, чтобы упорядочить своё истолкование древних традиций."
 core_claim_ids = ["woh-claim-0003"]
 core_versions = { woh-claim-0003 = "0.2.0" }

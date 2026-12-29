@@ -8,9 +8,9 @@ toc = true
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-24"
-source_updated = "2026-12-23"
-translation_stale = false
-translation_sync = 100
+source_updated = "2026-12-28"
+translation_stale = true
+translation_sync = 17
 same_as = ["https://www.wikidata.org/wiki/Q766677", "https://en.wikipedia.org/wiki/Yahweh", "https://www.britannica.com/topic/Yahweh", "https://viaf.org/viaf/529159234869003372966"]
 claim_type = "framework"
 core_versions = { woh-claim-0028 = "0.1.0" }

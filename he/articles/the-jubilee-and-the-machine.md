@@ -8,8 +8,8 @@ draft = false
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-11-25"
-source_updated = "2026-11-25"
-translation_stale = false
+source_updated = "2026-12-29"
+translation_stale = true
 translation_sync = 100
 card_summary = "קרקע, כסף וארגון טכנולוגי: רפורמטורים כלכליים הנבחנים לצד החכירה בת ארבעים ותשע השנים של הקנון."
 claim_type = "inferred"

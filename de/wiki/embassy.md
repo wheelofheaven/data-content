@@ -8,9 +8,9 @@ toc = true
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-11-12"
-source_updated = "2026-11-11"
-translation_stale = false
-translation_sync = 100
+source_updated = "2026-12-29"
+translation_stale = true
+translation_sync = 15
 category = "Cosmology & Framework"
 editorial_pass = "2026-07"
 entry_type = "concept"

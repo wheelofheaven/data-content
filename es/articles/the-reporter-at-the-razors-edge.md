@@ -8,8 +8,8 @@ draft = false
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-16"
-source_updated = "2026-12-16"
-translation_stale = false
+source_updated = "2026-12-29"
+translation_stale = true
 translation_sync = 100
 card_summary = "Las investigaciones de Annie Jacobsen sobre las instituciones construidas después de 1945, leídas a través del relato que el canon hace del Apocalipsis."
 claim_type = "inferred"

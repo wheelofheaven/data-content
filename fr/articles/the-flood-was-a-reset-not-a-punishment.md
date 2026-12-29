@@ -7,8 +7,8 @@ draft = false
 
 [extra]
 translation_status = "ai_reviewed"
-translation_updated = "2026-12-27"
-source_updated = "2026-12-27"
+translation_updated = "2026-12-29"
+source_updated = "2026-12-29"
 translation_stale = false
 translation_sync = 100
 core_versions = { woh-claim-0010 = "0.2.0" }

@@ -8,9 +8,9 @@ toc = true
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-23"
-source_updated = "2026-12-23"
-translation_stale = false
-translation_sync = 100
+source_updated = "2026-12-29"
+translation_stale = true
+translation_sync = 16
 seo_description = "Wie die Achspräzession funktioniert, wie ihr Zyklus gemessen wird und wie Wheel of Heaven präzessionale Zeitalter nutzt, um seine Deutung antiker Traditionen zu ordnen."
 core_claim_ids = ["woh-claim-0003"]
 core_versions = { woh-claim-0003 = "0.2.0" }

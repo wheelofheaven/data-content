@@ -8,9 +8,9 @@ toc = true
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-23"
-source_updated = "2026-11-25"
-translation_stale = false
-translation_sync = 100
+source_updated = "2026-12-29"
+translation_stale = true
+translation_sync = 20
 category = "Culture & Aesthetics"
 editorial_pass = "2026-07"
 entry_type = "concept"

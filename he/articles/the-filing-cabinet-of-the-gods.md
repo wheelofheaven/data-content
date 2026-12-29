@@ -8,8 +8,8 @@ draft = false
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-28"
-source_updated = "2026-12-28"
-translation_stale = false
+source_updated = "2026-12-29"
+translation_stale = true
 translation_sync = 100
 card_summary = "סצנות חוזרות במפתח המוטיבים של סטית' תומפסון, הנבחנות דרך המסגרת הפרשנית של הקנון הראליאני."
 claim_type = "speculative"

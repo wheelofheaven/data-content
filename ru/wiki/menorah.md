@@ -6,10 +6,10 @@ toc = true
 
 [extra]
 translation_status = "metadata_only"
-translation_updated = "2026-11-12"
-source_updated = "2026-11-10"
-translation_stale = false
-translation_sync = 100
+translation_updated = "2026-12-27"
+source_updated = "2026-12-29"
+translation_stale = true
+translation_sync = 17
 category = "Symbolism & Motifs"
 editorial_pass = "2026-05"
 entry_type = "symbol"

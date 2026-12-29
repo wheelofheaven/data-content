@@ -8,7 +8,7 @@ weight = 270
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-24"
-source_updated = "2026-12-27"
+source_updated = "2026-12-29"
 translation_stale = true
 translation_sync = 18
 symbol = "∞"

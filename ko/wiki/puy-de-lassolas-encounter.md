@@ -8,9 +8,9 @@ toc = true
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-21"
-source_updated = "2026-12-16"
-translation_stale = false
-translation_sync = 100
+source_updated = "2026-12-29"
+translation_stale = true
+translation_sync = 12
 seo_description = "1973년 12월 퓌드라솔라 분화구에서 있었다고 라엘이 보고한 만남: 여섯 아침, 첫 번째 메시지의 구술, 그리고 그것을 읽는 방식."
 summary = "퓌드라솔라 만남은 1973년 12월 13일부터 18일까지 이어진 여섯 차례의 아침 만남으로, 훗날 라엘이라 불리게 된 클로드 보릴롱은 클레르몽페랑 인근 퓌 산맥의 화산인 퓌드라솔라의 분화구에 작은 비행체가 착륙했고, 그 탑승자인 엘로힘 가운데 한 사람이 1974년에 *진실을 말하는 책*으로 출판된 텍스트를 자신에게 구술했다고 보고합니다. 이 만남은 라엘리안 정경의 토대가 되는 보고입니다. 그 날짜와 장소와 출판 경위는 문서로 확인되며, 만남이 실제로 일어났다는 것은 라엘의 진술에만 근거합니다."
 tldr = "1973년 12월, 오베르뉴의 한 화산 분화구에서의 여섯 아침: 첫 번째 라엘리안 메시지가 나온, 보고된 만남들."

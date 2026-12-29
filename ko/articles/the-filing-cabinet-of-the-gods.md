@@ -8,8 +8,8 @@ draft = false
 [extra]
 translation_status = "ai_reviewed"
 translation_updated = "2026-12-28"
-source_updated = "2026-12-28"
-translation_stale = false
+source_updated = "2026-12-29"
+translation_stale = true
 translation_sync = 100
 card_summary = "스티스 톰프슨의 모티프 색인에서 되풀이되는 장면들을 라엘리안 정경의 해석 틀을 통해 살펴봅니다."
 claim_type = "speculative"
