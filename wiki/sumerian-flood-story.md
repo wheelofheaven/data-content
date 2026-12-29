@@ -90,83 +90,83 @@ The survivor has other names elsewhere: Atra-ḫasīs and Uta-napishti in Akkadi
 
 ## The story
 
-The surviving text falls into five pieces, called Segments A to E.
-Between them, and at the beginning, 32 to 38 lines are missing each time.{{ <cite id="1" text="[1]" title="ETCSL 1.7.4" /> }}
+The tablet has six columns, three on each side, and only the lower third of it survives.
+Modern editions divide the text into five pieces, Segments A to E. Between them, and at the beginning, 32 to 38 lines are missing each time.{{ <cite id="1" text="[1]" title="ETCSL 1.7.4" /> }}
 
-### The people and the animals (Segment A)
+### The people and the animals (column 1)
 
 A deity speaks of the destruction of humankind, and of bringing the people back so that they can build cities and holy places.
 Who speaks is not certain.
 Then the text looks back to creation:
 
-> An, Enlil, Enki, and Ninhursaĝa —\
-> when they had fashioned the black-headed people,\
-> the small animals multiplied from the ground in every place, …\
-> ({% <libref book="flood-story-woh" chapter={1}> %}A 11–13{% </libref> %})
+> After An, Enlil, Enki and Ninḫursaĝa\
+> had made the black-headed people,\
+> the crawling things(?) … up out of the ground, …\
+> ({% <libref book="flood-story-woh" chapter={1} verse={11}> %}column 1, lines 13′–15′{% </libref> %})
 
 “Black-headed people” is the Sumerians' name for themselves.
 
-### Kingship and the five cities (Segment B)
+### Kingship and the five cities (column 2)
 
-> when the august crown and the throne of kingship had descended from heaven,\
-> he perfected the \[rites and\] august \[divine offices\].\
-> ({% <libref book="flood-story-woh" chapter={1}> %}B 7–8{% </libref> %})
+> after the high \[…\] and the throne(?) of kingship had come down from heaven,\
+> \[the rites and the\] high \[powers\] he made complete.\
+> ({% <libref book="flood-story-woh" chapter={1} verse={20}> %}column 2, lines 10′–11′{% </libref> %})
 
 Five cities are founded, and each is given to a deity.
 
 | City | Given to |
 |---|---|
-| Eridug (Eridu) | Nudimmud, a name of Enki |
-| Bad-tibira | A goddess called “the high-status woman” or “the Mistress” |
-| Larag (Larak) | Pabilsaĝ |
-| Zimbir (Sippar) | Utu, the sun god |
-| Šuruppag (Shuruppak) | Sud |
+| Eridu | Nudimmud, a name of Enki |
+| Bad-tibira | A goddess called by the title Nugig |
+| Larak | Pabilsaĝ |
+| Sippar | Utu, the sun god |
+| Šuruppak (Shuruppak) | Sud |
 
 The same five cities, in the same order, stand before the Flood in the fuller copies of the {% <wiki slug="sumerian-king-list"> %}Sumerian King List{% </wiki> %}.
 
-### The decision and the warning (Segment C)
+### The decision and the warning (columns 3 and 4)
 
 The reason for the flood is lost in the gap.
 When the text resumes, the decision has been made.
-Inana laments for her people, Enki “took counsel in his own heart”, and the gods are bound by an oath.
+Inana laments for its people, Enki takes counsel “in his own heart”, and the gods call on the name of An and Enlil, perhaps in an oath.
 
 Ziusudra now appears, a king and priest, humble and constant in his service.
 Day after day he stands in attendance.
-Then something comes to him that the poem calls, in a difficult line, “something that was not a dream”.
+Then something comes to him that the poem calls, in a difficult line, “what was no dream(?)”.
 Then, standing beside a wall, he hears a voice:
 
-> “Side-wall, I will speak a word to you; let \[my\] word \[be heeded\].”\
-> ({% <libref book="flood-story-woh" chapter={1}> %}C 20{% </libref> %})
+> By the wall I will speak a word to you; \[…\].\
+> ({% <libref book="flood-story-woh" chapter={1} verse={51}> %}column 4, line 4{% </libref> %})
 
-A flood will sweep over the cult centres “to destroy the seed of humankind”.
-The verdict is final, and cannot be revoked.
+A flood is to come “to destroy the seed of humankind”.
+It is “a judgement passed”, the word of the assembly of the gods.
 The speaker is not named.
 It is probably Enki.{{ <cite id="3" text="[3]" title="Kramer 1983, note 29" /> }}
 In *Atra-ḫasīs* he speaks to a wall in the same way, because he may not reveal the plan.{{ <cite id="9" text="[9]" title="Wasserman 2020" /> }}
 The part in which the boat was built is lost.
 
-### The storm (Segment D)
+### The storm (column 5)
 
-All the storms attack together.
-The flood lasts seven days and seven nights, and the great boat is tossed on the waters.
+All the evil winds come together.
+The flood lasts seven days and seven nights, and the wind drives the great boat over the waters.
 Then the sun god Utu comes out:
 
-> Ziusudra cut an opening in the great boat.\
-> The young hero Utu brought his light into the great boat.\
-> ({% <libref book="flood-story-woh" chapter={1}> %}D 7–8{% </libref> %})
+> Ziusudra pierced an opening(?) in the great boat,\
+> and the young hero Utu let his light(?) into the great boat.\
+> ({% <libref book="flood-story-woh" chapter={1} verse={66}> %}column 5, lines 7–8{% </libref> %})
 
-The king bows down before Utu, and sacrifices an ox and many sheep.
+The king kisses the ground before Utu, and sacrifices oxen and many sheep.
 
-### Eternal life (Segment E)
+### Eternal life (column 6)
 
 After another gap there is again talk of an oath by heaven and earth.
-The animals come out onto the earth, and Ziusudra bows before the two gods:
+Something rises from the ground, usually understood as the animals, and Ziusudra bows before An and Enlil:
 
-> Life like (that of) a god they gave him.\
-> Eternal breath of life like (that of) a god they brought down for him.\
-> ({% <libref book="flood-story-woh" chapter={1}> %}E 7–8{% </libref> %})
+> Life like a god’s he gives him,\
+> a breath of life without end, like a god’s, he sends down to him.\
+> ({% <libref book="flood-story-woh" chapter={1} verse={82}> %}column 6, lines 8–9{% </libref> %})
 
-Because he saved the animals and the seed of humankind, they settle him in Dilmun, “the place where Utu rises”.
+He has guarded “the seed of humankind”, and they settle him in the land of Dilmun, in a line usually understood to add “the place where the sun rises”.
 Dilmun is a land across the sea to the east, usually identified with today's Bahrain and the coast nearby.{{ <cite id="17" text="[17]" title="UNESCO, Qal'at al-Bahrain" /> }}
 The last 39 lines or so are lost.
 
@@ -248,7 +248,7 @@ In the *Death of Gilgamesh*, the gods recall that {% <wiki slug="epic-of-gilgame
 | Warning | A voice at a wall | Enki speaks to a wall | Kronos, in a dream | God speaks to Noah |
 | Length | Seven days and nights | Seven days and nights | Ends quickly | Forty days of rain; the waters prevail 150 days |
 | Birds sent out | Not in the surviving text | Not in the surviving text | Yes | Yes |
-| Offering | Ox and sheep | Yes | Yes | Clean animals and birds |
+| Offering | Oxen and sheep | Yes | Yes | Clean animals and birds |
 | Reward | Eternal life in Dilmun | Not in the surviving Old Babylonian lines | Goes to dwell with the gods | Blessing and covenant |
 
 {{ <cite id="1" text="[1]" title="ETCSL 1.7.4" /> }}{{ <cite id="9" text="[9]" title="Wasserman, pp. 31–37" /> }}{{ <cite id="16" text="[16]" title="Berossus 1:34–47" /> }}{{ <cite id="genesis" text="[13]" title="Genesis 6–9" /> }}
@@ -271,7 +271,7 @@ They tell of the Flood as a decision of the {% <wiki slug="elohim"> %}Elohim{% <
 Creators living in exile here were forewarned, and had Noah build a rocket that circled the Earth until the danger was over ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={55}> %}2:55–62{% </libref> %}).{{ <cite id="the-book-which-tells-the-truth" text="[14]" title="The Book Which Tells the Truth 2:55–62" /> }}
 
 {% <claim type="framework" id="woh-claim-0010"> %}The Sumerian poem is read as one of the ancient accounts that preserve parts of these events unevenly: a decision of the gods in assembly, an oath, and a god who warns the survivor{% </claim> %}.
-It also says that Ziusudra preserved the animals and “the seed of humankind”.
+It also says that Ziusudra guarded “the seed of humankind”.
 This does not make particular gods of the poem into particular figures of the Messages.
 
 The differences remain.

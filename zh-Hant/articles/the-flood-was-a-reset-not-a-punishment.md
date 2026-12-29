@@ -28,7 +28,7 @@ references = [
     { id = "atrahasis", locator = "Tablet I.i (the toil and the making); Tablet III (Ea's warning; the seven-day flood)" },
     { id = "epic-of-gilgamesh", locator = "Tablet XI, lines 8–206 (Utnapishtim's account of the flood)" },
     { id = "book-of-enoch", locator = "1 Enoch 6–11 (the Watchers' descent and teaching; the commission to Noah; the healing of the earth)" },
-    { title = "The Flood Story (the 'Eridu Genesis')", author = "ETCSL composite text c.1.7.4; M. Civil, in Lambert & Millard, *Atra-ḫasīs*", date = "1969" },
+    { title = "The Flood Story (the 'Eridu Genesis')", author = "A. Poebel, *Historical Texts* (PBS IV/1); M. Civil, in Lambert & Millard, *Atra-ḫasīs*", date = "1914; 1969" },
     { title = "Atra-ḫasīs: The Babylonian Story of the Flood", author = "W. G. Lambert & A. R. Millard", date = "1969" },
     { title = "The Babylonian Gilgamesh Epic: Introduction, Critical Edition and Cuneiform Texts", author = "A. R. George", date = "2003" },
     { title = "Genesis 1–15 (Word Biblical Commentary)", author = "Gordon J. Wenham", date = "1987" },
@@ -47,7 +47,7 @@ references = [
 # the {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
-    { content = "由亞述學家托爾基爾德·雅各布森（Thorkild Jacobsen）所創的現代別稱，指編目為 ETCSL 1.7.4 的殘缺蘇美爾洪水作品。它是現存最古老的洪水敘事，儘管其文本僅約三分之一得以保存。" },
+    { content = "由亞述學家托爾基爾德·雅各布森（Thorkild Jacobsen）所創的現代別稱，指出土於尼普爾的殘缺蘇美爾洪水作品。它是現存最古老的洪水敘事之一，儘管其文本僅約三分之一得以保存。" },
     { content = "文本中因泥板破損或符號難以辨識而出現的空缺（單數為 *lacuna*）。《洪水故事》以幾段保存下來的文塊形式留存，彼此之間隔著漫長的缺漏，因此這段敘事必須跨越這些空洞來閱讀。" },
     { content = "*puḫru ilāni*，即諸神聚集的議會，是美索不達米亞宗教中標準的決策機構，仿照蘇美爾城邦的市民議會而設。重大舉措——王權、審判、洪水——都由它批准。希伯來聖經將這一母題以微弱的形式保留為 *sod YHWH*，即「YHWH 的議會」。" },
     { content = "字面意為「洪水之前」（拉丁文 *ante* + *diluvium*）。在美索不達米亞的王表中，它指稱被洪水終結的那些王朝。" },
@@ -70,15 +70,15 @@ footnotes = [
 
 ## 裁決在議會中作出，而非在憤怒中
 
-最為殘缺的見證恰恰最清楚地顯露出骨架。現代學者稱之為{% <libref book="flood-story-woh"> %}《洪水故事》{% </libref> %}（「埃利都創世記」，ETCSL 約 1.7.4）{{ <footnote id="1" /> }}的蘇美爾作品僅以缺漏的形式留存{{ <footnote id="2" /> }}——整塊泥板上大約有一百四十行散失——但凡可辨識之處，它都程序化到近乎枯燥的地步。王權「從天而降」；五座城被建立並*按量測之數分配*，各交予一位指名的監督者；灌溉渠道被鋪設。隨後洪水被裁定，而文本所訴諸的，是判決而非憤怒的詞彙。
+最為殘缺的見證恰恰最清楚地顯露出骨架。現代學者稱之為{% <libref book="flood-story-woh"> %}《洪水故事》{% </libref> %}（「埃利都創世記」）{{ <footnote id="1" /> }}的蘇美爾作品僅以缺漏的形式留存{{ <footnote id="2" /> }}——整塊泥板約有三分之二已經散失——但凡可辨識之處，它都程序化到近乎枯燥的地步。王權「從天而降」；五座城被建立並命名，各交予它的神；渠道被鋪設。隨後洪水被裁定，而文本所訴諸的，是判決而非憤怒的詞彙。
 
-具有診斷意義的那一行是倖存者的警告（段 C，第 24 行）：
+具有診斷意義的那一行是倖存者的警告（第 4 欄，第 9 行）：
 
-{% <library book="flood-story-woh" chapter={1} verse={24} interlinear={true}> %}
-這是一項已成定論的裁決；議會之言不可撤回。
+{% <library book="flood-story-woh" chapter={1} verse={55} interlinear={true}> %}
+「這是一項已成定論的裁決，是［眾神］議會之言。
 {% </library> %}
 
-此處的蘇美爾文是法庭用語：𒁲𒌀𒆷（*di-til-la*），一樁*已了結的訴訟案*；*puḫrum*{{ <footnote id="3" /> }}，即*議會*；*šu gi₄-gi₄ nu-ĝal₂*，「無有收回之手」——不可撤回。淹滅人類的決定，具有一項已批准、且已超出上訴範圍的裁定的語法形態。與之配套的一行（C:23）將該裁定的內容陳述為對「人類之種」*所判定的命運*——蘇美爾文 *nam tar*，「裁斷一個命運」。緊接其後的一行（C:26）以行政用語勾勒其後果：「其王權、其任期，已被連根拔除。」幾段之前*按量測之數*所建立起來的洪水前{{ <footnote id="4" /> }}政治秩序，正被正式地裁撤。
+此處的蘇美爾文是法庭用語：𒁲𒌀𒆷（*di-til-la*），一樁*已了結的訴訟案*；*bu-uḫ₂-ru-um*，即阿卡德語借詞 *puḫrum*{{ <footnote id="3" /> }}，意為*議會*。淹滅人類的決定，具有一項已批准的裁定的語法形態。前一行陳述了裁定的內容：「毀滅人類之種」。其後殘破的幾行提到安與恩利爾，接著是「其王權、其任期」。動詞已經散失，但所談的是行政事務：兩欄之前所建立起來的洪水前{{ <footnote id="4" /> }}政治秩序。
 
 巴比倫傳統使議會明確化。在{% <library book="gilgamesh-woh" chapter={11} verse={14} verse_end={19} interlinear={true}> %}
 偉大諸神的心[促使他們降下洪水]：
@@ -105,7 +105,7 @@ footnotes = [
 > 鄙棄財物（？），[保全]性命。
 > 把所有生靈之種[帶上][船]。」
 
-這「隔牆說話」的手法不僅僅是說書人的點綴。針對與之平行的蘇美爾文一行（C:19）的內部評註，將其辨識為美索不達米亞標準的警告母題，是埃阿繞過他自己的誓言所製造之難題的辦法。他簽署了裁決；裁決依然有效。他所做的，是在裁決之外悄悄展開一場營救，是同一委員會的一名成員，違抗他無法阻擋的一項裁定而行動。這警告從未推翻洪水。它與洪水並行運作。
+這「隔牆說話」的手法不僅僅是說書人的點綴。蘇美爾的《洪水故事》中也有這一手法（第4欄第4行）。它是美索不達米亞標準的警告母題，是埃阿繞過他自己的誓言所製造之難題的辦法。他簽署了裁決；裁決依然有效。他所做的，是在裁決之外悄悄展開一場營救，是同一委員會的一名成員，違抗他無法阻擋的一項裁定而行動。這警告從未推翻洪水。它與洪水並行運作。
 
 貨物也以同樣的細心被指定，而這份細心關乎的是延續而非情感：阿卡德文 *zēr napšāti kalāma*，「所有生靈之種」——重建整體所需的繁衍最低限度，而非一對感情用事的心愛動物。從此處起，巴比倫的指示讀來就像一份工程簡報：
 

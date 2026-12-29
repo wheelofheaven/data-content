@@ -28,7 +28,7 @@ references = [
     { id = "atrahasis", locator = "Tablet I.i (the toil and the making); Tablet III (Ea's warning; the seven-day flood)" },
     { id = "epic-of-gilgamesh", locator = "Tablet XI, lines 8–206 (Utnapishtim's account of the flood)" },
     { id = "book-of-enoch", locator = "1 Enoch 6–11 (the Watchers' descent and teaching; the commission to Noah; the healing of the earth)" },
-    { title = "The Flood Story (the 'Eridu Genesis')", author = "ETCSL composite text c.1.7.4; M. Civil, in Lambert & Millard, *Atra-ḫasīs*", date = "1969" },
+    { title = "The Flood Story (the 'Eridu Genesis')", author = "A. Poebel, *Historical Texts* (PBS IV/1); M. Civil, in Lambert & Millard, *Atra-ḫasīs*", date = "1914; 1969" },
     { title = "Atra-ḫasīs: The Babylonian Story of the Flood", author = "W. G. Lambert & A. R. Millard", date = "1969" },
     { title = "The Babylonian Gilgamesh Epic: Introduction, Critical Edition and Cuneiform Texts", author = "A. R. George", date = "2003" },
     { title = "Genesis 1–15 (Word Biblical Commentary)", author = "Gordon J. Wenham", date = "1987" },
@@ -47,7 +47,7 @@ references = [
 # the {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
-    { content = "Le surnom moderne — forgé par l'assyriologue Thorkild Jacobsen — de la composition sumérienne fragmentaire du déluge cataloguée sous la cote ETCSL 1.7.4. C'est le plus ancien récit de déluge conservé, bien qu'environ un tiers seulement de son texte soit préservé." },
+    { content = "Le surnom moderne — forgé par l'assyriologue Thorkild Jacobsen — de la composition sumérienne fragmentaire du déluge trouvée à Nippur. C'est l'un des plus anciens récits de déluge conservés, bien qu'environ un tiers seulement de son texte soit préservé." },
     { content = "Lacunes dans un texte là où la tablette d'argile est brisée ou ses signes illisibles (au singulier *lacuna*). La *Légende du déluge* survit sous forme de quelques blocs préservés séparés par de longues lacunes, de sorte qu'il faut lire le récit par-dessus les trous." },
     { content = "Le *puḫru ilāni*, le conseil assemblé des dieux, est l'instance décisionnelle standard de la religion mésopotamienne, calquée sur l'assemblée civique d'une cité sumérienne. Les actes majeurs — la royauté, le jugement, le déluge — y sont ratifiés. La Bible hébraïque conserve une version atténuée du motif sous la forme du *sod YHWH*, le « conseil de YHWH »." },
     { content = "Littéralement « avant le déluge » (du latin *ante* + *diluvium*). Dans les listes royales mésopotamiennes, le terme désigne les dynasties auxquelles le déluge met un terme." },
@@ -100,29 +100,18 @@ signifier, je marque la frontière.
 Le témoin le plus fragmentaire se trouve montrer le squelette le plus
 clairement. La composition sumérienne que les chercheurs modernes appellent la
 {% <libref book="flood-story-woh"> %}*Légende du déluge*{% </libref> %} (la « Genèse
-d'Eridu », ETCSL c.1.7.4){{ <footnote id="1" /> }} ne survit que dans des lacunes{{ <footnote id="2" /> }} — environ cent
-quarante lignes perdues sur sa tablette — mais là où elle est lisible, elle est
+d'Eridu »){{ <footnote id="1" /> }} ne survit que dans des lacunes{{ <footnote id="2" /> }} — environ deux tiers de sa tablette sont perdus — mais là où elle est lisible, elle est
 procédurale jusqu'à la sécheresse. La royauté « descend du ciel » ; cinq cités
-sont fondées et *attribuées par mesure jaugée*, chacune confiée à un
-surveillant nommé ; des canaux d'irrigation sont tracés. Puis un déluge est
+sont fondées et nommées, chacune confiée à son dieu ; des canaux sont tracés. Puis un déluge est
 décidé, et le texte recourt au vocabulaire d'un verdict plutôt que de la colère.
 
-La ligne diagnostique est l'avertissement du survivant (segment C, ligne 24) :
+La ligne diagnostique est l'avertissement du survivant (colonne 4, ligne 9) :
 
-{% <library book="flood-story-woh" chapter={1} verse={24} interlinear={true}> %}
-C'est un verdict conclu ; la parole de l'assemblée ne peut être révoquée.
+{% <library book="flood-story-woh" chapter={1} verse={55} interlinear={true}> %}
+« C'est un verdict conclu, la parole de l'assemblée [des dieux].
 {% </library> %}
 
-Le sumérien est ici un vocabulaire de prétoire : 𒁲𒌀𒆷 (*di-til-la*), une *affaire
-de justice close* ; *puḫrum*{{ <footnote id="3" /> }}, l'*assemblée* ; *šu gi₄-gi₄ nu-ĝal₂*, « il n'y a pas de
-retour de la main » — pas de révocation. La décision de submerger l'humanité a
-la forme grammaticale d'une décision ratifiée passée hors de portée de l'appel.
-La ligne compagne (C:23) énonce le contenu de la décision comme un *destin
-décrété* — le sumérien *nam tar*, « trancher un destin » — sur « la semence du
-genre humain ». Et la ligne qui suit (C:26) cadre la conséquence en termes
-administratifs : « Sa royauté, son mandat, a été arraché. » L'ordre politique
-antédiluvien{{ <footnote id="4" /> }}, institué *par mesure jaugée* quelques segments plus tôt, est
-formellement liquidé.
+Le sumérien est ici un vocabulaire de prétoire : 𒁲𒌀𒆷 (*di-til-la*), une *affaire de justice close* ; *bu-uḫ₂-ru-um*, l'emprunt akkadien *puḫrum*{{ <footnote id="3" /> }}, l'*assemblée*. La décision de submerger l'humanité a la forme grammaticale d'une décision ratifiée. La ligne précédente en énonce le contenu : « détruire la semence du genre humain ». Les lignes brisées qui suivent nomment An et Enlil, puis « sa royauté, son mandat ». Le verbe est perdu, mais le sujet est administratif : l'ordre politique antédiluvien{{ <footnote id="4" /> }}, institué deux colonnes plus tôt.
 
 La tradition babylonienne rend le conseil explicite. Dans le
 {% <library book="gilgamesh-woh" chapter={11} verse={14} verse_end={19} interlinear={true}> %}
@@ -167,8 +156,7 @@ l'écoute :
 > [Fais monter] dans la [barque] la semence de tous les êtres vivants. »
 
 Le procédé du « parler à travers la paroi » est davantage qu'une fioriture de
-conteur. Le commentaire interne sur la ligne sumérienne parallèle (C:19)
-l'identifie comme le trope mésopotamien standard de l'avertissement, le moyen
+conteur. La *Légende du déluge* sumérienne le connaît aussi (colonne 4, ligne 4). C'est le trope mésopotamien standard de l'avertissement, le moyen
 qu'a Ea de contourner le problème que son propre serment a créé. Il a signé le
 décret ; le décret tient. Ce qu'il fait, c'est mener un sauvetage discret en
 parallèle, un membre du même conseil agissant contre une décision qu'il ne

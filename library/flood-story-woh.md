@@ -1,28 +1,27 @@
 +++
 title = "The Sumerian Flood Story"
 slug = "flood-story-woh"
-description = "The Sumerian Flood Story of Ziusudra, one of the oldest written flood narratives, translated from the ETCSL composite text and read beside Genesis 6–9."
+description = "The Sumerian Flood Story of Ziusudra, one of the oldest written flood stories, translated anew from the Nippur tablet drawn by Arno Poebel in 1914."
 template = "library-book.html"
 date = 2026-06-01
 
 [extra]
 same_as = ["https://www.wikidata.org/wiki/Q10436112", "https://en.wikipedia.org/wiki/Eridu_Genesis"]
-hf_dataset = "https://huggingface.co/datasets/wheelofheaven/flood-story-woh"
-kaggle_dataset = "https://www.kaggle.com/datasets/zarazinsfuss/flood-story-woh"
-dataset_license = "CC0"
-translation_status = "complete"
+translation_status = "partial"
 claim_type = "direct"
 source_family = "ane"
 editorial_pass = "2026-05"
-edition = "Sumerian composite transliteration of the Electronic Text Corpus of Sumerian Literature (ETCSL 1.7.4). The English translation and notes are released CC0. The Sumerian text is not: it is copyright of the ETCSL authors, and the Oxford Text Archive distributes it under a non-commercial licence (CC BY-NC-SA 3.0)."
-coverage = "The whole surviving text translated: 89 lines in five segments, out of an estimated 262. The gaps are marked and cannot be translated."
-review_status = "Reviewed and signed off."
+edition = "Read from the Nippur tablet CBS 10673 + 10867, as drawn and transcribed by Arno Poebel in 1914. Poebel's own translation and L. W. King's of 1918 were compared. The English translation and notes are released CC0."
+coverage = "All that the Nippur tablet preserves: 88 lines in six columns and on the left edge, many of them damaged. About two thirds of the tablet are lost. A tablet from Ur with other parts of the story is not free to use and is not included."
+review_status = "Provisional. No Sumerologist has checked the readings."
 editorial_history = '''
-**Review record.** `chapter-1.json` carries `status: stable` (v1.0.0) with a named human reviewer, dated 2026-06-01, and a full reviewer report. `chapter-1-signoff-package.md`: "reviewer-approved (clean approve sweep after one corrective pass; sign-off is formality)". The earlier page text read: "The composition is signed off as **complete** as of 2026-06-01 (against the preserved 89 lines; the lacunae are noted in the source apparatus and cannot be translated)."
+**Version 2, December 2026.** Translated anew from Poebel's drawing. The first version (June 2026) was based on the Electronic Text Corpus of Sumerian Literature and followed its English too closely, so it was withdrawn. The new readings were made with AI, and a second, separate AI reading compared them with the drawing. Notes and quotations now name the column and line of the tablet, as Poebel numbered them.
 
-**Production.** Rendered from the ETCSL composite transliteration (ETCSL 1.7.4) under a documented WoH lens. The English translation was drafted by Claude Opus 4.7, edited through the Wheel of Heaven Translation Program pipeline (Translator → Editor → Reviewer), and signed off by the named human reviewer. Methodology: [Source-Text Translation](https://docs.wheelofheaven.world/contributing/content/source-text-translation/).
+Methodology: [Source-Text Translation](https://docs.wheelofheaven.world/contributing/content/source-text-translation/).
 '''
 +++
-The Sumerian *Flood Story* is one of the oldest surviving written accounts of the flood. Its main tablet dates from about the seventeenth century BCE, roughly the age of the main copy of the Babylonian *Atra-ḫasīs*, and which of the two traditions came first is not known. Its hero is **Ziusudra**, "life of long days". Warned by Enki that the gods have decreed a flood, he builds a boat, survives a storm of seven days and seven nights, offers sacrifice to An and Enlil, and is granted eternal life in Dilmun.
+The Sumerian *Flood Story* is one of the oldest surviving written accounts of the Flood. Its main tablet, found at Nippur, dates from about the seventeenth century BCE, roughly the age of the main copy of the Babylonian *Atra-ḫasīs*. Which of the two stories came first is not known. The hero is **Ziusudra**, king and priest. A voice at a wall warns him that the gods have decided on a flood. He survives seven days and nights of storm in a great boat, sacrifices to the sun god, and is given life like a god's.
 
-Only about a third of the tablet survives: five segments (A–E), separated by four large gaps of 32 to 38 lines, with about 36 lines missing before the first segment. The gaps are marked in the text. The line notes explain the lexical decisions and point to the parallels in *Atra-ḫasīs*, *Gilgamesh* Tablet XI and Genesis 6–9. Lines with a note end in a bracketed marker `[ ]`; select it to open the note.
+Only the lower third of the tablet is preserved. The six columns of this edition are the six columns of the tablet, and the text between them is lost. The numbers beside the text run from 1 to 88. The heading of each column gives the line numbers of the tablet, which follow Poebel, and the notes use them: 4:9 is column 4, line 9. A stroke (2:13′) means that lines are missing above.
+
+Words in square brackets are lost on the tablet and supplied from the sense, a repeated line or a parallel. `[…]` marks a gap, `(?)` marks doubt, and `…` stands for signs that are there but not understood. The poem as a whole is described in the encyclopedia entry [Sumerian Flood Story](/wiki/sumerian-flood-story/).

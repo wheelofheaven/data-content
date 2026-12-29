@@ -28,7 +28,7 @@ references = [
     { id = "atrahasis", locator = "Tablet I.i (the toil and the making); Tablet III (Ea's warning; the seven-day flood)" },
     { id = "epic-of-gilgamesh", locator = "Tablet XI, lines 8–206 (Utnapishtim's account of the flood)" },
     { id = "book-of-enoch", locator = "1 Enoch 6–11 (the Watchers' descent and teaching; the commission to Noah; the healing of the earth)" },
-    { title = "The Flood Story (the 'Eridu Genesis')", author = "ETCSL composite text c.1.7.4; M. Civil, in Lambert & Millard, *Atra-ḫasīs*", date = "1969" },
+    { title = "The Flood Story (the 'Eridu Genesis')", author = "A. Poebel, *Historical Texts* (PBS IV/1); M. Civil, in Lambert & Millard, *Atra-ḫasīs*", date = "1914; 1969" },
     { title = "Atra-ḫasīs: The Babylonian Story of the Flood", author = "W. G. Lambert & A. R. Millard", date = "1969" },
     { title = "The Babylonian Gilgamesh Epic: Introduction, Critical Edition and Cuneiform Texts", author = "A. R. George", date = "2003" },
     { title = "Genesis 1–15 (Word Biblical Commentary)", author = "Gordon J. Wenham", date = "1987" },
@@ -47,7 +47,7 @@ references = [
 # the {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
-    { content = "Der moderne Beiname — geprägt vom Assyriologen Thorkild Jacobsen — für die fragmentarische sumerische Flutkomposition, katalogisiert als ETCSL 1.7.4. Es ist die älteste erhaltene Fluterzählung, von der jedoch nur etwa ein Drittel des Textes überliefert ist." },
+    { content = "Der moderne Beiname — geprägt vom Assyriologen Thorkild Jacobsen — für die fragmentarische sumerische Flutkomposition, gefunden in Nippur. Es ist eine der ältesten erhaltenen Fluterzählungen, von der jedoch nur etwa ein Drittel des Textes überliefert ist." },
     { content = "Lücken in einem Text, wo die Tontafel zerbrochen oder ihre Zeichen unleserlich sind (Singular *Lacuna*). Die *Flood Story* ist als einige wenige erhaltene Blöcke überliefert, die durch lange Lücken getrennt sind, sodass die Erzählung über die Löcher hinweg gelesen werden muss." },
     { content = "Der *puḫru ilāni*, der versammelte Rat der Götter, ist das übliche Entscheidungsgremium der mesopotamischen Religion, dem Bürgerrat einer sumerischen Stadt nachgebildet. Große Akte — Königtum, Urteil, die Flut — werden von ihm ratifiziert. Die Hebräische Bibel bewahrt eine schwache Fassung des Motivs als *sod YHWH*, den 'Rat YHWHs'." },
     { content = "Wörtlich 'vor der Flut' (lateinisch *ante* + *diluvium*). In den mesopotamischen Königslisten bezeichnet es die Dynastien, denen die Sintflut ein Ende setzt." },
@@ -100,33 +100,19 @@ könnten, markiere ich die Grenze.
 
 Der fragmentarischste Zeuge zeigt zufällig die Knochen am deutlichsten. Die
 sumerische Komposition, die moderne Gelehrte
-{% <libref book="flood-story-woh"> %}*Flood Story*{% </libref> %} (die „Eridu Genesis",
-ETCSL c.1.7.4){{ <footnote id="1" /> }} nennen, ist nur in Lücken{{ <footnote id="2" /> }} überliefert — etwa hundertvierzig Zeilen
-gehen über ihre Tafel hinweg verloren —, aber wo sie lesbar ist, ist sie bis zur
+{% <libref book="flood-story-woh"> %}*Flood Story*{% </libref> %} (die „Eridu Genesis"){{ <footnote id="1" /> }} nennen, ist nur in Lücken{{ <footnote id="2" /> }} überliefert — etwa zwei Drittel ihrer Tafel sind verloren —, aber wo sie lesbar ist, ist sie bis zur
 Trockenheit prozedural. Das Königtum „steigt vom Himmel herab"; fünf Städte
-werden gegründet und *nach gemessenem Maß zugeteilt*, jede einem namentlich
-genannten Aufseher übergeben; Bewässerungskanäle werden angelegt. Dann wird eine
+werden gegründet und benannt, jede ihrer Gottheit übergeben; Kanäle werden angelegt. Dann wird eine
 Flut beschlossen, und der Text greift zum Vokabular eines Urteilsspruchs statt
 des Zorns.
 
-Die diagnostische Zeile ist die Warnung des Überlebenden (Segment C, Zeile 24):
+Die diagnostische Zeile ist die Warnung des Überlebenden (Kolumne 4, Zeile 9):
 
-{% <library book="flood-story-woh" chapter={1} verse={24} interlinear={true}> %}
-Es ist ein abgeschlossener Urteilsspruch; das Wort der Versammlung kann nicht widerrufen werden.
+{% <library book="flood-story-woh" chapter={1} verse={55} interlinear={true}> %}
+„Es ist ein abgeschlossener Urteilsspruch, das Wort der Versammlung [der Götter].
 {% </library> %}
 
-Das Sumerische hier ist Gerichtsvokabular: 𒁲𒌀𒆷 (*di-til-la*), ein *abgeschlossener
-Gerichtsfall*; *puḫrum*{{ <footnote id="3" /> }}, die *Versammlung*; *šu gi₄-gi₄ nu-ĝal₂*, „es gibt kein
-Zurückziehen der Hand" — keinen Widerruf. Die Entscheidung, die Menschheit zu
-fluten, hat die grammatische Gestalt eines ratifizierten Urteilsspruchs, der dem
-Bereich der Berufung entzogen ist. Die
-Begleitzeile (C:23) gibt den Inhalt des Urteils als *verhängtes Schicksal* an —
-das sumerische *nam tar*, „ein Schicksal schneiden" — über „die Saat der
-Menschheit". Und die Zeile, die folgt (C:26), rahmt die Folge in
-Verwaltungsbegriffen: „Sein Königtum, seine Amtszeit, ist herausgerissen
-worden." Die vorsintflutliche{{ <footnote id="4" /> }}
-politische Ordnung, einige Segmente zuvor *nach gemessenem Maß* eingerichtet,
-wird förmlich abgewickelt.
+Das Sumerische hier ist Gerichtsvokabular: 𒁲𒌀𒆷 (*di-til-la*), ein *abgeschlossener Gerichtsfall*; *bu-uḫ₂-ru-um*, das akkadische Lehnwort *puḫrum*{{ <footnote id="3" /> }}, die *Versammlung*. Die Entscheidung, die Menschheit zu fluten, hat die grammatische Gestalt eines ratifizierten Urteilsspruchs. Die Zeile davor gibt den Inhalt des Urteils an: „die Saat der Menschheit zu vernichten". Die zerbrochenen Zeilen danach nennen An und Enlil und dann „sein Königtum, seine Amtszeit". Das Verb ist verloren, aber der Gegenstand ist ein administrativer: die vorsintflutliche{{ <footnote id="4" /> }} politische Ordnung, die zwei Kolumnen zuvor eingerichtet wurde.
 
 Die babylonische Tradition macht den Rat ausdrücklich. In
 {% <library book="gilgamesh-woh" chapter={11} verse={14} verse_end={19} interlinear={true}> %}
@@ -171,8 +157,7 @@ an die Wand des Schilfzauns des Mannes, während dieser lauschend dabeisteht:
 > [Bringe] die Saat aller lebenden Wesen hinauf in das [Boot]."
 
 Der Kunstgriff des „Sprechens durch die Wand" ist mehr als die Ausschmückung
-eines Erzählers. Der hauseigene Kommentar zur parallelen sumerischen Zeile (C:19)
-identifiziert ihn als den üblichen mesopotamischen Warnungstropus, Eas Weg um das
+eines Erzählers. Auch die sumerische *Flood Story* kennt ihn (Kolumne 4, Zeile 4). Er ist der übliche mesopotamische Warnungstropus, Eas Weg um das
 Problem herum, das sein eigener Eid geschaffen hat. Er hat den Beschluss
 unterzeichnet; der Beschluss steht. Was er tut, ist, eine leise Rettung daneben
 laufen zu lassen, ein Mitglied desselben Gremiums, das gegen ein Urteil handelt,
