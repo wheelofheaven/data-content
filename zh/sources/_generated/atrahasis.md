@@ -2,6 +2,7 @@
 title = "Atrahasis"
 path = "/zh/sources/atrahasis/"
 template = "source-page.html"
+description = "The Old Babylonian flood narrative; closest pre-biblical parallel to Genesis 6–9."
 
 [extra]
 source_id = "atrahasis"
