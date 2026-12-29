@@ -81,11 +81,9 @@ It calls him “the one who ascended to heaven” and names a son who ruled afte
 The Sumerian King List says that after the Flood kingship was first in Kish.
 Etana is the thirteenth king there:{{ <cite id="3" text="[3]" title="ETCSL 2.1.1, lines 40–94" /> }}
 
-> Etana, the shepherd, the one who ascended to heaven,\
-> who ascended,\
-> who made all the lands secure,\
-> he was king; he ruled for 1500 years.\
-> ({% <libref book="sumerian-king-list-woh" chapter={1}> %}lines 64–67{% </libref> %})
+> Etana, the shepherd, who went up to heaven,\
+> who made all the lands firm, became king; he ruled 1,500 years.\
+> ({% <libref book="sumerian-king-list-woh" chapter={1}> %}ii:16–19{% </libref> %})
 
 Another copy gives him 635 years.
 The next king is “Balih, the son of Etana”, with 400 years.

@@ -33,7 +33,7 @@ references = [
     { id = "on-the-origin-of-watchers-a-comparative-study-of-the-antediluvian-wisdom-in-meso", locator = "pp. 277–320, especially 278–279", note = "Read directly. Amar Annus on the Mesopotamian sages and the Watchers." },
     { id = "enoch-and-the-growth-of-an-apocalyptic-tradition-cbqms-16", note = "James C. VanderKam's study of 1984. Cited through Orlov and Annus." },
     { title = "Enmeduranki and Related Matters, Journal of Cuneiform Studies 21", author = "W. G. Lambert", date = "1967", locator = "pp. 126–138", note = "The edition of the Enmeduranki text. Cited through Orlov and Annus." },
-    { title = "Sumerian King List", url = "/library/sumerian-king-list-woh/", locator = "lines 1–29", note = "Wheel of Heaven translation." },
+    { title = "Sumerian King List", url = "/library/sumerian-king-list-woh/", locator = "i:1–29", note = "Wheel of Heaven translation." },
     { title = "Berossus, Babyloniaca (fragments)", url = "/library/berossus-woh/", note = "Wheel of Heaven translation of the Greek and Armenian witnesses." },
     { id = "the-books-of-enoch-aramaic-fragments-of-qumr-n-cave-4-the-edition-that-proved-1-", note = "J. T. Milik's edition of the Aramaic fragments, 1976. Cited through Orlov." },
     { title = "Enoch's Walk with God Ends Badly in Babylonia, TheGemara.com", author = "Yishai Kiel", date = "2016", url = "https://thegemara.com/article/enochs-walk-with-god-ends-badly-in-babylonia/", note = "Read directly. On Targum Onqelos, the Babylonian Talmud and 3 Enoch." },
@@ -141,10 +141,10 @@ The older English word “translated” keeps the literal sense: carried across.
 ### Enmeduranki
 
 {% <claim type="direct"> %}Mesopotamian scribes also kept lists of rulers who lived before the flood, with reigns of enormous length, and in some of them the seventh place belongs to a king of Sippar, the city of the sun god.{% </claim> %}
-The {% <wiki slug="sumerian-king-list"> %}Sumerian King List{% </wiki> %} calls him Enmendurana:
+The {% <wiki slug="sumerian-king-list"> %}Sumerian King List{% </wiki> %} calls him Enmenduranna:
 
-> “In Zimbir, Enmendurana became king; … he ruled for 21000 years.”
-> ({% <libref book="sumerian-king-list-woh" chapter={1}> %}Sumerian King List, lines 26–27{% </libref> %}; Zimbir is the Sumerian name of Sippar)
+> “In Sippar Enmenduranna was king; he ruled 21,000 years.”
+> ({% <libref book="sumerian-king-list-woh" chapter={1}> %}Sumerian King List, i:26–27{% </libref> %})
 
 He is the seventh king in this version of the list.{{ <cite id="9" text="[9]" title="Sumerian King List, lines 1–29" /> }}
 {% <wiki slug="berossus"> %}Berossus{% </wiki> %}, a Babylonian priest who wrote a history in Greek in the early third century BCE, has him under Greek forms of the same name, Euedorachos or Edoranchus, again seventh of ten, but as a king from Pantibiblon and without a link to Sippar.{{ <cite id="10" text="[10]" title="Berossus, the Armenian king list" /> }}
