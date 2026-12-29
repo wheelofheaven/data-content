@@ -28,7 +28,7 @@ references = [
     { id = "atrahasis", locator = "Tablet I.i (the toil and the making); Tablet III (Ea's warning; the seven-day flood)" },
     { id = "epic-of-gilgamesh", locator = "Tablet XI, lines 8–206 (Utnapishtim's account of the flood)" },
     { id = "book-of-enoch", locator = "1 Enoch 6–11 (the Watchers' descent and teaching; the commission to Noah; the healing of the earth)" },
-    { title = "The Flood Story (the 'Eridu Genesis')", author = "ETCSL composite text c.1.7.4; M. Civil, in Lambert & Millard, *Atra-ḫasīs*", date = "1969" },
+    { title = "The Flood Story (the 'Eridu Genesis')", author = "A. Poebel, *Historical Texts* (PBS IV/1); M. Civil, in Lambert & Millard, *Atra-ḫasīs*", date = "1914; 1969" },
     { title = "Atra-ḫasīs: The Babylonian Story of the Flood", author = "W. G. Lambert & A. R. Millard", date = "1969" },
     { title = "The Babylonian Gilgamesh Epic: Introduction, Critical Edition and Cuneiform Texts", author = "A. R. George", date = "2003" },
     { title = "Genesis 1–15 (Word Biblical Commentary)", author = "Gordon J. Wenham", date = "1987" },
@@ -47,7 +47,7 @@ references = [
 # the {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
-    { content = "El apodo moderno —acuñado por el asiriólogo Thorkild Jacobsen— de la fragmentaria composición sumeria del diluvio catalogada como ETCSL 1.7.4. Es el relato del diluvio más antiguo que se conserva, aunque solo se preserva alrededor de un tercio de su texto." },
+    { content = "El apodo moderno —acuñado por el asiriólogo Thorkild Jacobsen— de la fragmentaria composición sumeria del diluvio hallada en Nippur. Es uno de los relatos del diluvio más antiguos que se conservan, aunque solo se preserva alrededor de un tercio de su texto." },
     { content = "Vacíos en un texto donde la tablilla de arcilla está rota o sus signos son ilegibles (en singular, *lacuna*). La *Historia del Diluvio* sobrevive como unos pocos bloques conservados separados por largas lagunas, de modo que la narración ha de leerse a través de los huecos." },
     { content = "El *puḫru ilāni*, el consejo reunido de los dioses, es el órgano decisorio estándar de la religión mesopotámica, modelado sobre la asamblea cívica de una ciudad sumeria. Los actos mayores —la realeza, el juicio, el diluvio— son ratificados por él. La Biblia hebrea conserva una versión tenue del motivo como el *sod YHWH*, el «consejo de YHWH»." },
     { content = "Literalmente «antes del diluvio» (del latín *ante* + *diluvium*). En las listas reales mesopotámicas designa las dinastías a las que el diluvio pone fin." },
@@ -100,31 +100,17 @@ pasa de lo que las palabras dicen a lo que podrían significar, marco la línea.
 El testigo más fragmentario resulta mostrar el esqueleto con mayor claridad. La
 composición sumeria que los estudiosos modernos llaman la
 {% <libref book="flood-story-woh"> %}*Historia del Diluvio*{% </libref> %} (la «Génesis de
-Eridú», ETCSL c.1.7.4){{ <footnote id="1" /> }} sobrevive solo en lagunas{{ <footnote id="2" /> }} —unas ciento cuarenta líneas
-perdidas a lo largo de su tablilla— pero donde es legible resulta procedimental
-hasta la sequedad. La realeza «desciende del cielo»; se fundan cinco ciudades y
-*se asignan por medida calibrada*, cada una entregada a un supervisor nombrado;
-se trazan canales de irrigación. Entonces se decide un diluvio, y el texto echa
+Eridú»){{ <footnote id="1" /> }} sobrevive solo en lagunas{{ <footnote id="2" /> }} —unos dos tercios de su tablilla se han perdido— pero donde es legible resulta procedimental
+hasta la sequedad. La realeza «desciende del cielo»; se fundan y se nombran cinco ciudades, cada una entregada a su dios; se trazan canales. Entonces se decide un diluvio, y el texto echa
 mano del vocabulario de un veredicto antes que del de la ira.
 
-La línea diagnóstica es la advertencia del superviviente (segmento C, línea 24):
+La línea diagnóstica es la advertencia del superviviente (columna 4, línea 9):
 
-{% <library book="flood-story-woh" chapter={1} verse={24} interlinear={true}> %}
-Es un veredicto concluido; la palabra de la asamblea no puede ser revocada.
+{% <library book="flood-story-woh" chapter={1} verse={55} interlinear={true}> %}
+«Es un veredicto concluido, la palabra de la asamblea [de los dioses].
 {% </library> %}
 
-El sumerio aquí es vocabulario forense: 𒁲𒌀𒆷 (*di-til-la*), un *caso judicial
-completado*; *puḫrum*{{ <footnote id="3" /> }}, la *asamblea*; *šu gi₄-gi₄ nu-ĝal₂*, «no hay
-retorno de la mano»: ninguna revocación. La decisión de inundar a la humanidad
-tiene la forma gramatical de un fallo ratificado que ha quedado fuera del alcance
-de toda apelación. La
-línea acompañante (C:23) enuncia el contenido del fallo como un *destino
-decretado* —el sumerio *nam tar*, «cortar un destino»— sobre «la simiente de la
-humanidad». Y la línea que sigue (C:26) enmarca la consecuencia en términos
-administrativos: «Su realeza, su periodo de mandato, ha sido arrancado». El orden
-político antediluviano{{ <footnote id="4" /> }},
-establecido *por medida calibrada* unos pocos segmentos antes, está siendo
-formalmente liquidado.
+El sumerio aquí es vocabulario forense: 𒁲𒌀𒆷 (*di-til-la*), un *caso judicial completado*; *bu-uḫ₂-ru-um*, el préstamo acadio *puḫrum*{{ <footnote id="3" /> }}, la *asamblea*. La decisión de inundar a la humanidad tiene la forma gramatical de un fallo ratificado. La línea anterior enuncia el contenido del fallo: «destruir la simiente de la humanidad». Las líneas rotas que siguen nombran a An y Enlil, y después «su realeza, su periodo de mandato». El verbo se ha perdido, pero el asunto es administrativo: el orden político antediluviano{{ <footnote id="4" /> }}, establecido dos columnas antes.
 
 La tradición babilónica explicita el consejo. En
 {% <library book="gilgamesh-woh" chapter={11} verse={14} verse_end={19} interlinear={true}> %}
@@ -166,9 +152,7 @@ al muro de la cerca de cañas del hombre mientras este escucha de pie:
 > Desdeña los bienes (?) y [conserva] la vida.
 > [Sube] a la [barca] la semilla de todo lo viviente.»
 
-El recurso de «hablar a través del muro» es más que un floreo del narrador. El
-comentario de la casa sobre la línea sumeria paralela (C:19) lo identifica como
-el tropo mesopotámico estándar de la advertencia, la manera de Ea de sortear el
+El recurso de «hablar a través del muro» es más que un floreo del narrador. La *Historia del Diluvio* sumeria también lo tiene (columna 4, línea 4). Es el tropo mesopotámico estándar de la advertencia, la manera de Ea de sortear el
 problema que su propio juramento ha creado. Él ha firmado el decreto; el decreto
 se mantiene. Lo que hace es ejecutar un rescate discreto en paralelo a él, un
 miembro de la misma junta actuando contra un fallo que no pudo bloquear. La

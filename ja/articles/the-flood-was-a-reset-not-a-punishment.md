@@ -28,7 +28,7 @@ references = [
     { id = "atrahasis", locator = "Tablet I.i (the toil and the making); Tablet III (Ea's warning; the seven-day flood)" },
     { id = "epic-of-gilgamesh", locator = "Tablet XI, lines 8–206 (Utnapishtim's account of the flood)" },
     { id = "book-of-enoch", locator = "1 Enoch 6–11 (the Watchers' descent and teaching; the commission to Noah; the healing of the earth)" },
-    { title = "The Flood Story (the 'Eridu Genesis')", author = "ETCSL composite text c.1.7.4; M. Civil, in Lambert & Millard, *Atra-ḫasīs*", date = "1969" },
+    { title = "The Flood Story (the 'Eridu Genesis')", author = "A. Poebel, *Historical Texts* (PBS IV/1); M. Civil, in Lambert & Millard, *Atra-ḫasīs*", date = "1914; 1969" },
     { title = "Atra-ḫasīs: The Babylonian Story of the Flood", author = "W. G. Lambert & A. R. Millard", date = "1969" },
     { title = "The Babylonian Gilgamesh Epic: Introduction, Critical Edition and Cuneiform Texts", author = "A. R. George", date = "2003" },
     { title = "Genesis 1–15 (Word Biblical Commentary)", author = "Gordon J. Wenham", date = "1987" },
@@ -47,7 +47,7 @@ references = [
 # the {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
-    { content = "ETCSL 1.7.4 として目録化された断片的なシュメール洪水詩につけられた現代の通称——アッシリア学者トルキル・ヤコブセンによる命名。現存する最古の洪水物語だが、本文のおよそ三分の一しか残っていない。" },
+    { content = "ニップルで見つかった断片的なシュメール洪水詩につけられた現代の通称——アッシリア学者トルキル・ヤコブセンによる命名。現存する最古級の洪水物語だが、本文のおよそ三分の一しか残っていない。" },
     { content = "粘土板が割れていたり記号が判読不能であったりするために本文に生じた欠落部（単数形は *lacuna*）。*洪水物語*は、長い欠落で隔てられた数個の保存ブロックとして伝わっており、物語は穴を跨いで読まねばならない。" },
     { content = "*puḫru ilāni*、すなわち集合した神々の評議会は、メソポタミア宗教における標準的な意思決定機関であり、シュメール都市の市民集会をかたどっている。王権、裁き、洪水といった重大な行為はこれによって裁可される。ヘブライ語聖書はこのモチーフのかすかな名残を *sod YHWH*、すなわち「ヤハウェの評議会」として保持している。" },
     { content = "文字どおりには「洪水の前」（ラテン語 *ante* + *diluvium*）。メソポタミアの王名表では、大洪水によって終わりを迎える諸王朝を指す。" },
@@ -95,27 +95,17 @@ footnotes = [
 ## 決定は怒りではなく評議会で下された
 
 最も断片的な証言が、たまたま骨格を最も明瞭に示してくれます。現代の学者が
-{% <libref book="flood-story-woh"> %}*洪水物語*{% </libref> %}（「エリドゥ創世記」、
-ETCSL c.1.7.4）{{ <footnote id="1" /> }}と呼ぶシュメールの作品は、欠落部{{ <footnote id="2" /> }}としてしか伝わっていません——その書板を通じておよそ百四十行が
-失われています——が、判読可能なところでは、無味乾燥なまでに手続き的です。
-王権は「天から降り」、五つの都市が建てられて*測量された目盛りによって割り
-当てられ*、それぞれが名指しの監督者に委ねられ、灌漑水路が敷かれます。そ
+{% <libref book="flood-story-woh"> %}*洪水物語*{% </libref> %}（「エリドゥ創世記」）{{ <footnote id="1" /> }}と呼ぶシュメールの作品は、欠落部{{ <footnote id="2" /> }}としてしか伝わっていません——その書板のおよそ三分の二が失われています——が、判読可能なところでは、無味乾燥なまでに手続き的です。
+王権は「天から降り」、五つの都市が建てられて名づけられ、それぞれがその神に委ねられ、水路が敷かれます。そ
 れから洪水が決定され、本文は怒りではなく評決の語彙に手を伸ばします。
 
-診断的な一行は、生存者への警告です（区分C、第24行）：
+診断的な一行は、生存者への警告です（第4欄、第9行）：
 
-{% <library book="flood-story-woh" chapter={1} verse={24} interlinear={true}> %}
-それは結審した評決である。集会の言葉は撤回することができない。
+{% <library book="flood-story-woh" chapter={1} verse={55} interlinear={true}> %}
+「それは結審した評決である。［神々の］集会の言葉である。
 {% </library> %}
 
-ここでのシュメール語は法廷の語彙です：𒁲𒌀𒆷（*di-til-la*）、*結審した訴訟*。
-*puḫrum*{{ <footnote id="3" /> }}、*集会*。*šu gi₄-gi₄ nu-ĝal₂*、「手を戻すことはない」——撤回はない。人類
-を洪水で滅ぼすという決定は、上訴の手の届かぬところへ移った裁可済みの裁定
-という文法的な形をもっています。対をなす一行（C:23）は、その裁定の内容を
-「人類の種」に対して*決定された運命*——シュメール語 *nam tar*、「運命を切る」
-——として述べます。そして続く一行（C:26）は、その帰結を行政的な言葉で枠
-づけます——「その王権、その任期は引き抜かれた」。数区分前に*測量された目盛
-りによって*設けられた洪水以前{{ <footnote id="4" /> }}の政治秩序は、いまや正式に解体されつつあります。
+ここでのシュメール語は法廷の語彙です：𒁲𒌀𒆷（*di-til-la*）、*結審した訴訟*。*bu-uḫ₂-ru-um*、すなわちアッカド語からの借用語 *puḫrum*{{ <footnote id="3" /> }}、*集会*。人類を洪水で滅ぼすという決定は、裁可済みの裁定という文法的な形をもっています。その前の一行は、裁定の内容を「人類の種を滅ぼす」と述べます。続く破損した行はアンとエンリルの名を挙げ、それから「その王権、その任期」と記します。動詞は失われていますが、主題は行政的なものです——二欄前で設けられた洪水以前{{ <footnote id="4" /> }}の政治秩序です。
 
 バビロニアの伝承は評議会を明示的にします。
 {% <library book="gilgamesh-woh" chapter={11} verse={14} verse_end={19} interlinear={true}> %}
@@ -156,10 +146,7 @@ ETCSL c.1.7.4）{{ <footnote id="1" /> }}と呼ぶシュメールの作品は、
 > 財（？）を退け、命を［保て］。
 > あらゆる生けるものの種を［舟］に［運び上げよ］。」
 
-「壁を通して語る」という仕掛けは、語り手の単なる装飾以上のものです。並行
-するシュメール語の一行（C:19）に関する内部注解は、これをメソポタミアの標
-準的な警告の常套句、すなわちエア自身の誓いが生み出した問題を回避するため
-のエアのやり方だと同定しています。彼は布告に署名した。布告は有効である。
+「壁を通して語る」という仕掛けは、語り手の単なる装飾以上のものです。シュメールの『洪水物語』にも同じ仕掛けがあります（第4欄4行）。これはメソポタミアの標準的な警告の常套句、すなわちエア自身の誓いが生み出した問題を回避するためのエアのやり方です。彼は布告に署名した。布告は有効である。
 彼がしていることは、その傍らで静かな救出を行うこと——同じ会議体の一員が、
 自分には阻止できなかった裁定に逆らって行動することなのです。警告は決して
 洪水を撤回しません。それは洪水と並行して働くのです。

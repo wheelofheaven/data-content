@@ -28,7 +28,7 @@ references = [
     { id = "atrahasis", locator = "Tablet I.i (the toil and the making); Tablet III (Ea's warning; the seven-day flood)" },
     { id = "epic-of-gilgamesh", locator = "Tablet XI, lines 8–206 (Utnapishtim's account of the flood)" },
     { id = "book-of-enoch", locator = "1 Enoch 6–11 (the Watchers' descent and teaching; the commission to Noah; the healing of the earth)" },
-    { title = "The Flood Story (the 'Eridu Genesis')", author = "ETCSL composite text c.1.7.4; M. Civil, in Lambert & Millard, *Atra-ḫasīs*", date = "1969" },
+    { title = "The Flood Story (the 'Eridu Genesis')", author = "A. Poebel, *Historical Texts* (PBS IV/1); M. Civil, in Lambert & Millard, *Atra-ḫasīs*", date = "1914; 1969" },
     { title = "Atra-ḫasīs: The Babylonian Story of the Flood", author = "W. G. Lambert & A. R. Millard", date = "1969" },
     { title = "The Babylonian Gilgamesh Epic: Introduction, Critical Edition and Cuneiform Texts", author = "A. R. George", date = "2003" },
     { title = "Genesis 1–15 (Word Biblical Commentary)", author = "Gordon J. Wenham", date = "1987" },
@@ -47,7 +47,7 @@ references = [
 # the {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
-    { content = "아시리아학자 토르킬트 야콥센이 붙인 현대의 별칭으로, ETCSL 1.7.4로 분류된 단편적인 수메르 홍수 작품을 가리킵니다. 현존하는 가장 오래된 홍수 서사이지만, 본문의 약 3분의 1만이 보존되어 있습니다." },
+    { content = "아시리아학자 토르킬트 야콥센이 붙인 현대의 별칭으로, 니푸르에서 발견된 단편적인 수메르 홍수 작품을 가리킵니다. 현존하는 가장 오래된 홍수 서사 가운데 하나이지만, 본문의 약 3분의 1만이 보존되어 있습니다." },
     { content = "점토판이 깨졌거나 그 기호를 판독할 수 없는 본문의 공백(단수형 *lacuna*). *홍수 이야기*는 긴 공백들로 분리된 몇 개의 보존된 단락으로 전해지므로, 서사는 그 구멍들을 가로질러 읽어야 합니다." },
     { content = "신들의 소집된 회의인 *puḫru ilāni*는 메소포타미아 종교의 표준적인 의사결정 기구로, 수메르 도시의 시민 회의를 본떴습니다. 주요 행위 — 왕권, 심판, 홍수 — 가 이 기구에 의해 비준됩니다. 히브리 성경은 이 모티프의 희미한 형태를 *sod YHWH*, 즉 'YHWH의 회의'로 보존합니다." },
     { content = "문자 그대로 '홍수 이전'(라틴어 *ante* + *diluvium*). 메소포타미아 왕명록에서 이는 대홍수가 종식시키는 왕조들을 가리킵니다." },
@@ -97,27 +97,17 @@ footnotes = [
 ## 그 칙령은 분노가 아니라 회의에서 내려진다
 
 가장 단편적인 증인이 마침 그 골격을 가장 분명하게 보여줍니다. 현대 학자들이
-{% <libref book="flood-story-woh"> %}*홍수 이야기*{% </libref> %}("에리두 창세기,"
-ETCSL c.1.7.4){{ <footnote id="1" /> }}라 부르는 수메르 작품은 공백{{ <footnote id="2" /> }} 속에서만 — 그 토판에 걸쳐 대략 백사십
-행이 소실된 채 — 전해지지만, 판독이 가능한 곳에서는 무미건조할 정도로
-절차적입니다. 왕권이 "하늘에서 내려온다." 다섯 도시가 세워지고 *측량된 척도에
-따라 할당되어*, 각각 거명된 감독관에게 맡겨집니다. 관개 수로가 놓입니다. 그런
+{% <libref book="flood-story-woh"> %}*홍수 이야기*{% </libref> %}("에리두 창세기"){{ <footnote id="1" /> }}라 부르는 수메르 작품은 공백{{ <footnote id="2" /> }} 속에서만 — 그 토판의 약 3분의 2가 소실된 채 — 전해지지만, 판독이 가능한 곳에서는 무미건조할 정도로
+절차적입니다. 왕권이 "하늘에서 내려온다." 다섯 도시가 세워지고 이름이 붙으며, 각각 그 신에게 맡겨집니다. 수로가 놓입니다. 그런
 다음 홍수가 결정되고, 본문은 분노가 아니라 판결의 어휘에 손을 뻗습니다.
 
-진단적인 행은 생존자의 경고이다(단락 C, 24행):
+진단적인 행은 생존자의 경고이다(4단 9행):
 
-{% <library book="flood-story-woh" chapter={1} verse={24} interlinear={true}> %}
-그것은 종결된 판결이다. 회의의 말은 번복될 수 없다.
+{% <library book="flood-story-woh" chapter={1} verse={55} interlinear={true}> %}
+“그것은 종결된 판결이다. [신들의] 회의의 말이다.
 {% </library> %}
 
-여기 수메르어는 법정 어휘입니다. 𒁲𒌀𒆷 (*di-til-la*), *완결된 소송*. *puḫrum*{{ <footnote id="3" /> }},
-*회의*. *šu gi₄-gi₄ nu-ĝal₂*, "손을 되돌림이 없다" — 번복 없음. 인류를
-범람시키기로 한 결정은 항소의 손길이 닿지 않는 곳으로 넘어간, 비준된 판결의
-문법적 형태를 지닙니다. 동반된 행(C:23)은 그 판결의 내용을 "인류의 종자"에
-대한 *선포된 운명* — 수메르어 *nam tar*, "운명을 자르다" — 으로 진술합니다.
-그리고 뒤따르는 행(C:26)은 그 결과를 행정적 용어로 틀 짓습니다. "그 왕권,
-그 재임 기간이 뽑혀 나갔다." 몇 단락 앞에서 *측량된 척도에 따라* 세워진
-홍수 이전{{ <footnote id="4" /> }}의 정치 질서가 공식적으로 해체되고 있습니다.
+여기 수메르어는 법정 어휘입니다. 𒁲𒌀𒆷 (*di-til-la*), *완결된 소송*. *bu-uḫ₂-ru-um*, 곧 아카드어 차용어 *puḫrum*{{ <footnote id="3" /> }}, *회의*. 인류를 범람시키기로 한 결정은 비준된 판결의 문법적 형태를 지닙니다. 바로 앞 행은 그 판결의 내용을 "인류의 종자를 멸하는 것"으로 진술합니다. 뒤따르는 깨진 행들은 안과 엔릴을 거명하고, 이어서 "그 왕권, 그 재임 기간"을 말합니다. 동사는 소실되었지만 주제는 행정적입니다. 두 단 앞에서 세워진 홍수 이전{{ <footnote id="4" /> }}의 정치 질서입니다.
 
 바빌로니아 전통은 그 회의를 명시합니다.
 {% <library book="gilgamesh-woh" chapter={11} verse={14} verse_end={19} interlinear={true}> %}
@@ -158,9 +148,7 @@ ETCSL c.1.7.4){{ <footnote id="1" /> }}라 부르는 수메르 작품은 공백{
 > 재산(?)을 물리치고 목숨을 [보전하라].
 > 모든 생물의 종자를 [배] 안으로 [실어 올려라]."
 
-"벽을 통해 말하기" 장치는 이야기꾼의 미사여구 이상입니다. 그에 대응하는
-수메르어 행(C:19)에 대한 자체 주해는 이를 표준적인 메소포타미아 경고
-관용구, 즉 에아 자신의 맹세가 만들어낸 문제를 우회하는 방법으로 봅니다. 그는
+"벽을 통해 말하기" 장치는 이야기꾼의 미사여구 이상입니다. 수메르의 *홍수 이야기*에도 같은 장치가 나옵니다(4단 4행). 이것은 표준적인 메소포타미아 경고 관용구, 즉 에아가 자신의 맹세가 만들어낸 문제를 우회하는 방법입니다. 그는
 칙령에 서명했습니다. 칙령은 유효합니다. 그가 하는 일은 그것과 나란히 조용한
 구조를 진행하는 것입니다 — 같은 위원회의 한 구성원이, 막을 수 없었던 판결에
 맞서 행동하는 것입니다. 그 경고는 결코 홍수를 무효화하지 않습니다. 그것은

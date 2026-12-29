@@ -24,7 +24,7 @@ references = [
     { id = "atrahasis", locator = "Tablet I.i (the toil and the making); Tablet III (Ea's warning; the seven-day flood)" },
     { id = "epic-of-gilgamesh", locator = "Tablet XI, lines 8–206 (Utnapishtim's account of the flood)" },
     { id = "book-of-enoch", locator = "1 Enoch 6–11 (the Watchers' descent and teaching; the commission to Noah; the healing of the earth)" },
-    { title = "The Flood Story (the 'Eridu Genesis')", author = "ETCSL composite text c.1.7.4; M. Civil, in Lambert & Millard, *Atra-ḫasīs*", date = "1969" },
+    { title = "The Flood Story (the 'Eridu Genesis')", author = "A. Poebel, *Historical Texts* (PBS IV/1); M. Civil, in Lambert & Millard, *Atra-ḫasīs*", date = "1914; 1969" },
     { title = "Atra-ḫasīs: The Babylonian Story of the Flood", author = "W. G. Lambert & A. R. Millard", date = "1969" },
     { title = "The Babylonian Gilgamesh Epic: Introduction, Critical Edition and Cuneiform Texts", author = "A. R. George", date = "2003" },
     { title = "Genesis 1–15 (Word Biblical Commentary)", author = "Gordon J. Wenham", date = "1987" },
@@ -43,7 +43,7 @@ references = [
 # the {{ <footnote id="N" /> }} markers in the prose. Distinct from the numbered
 # bibliographic references above.
 footnotes = [
-    { content = "The modern nickname — coined by the Assyriologist Thorkild Jacobsen — for the fragmentary Sumerian flood composition catalogued as ETCSL 1.7.4. It is the oldest surviving flood narrative, though only about a third of its text is preserved." },
+    { content = "The modern nickname — coined by the Assyriologist Thorkild Jacobsen — for the fragmentary Sumerian flood composition from Nippur. It is one of the oldest surviving flood narratives, though only about a third of its text is preserved." },
     { content = "Gaps in a text where the clay tablet is broken or its signs are illegible (singular *lacuna*). The *Flood Story* survives as a few preserved blocks separated by long lacunae, so the narrative has to be read across the holes." },
     { content = "The *puḫru ilāni*, the assembled council of the gods, is the standard decision-making body of Mesopotamian religion, modelled on the civic assembly of a Sumerian city. Major acts — kingship, judgement, the flood — are ratified by it. The Hebrew Bible keeps a faint version of the motif as the *sod YHWH*, the 'council of YHWH'." },
     { content = "Literally 'before the flood' (Latin *ante* + *diluvium*). In the Mesopotamian king-lists it names the dynasties that the deluge brings to an end." },
@@ -93,31 +93,27 @@ might mean, I mark the line.
 
 The most fragmentary witness happens to show the bones most clearly. The
 Sumerian composition modern scholars call the
-{% <libref book="flood-story-woh"> %}*Flood Story*{% </libref> %} (the "Eridu Genesis,"
-ETCSL c.1.7.4){{ <footnote id="1" /> }} survives only in lacunae{{ <footnote id="2" /> }} — roughly a hundred and forty lines
-lost across its tablet — but where it is legible it is procedural to the point
-of dryness. Kingship "descends from heaven"; five cities are founded and
-*assigned by gauged measure*, each handed to a named overseer; irrigation
-channels are laid. Then a flood is decided, and the text reaches for the
-vocabulary of a verdict rather than of anger.
+{% <libref book="flood-story-woh"> %}*Flood Story*{% </libref> %} (the "Eridu Genesis"){{ <footnote id="1" /> }} survives only in lacunae{{ <footnote id="2" /> }} — about two thirds of
+its tablet are lost — but where it is legible it is procedural to the point
+of dryness. Kingship comes down from heaven; five cities are founded and
+named, and each is handed to its god; canals are laid. Then a flood is
+decided, and the text reaches for the vocabulary of a verdict rather than of
+anger.
 
-The diagnostic line is the survivor's warning (segment C, line 24):
+The diagnostic line is the survivor's warning (column 4, line 9):
 
-{% <library book="flood-story-woh" chapter={1} verse={24} interlinear={true}> %}
-It is a concluded verdict; the word of the assembly cannot be revoked.
+{% <library book="flood-story-woh" chapter={1} verse={55} interlinear={true}> %}
+“It is a judgement passed, the word of the assembly [of the gods].
 {% </library> %}
 
 The Sumerian here is courtroom vocabulary: 𒁲𒌀𒆷 (*di-til-la*), a *completed
-court-case*; *puḫrum*{{ <footnote id="3" /> }}, the *assembly*; *šu gi₄-gi₄ nu-ĝal₂*, "there is no
-returning the hand" — no revocation. The decision to flood humanity has the
-grammatical shape of a ratified ruling that has passed out of the reach of
-appeal. The
-companion line (C:23) states the content of the ruling as a *destiny decreed* —
-the Sumerian *nam tar*, "to cut a destiny" — over "the seed of humankind." And
-the line that follows (C:26) frames the consequence in administrative terms:
-"Its kingship, its term of office, has been torn out." The antediluvian{{ <footnote id="4" /> }}
-political order, set up *by gauged measure* a few segments earlier, is being
-formally wound down.
+court-case*; *bu-uḫ₂-ru-um*, the Akkadian loanword *puḫrum*{{ <footnote id="3" /> }}, the
+*assembly*. The decision to flood humanity has the grammatical shape of a
+ratified ruling. The line before it states the content of the ruling:
+"to destroy the seed of humankind." The broken lines that follow name An and
+Enlil, and then "its kingship, its term of rule." The verb is lost, but the
+subject is an administrative one: the antediluvian{{ <footnote id="4" /> }} political order,
+set up two columns earlier.
 
 The Babylonian tradition makes the council explicit. In
 {% <library book="gilgamesh-woh" chapter={11} verse={14} verse_end={19} interlinear={true}> %}
@@ -132,7 +128,7 @@ Ninshiku-Ea [was under oath with them],
 The gods are introduced by their offices — counsellor, throne-bearer,
 canal-inspector — the way one would minute the members of a board. An oath
 binds all of them to the decision, the dissenter Ea included. This is the
-machinery the Sumerian text calls a *concluded verdict*: a collective decision,
+machinery the Sumerian text calls a *judgement passed*: a collective decision,
 formally bound, with the binding itself the fact that matters. When the Hebrew
 text inherits the scene it will collapse the assembly into a single actor, but
 the older strata agree that the flood is something a *body* decides, under
@@ -158,8 +154,8 @@ to his face. So he speaks past the oath, addressing the wall of the man's reed f
 > [Bring] the seed of every living thing up into the [boat]."
 
 The "talking through the wall" device is more than a storyteller's flourish.
-The in-house commentary on the parallel Sumerian line (C:19) identifies it as
-the standard Mesopotamian warning-trope, Ea's way around the problem his own
+The Sumerian *Flood Story* has it too: "By the wall I will speak a word to you" (column 4, line 4).
+It is the standard Mesopotamian warning-trope, Ea's way around the problem his own
 oath has created. He has signed the decree; the decree stands. What he does is
 run a quiet rescue alongside it, a member of the same board acting against a
 ruling he could not block. The warning never countermands the flood. It works
