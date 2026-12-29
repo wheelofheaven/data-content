@@ -35,7 +35,7 @@ references = [
     { id = "skinner-genesis-icc", locator = "pp. 134, 147–150, 153–154, 164, 167–168, 174–178", note = "Read directly in the first edition of 1910 (Internet Archive)." },
     { id = "heidel-gilgamesh-ot", locator = "pp. 245–246, 260–268", note = "Read directly in the open-access edition of the Institute for the Study of Ancient Cultures, University of Chicago (second edition, 1949)." },
     { title = "The Mesopotamian Origin of the Biblical Flood Story, TheTorah.com", author = "John Day", date = "2020", url = "https://www.thetorah.com/article/the-mesopotamian-origin-of-the-biblical-flood-story", note = "Read directly." },
-    { title = "The Flood Story (Sumerian)", url = "/library/flood-story-woh/", locator = "segments A to E", note = "Wheel of Heaven translation, made from the composite text of the Electronic Text Corpus of Sumerian Literature (c.1.7.4)." },
+    { title = "The Flood Story (Sumerian)", url = "/library/flood-story-woh/", locator = "columns 1 to 6", note = "Wheel of Heaven translation from the published copies of the tablet from Nippur." },
     { id = "atrahasis", locator = "Tablet II, column i, lines 1–8", note = "Wheel of Heaven translation of the Old Babylonian tablets. Only Tablet II is quoted; the course of the flood is told after Day." },
     { title = "Epic of Gilgamesh, Tablet XI", url = "/library/gilgamesh-woh/", locator = "lines 8–206", note = "Wheel of Heaven translation from the Nineveh tablets of the seventh century BCE, which prints the hero's name as Utnapishtim." },
     { title = "Berossus, Babyloniaca (fragments)", url = "/library/berossus-woh/", locator = "Polyhistor 32–48", note = "Wheel of Heaven translation of the Greek and Armenian witnesses." },
@@ -187,11 +187,11 @@ The dates are those of the surviving copies or, for Berossus and Genesis, of com
 The Sumerian version, of about 1600 BCE, is preserved only in part.{{ <cite id="4" text="[4]" title="Day 2020" /> }}
 What is left begins with the making of people and animals and the founding of five cities, the last of them Shuruppak.
 After a gap the gods have decided on a flood.
-Ziusudra, “the king, the gudug-priest”, stands by a wall and hears a voice: “It is a concluded verdict; the word of the \[assembly cannot be revoked\].”
-The storm sweeps over the land “for seven days and seven nights”.
-Then the sun god Utu comes out, and “Ziusudra cut an opening in the great boat.”
-He sacrifices an ox and sheep.
-The gods An and Enlil give him “life like (that of) a god” and settle him “in the land of Dilmun, the place where Utu rises” ({% <libref book="flood-story-woh"> %}Flood Story, segments C to E{% </libref> %}).{{ <cite id="5" text="[5]" title="The Flood Story, segments A–E" /> }}
+Ziusudra, “king and gudug-priest”, stands by a wall and hears a voice: “It is a judgement passed, the word of the assembly \[of the gods\].”
+The storm sweeps over the land “for seven days, for seven nights”.
+Then the sun god Utu comes out, and Ziusudra “pierced an opening(?) in the great boat”.
+He sacrifices oxen and sheep.
+He is given “life like a god’s” and settled in “a land of crossing(?), the land of Dilmun(?)” ({% <libref book="flood-story-woh"> %}Flood Story, columns 3 to 6{% </libref> %}).{{ <cite id="5" text="[5]" title="The Flood Story, columns 1 to 6" /> }}
 The preserved text gives no reason for the flood.
 
 ### Atra-ḫasīs

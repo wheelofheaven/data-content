@@ -40,7 +40,7 @@ references = [
     { id = "book-of-enoch", locator = "1 Enoch 106–107", note = "R. H. Charles's translation of 1917, used for the birth story." },
     { title = "Epic of Gilgamesh, Tablet XI", url = "/library/gilgamesh-woh/", locator = "lines 8–31; 142–206", note = "Wheel of Heaven translation from the Nineveh tablets, which prints the hero's name as Utnapishtim." },
     { id = "atrahasis", locator = "Tablet II, column i, lines 1–8", note = "Wheel of Heaven translation of the Old Babylonian tablets." },
-    { title = "The Flood Story (Sumerian)", url = "/library/flood-story-woh/", locator = "segments C, D and E", note = "Wheel of Heaven translation." },
+    { title = "The Flood Story (Sumerian)", url = "/library/flood-story-woh/", locator = "columns 3 to 6", note = "Wheel of Heaven translation from the published copies of the tablet from Nippur." },
     { title = "Berossus, Babyloniaca (fragments)", url = "/library/berossus-woh/", locator = "Polyhistor 32–48", note = "Wheel of Heaven translation of the Greek and Armenian witnesses." },
     { id = "heidel-gilgamesh-ot", locator = "chapter 4: 'The Hero of the Flood' (pp. 227–228), 'The Announcement of the Flood' (pp. 228–230), 'Divine Blessings' (pp. 257–258), 'The Problem of Dependence' and 'Concluding Remarks' (pp. 260–269)", note = "Read directly in an online transcription; page numbers from the scan of the second edition (1949) at the Institute for the Study of Ancient Cultures, University of Chicago." },
     { title = "The Mesopotamian Origin of the Biblical Flood Story, TheTorah.com", author = "John Day", date = "2020", url = "https://www.thetorah.com/article/the-mesopotamian-origin-of-the-biblical-flood-story", note = "Read directly. The case that Genesis depends on Atra-ḫasīs." },
@@ -224,8 +224,8 @@ In *Gilgamesh* the god Ea, bound by oath to keep the plan secret, speaks his war
 ### Differences
 
 **Rank.** The Mesopotamian heroes are rulers or great men.
-Ziusudra is “the king, the gudug-priest”, the holder of a temple office; Xisouthros is a king, and Uta-napishti a wealthy citizen of an ancient city.
-Noah has no city and no office.{{ <cite id="9" text="[9]" title="The Flood Story, segment C 11" /> }}{{ <cite id="heidel-gilgamesh-ot" text="[11]" title="Heidel, The Hero of the Flood" /> }}
+Ziusudra is “king and gudug-priest”, the holder of a temple office; Xisouthros is a king, and Uta-napishti a wealthy citizen of an ancient city.
+Noah has no city and no office.{{ <cite id="9" text="[9]" title="The Flood Story, column 3" /> }}{{ <cite id="heidel-gilgamesh-ot" text="[11]" title="Heidel, The Hero of the Flood" /> }}
 
 **Who decides and who saves.** In Mesopotamia the flood is decided among the great gods, with Enlil as its chief mover (An and Enlil together in the Sumerian text), and the hero is saved by another god acting against the decision.
 In *Atra-ḫasīs* the trouble begins with the noise of a growing humankind: “The noise of mankind has grown heavy on me. / Through their din I go without sleep” ({% <libref book="atrahasis-woh" chapter={2} verse={7}> %}*Atra-ḫasīs* II i 7–8{% </libref> %}).{{ <cite id="atrahasis" text="[8]" title="Atra-ḫasīs II i 1–8" /> }}
@@ -235,7 +235,7 @@ In Genesis one God decides, warns, shuts the door of the ark and remembers Noah,
 John Day, professor emeritus of Old Testament at the University of Oxford, describes the biblical story as the Mesopotamian one made monotheistic and moral.{{ <cite id="12" text="[12]" title="Day, section Noah and Atrahasis" /> }}
 
 **The end of the hero.** The Mesopotamian survivors leave ordinary human life.
-Of Ziusudra the Sumerian text says: “Life like (that of) a god they gave him”, and he is settled in the land of Dilmun ({% <libref book="flood-story-woh"> %}Flood Story E 7–11{% </libref> %}).
+Of Ziusudra the Sumerian text says: “Life like a god’s he gives him”, and he is settled in the land of Dilmun ({% <libref book="flood-story-woh" chapter={1} verse={82}> %}Flood Story, column 6{% </libref> %}).
 Enlil blesses Uta-napishti and his wife with the words “now let Utnapishtim and his wife become like us, the gods” (Gilgamesh XI 204).
 Xisouthros vanishes after his sacrifice, and a voice from the air says that he has gone to live with the gods ({% <libref book="berossus-woh" chapter={1}> %}Polyhistor 41–43{% </libref> %}).{{ <cite id="10" text="[10]" title="Berossus, Polyhistor 32–48" /> }}
 Noah's story ends with the words “and he died”.

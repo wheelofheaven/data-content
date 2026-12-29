@@ -44,7 +44,7 @@ references = [
     { title = "The Sumerian King List (Assyriological Studies 11)", author = "Thorkild Jacobsen", date = "1939", locator = "pp. 55–68", url = "https://isac-assets.s3.amazonaws.com/isac-publications/as11.pdf", note = "The section cited was read directly in the open-access edition of the Institute for the Study of Ancient Cultures, University of Chicago." },
     { title = "The Story of the Watchers as a Counter Narrative: Enochic Responses to the Authority of Mesopotamian Sages, Religions 15, 1024", author = "Amar Annus", date = "2024", url = "https://doi.org/10.3390/rel15091024", note = "Read in the open-access version. Y. S. Chen's thesis of 2012 on the flood in the King List is cited through it." },
     { title = "Deluge, First Things, 23 July 2014 (on Y. S. Chen, The Primeval Flood Catastrophe, Oxford University Press)", author = "Peter J. Leithart", date = "2014", url = "https://firstthings.com/deluge/", note = "Read directly. Chen's conclusion, from p. 254 of the book, is cited through this review." },
-    { title = "The Flood Story (Sumerian)", url = "/library/flood-story-woh/", locator = "segments B to E", note = "Wheel of Heaven translation, made from the composite text of the Electronic Text Corpus of Sumerian Literature (c.1.7.4)." },
+    { title = "The Flood Story (Sumerian)", url = "/library/flood-story-woh/", locator = "columns 2 to 6", note = "Wheel of Heaven translation from the published copies of the tablet from Nippur." },
     { id = "atrahasis", locator = "Tablet II, column i, lines 1–8", note = "Wheel of Heaven translation of the Old Babylonian tablets." },
     { title = "The Mesopotamian Origin of the Biblical Flood Story, TheTorah.com", author = "John Day", date = "2020", url = "https://www.thetorah.com/article/the-mesopotamian-origin-of-the-biblical-flood-story", note = "Read directly." },
     { title = "Berossus, Babyloniaca (fragments)", url = "/library/berossus-woh/", locator = "1:10–15; 1:30–48; 2:5–10; 4:25", note = "Wheel of Heaven translation of the Greek and Armenian witnesses." },
@@ -201,7 +201,7 @@ Y. S. Chen, in a study of the Mesopotamian flood traditions, concludes that they
 Mesopotamian scribes first spoke of the most ancient time as the time *after* the flood; the age before it was a later idea.{{ <cite id="14" text="[14]" title="Annus 2024, citing Chen 2012" /> }}
 
 The {% <wiki slug="sumerian-flood-story"> %}Sumerian flood story{% </wiki> %}, known from a copy of about 1600 BCE, names the same five cities.
-There too kingship “had descended from heaven”, and a king, Ziusudra, survives in a great boat.{{ <cite id="16" text="[16]" title="segments B to E" /> }}
+There too kingship “had come down from heaven”, and a king, Ziusudra, survives in a great boat.{{ <cite id="16" text="[16]" title="The Flood Story, columns 2 to 6" /> }}
 The Babylonian poem *{% <wiki slug="atrahasis"> %}Atra-ḫasīs{% </wiki> %}*, copied in the seventeenth century BCE, describes the same age as one of overcrowding: “The land had grown wide, the people had multiplied”, and their noise robs the god Enlil of sleep ({% <libref book="atrahasis-woh" chapter={2} verse={2}> %}Tablet II, lines 2–8{% </libref> %}).
 Its gods send the flood against noise, the God of Genesis against violence.{{ <cite id="atrahasis" text="[17]" title="Tablet II, lines 1–8" /> }}
 
