@@ -144,18 +144,18 @@ is, a political economy. It opens with
 for intelligence — and proceeds immediately to property:
 
 {% <library book="the-book-which-tells-the-truth" chapter={6} verse={7}> %}
-Your world is paralyzed by profit, and communism does not manage to give
-men a carrot sufficient for them to want to make efforts and to
-progress. You are born equal; that too is in the biblical writings. The
-power must make you be born approximately equal in fortune. … To avoid
-that, property must be abolished without, however, instituting
-communism. This world is not yours; that too is written in the Bible.
-You are only its tenants. Thus, all goods must be leased for forty-nine
-years. That abolishes the injustice of inheritances. Your inheritance,
-the inheritance of your children, is the whole world if you know how to
-organize yourselves to make it pleasant. This political orientation of
-humanity is not communism; it concerns itself with the future of
-humanity; call it Humanitarianism if you want to give it a name.
+Your world is paralyzed by profit, and communism does not manage to give men
+a carrot sufficient for them to want to make efforts and to progress. You
+are born equal; that too is in the biblical writings. Those in power must
+ensure that you are born roughly equal in fortune. … To avoid that, property
+must be abolished without, however, instituting communism. This world is not
+yours; that too is written in the Bible. You are only its tenants. Thus, all
+goods must be leased for forty-nine years. That abolishes the injustice of
+inheritances. Your inheritance, the inheritance of your children, is the
+whole world if you know how to organize yourselves to make it pleasant. This
+political orientation of humanity is not communism; it concerns itself with
+the future of humanity; call it Humanitarianism if you want to give it a
+name.
 {% </library> %}
 
 The mechanics are worked through with the patience of a mortgage
@@ -207,14 +207,14 @@ persons to live instead of serving to fatten a single person: the boss.
 {% </library> %}
 
 {% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={38}> %}
-No man must be at the service of another nor work for another against a
-salary. The machines can well do the chores and charge themselves with
-all the work, permitting man to consecrate himself to the only thing for
-which he is made: to think, to create, to blossom. … Work has nothing
-sacred when it is motivated by nothing other than the necessity of
-earning the wherewithal to live painfully; it is even terribly debasing
-to sell oneself, thus to sell one's life, in order to be able to eat by
-effecting work which simple machines can do.
+No man must be at the service of another nor work for another for a wage.
+The machines can well do the chores and charge themselves with all the work,
+permitting man to consecrate himself to the only thing for which he is made:
+to think, to create, to blossom. … Work has nothing sacred when it is
+motivated by nothing other than the necessity of earning the wherewithal to
+live painfully, it is even terribly debasing to sell oneself, thus to sell
+one's life in order to be able to eat by doing work that mere machines can
+do.
 {% </library> %}
 
 The Keys spell out the sequence. Everyone has the right to live
@@ -242,12 +242,12 @@ And the canon claims an exemplar. Asked about life on the creators' own
 world, Yahweh describes a civilization that has finished the program:
 
 {% <library book="the-book-which-tells-the-truth" chapter={7} verse={45}> %}
-All the people «work», but because they feel like it, given that there
-is no money among us. Thus, those who «work» do things that are always
-very well done, since they are done by vocation. Only the eternals have
-very precise missions, such as for example the surveillance of the
-electronic brains and of the computers dealing with the vital problems,
-like energy, food, organization, etc.
+All the people «work», but because they feel like it, given that there is no
+money among us. Thus, those who «work» do things that are always very well
+done, since they are done by vocation. Only the eternals have very precise
+missions, such as for example the supervision of the electronic brains and
+of the computers dealing with the vital problems, like energy, food,
+organization, etc.
 {% </library> %}
 
 On the home world, cities are single kilometer-scale structures designed
@@ -316,7 +316,7 @@ Set George's cut beside the canon's and the geometry is the same with a
 different radius. Both leave the fruits of work with the worker; both
 return the unearned base to the community. George draws the line at
 land. Humanitarianism draws it around everything — "stocks, gold,
-enterprises, ready money, buildings, everything that can have value"
+enterprises, cash, buildings, everything that can have value"
 ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={10}> %}TBWTT 6:10{% </libref> %})
 — and enforces it with a clock rather than a tax: the forty-nine-year
 reversion. Where George socializes a flow, the canon sunsets the stock.
@@ -642,7 +642,7 @@ useful, to be productive, to be proud." The canon: "Every being has the
 right to have enough to live even if he does not work"
 ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={98}> %}ETTMTTP 3:98{% </libref> %})
 — and work done under the whip of subsistence is "terribly debasing," a
-sale of one's life to do "work which simple machines can do"
+sale of one's life to do "work that mere machines can do"
 ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={38}> %}ETTMTTP 2:38{% </libref> %}).
 The manifesto insists technological change "increases" the need for
 human work and sanctifies the machine that runs on markets forever. The
@@ -824,8 +824,8 @@ arrived at the golden age.
   {% <wiki slug="paradism"> %}Paradism{% </wiki> %}, and
   {% <wiki slug="geniocracy"> %}geniocracy{% </wiki> %} entries, for the
   doctrinal content this article reads comparatively — and the
-  {% <wiki slug="new-commandments"> %}New Commandments{% </wiki> %} entry
-  for the seven-part program they belong to.
+{% <wiki slug="new-commandments"> %}New Commandments{% </wiki> %} entry for the wider set of commandments they belong
+to.
 - The {% <wiki slug="cyberparadism"> %}Cyberparadism{% </wiki> %} entry, for
   the contemporary aesthetic movement — the Eight Laws and Six Signs —
   through which the abundance program circulates as a visual culture.

@@ -11,9 +11,9 @@ claim_type = "inferred"
 core_claim_ids = ["woh-claim-0057"]
 core_versions = { woh-claim-0057 = "0.2.0" }
 editorial_pass = "2026-05"
-summary = "Four weeks after Release 03, the U.S. Department of War posted Release 04 at war.gov/UFO: 40 files — 14 documents, 19 videos, 4 audio recordings, and 3 images — from the War Department, NASA, the CIA, the FBI, and, for the first time, the Department of Energy. The two headline files share a subject: nuclear-weapons sites. A newly declassified transcript records a 1949 Los Alamos conference at which Manhattan Project physicists — Edward Teller, Norris Bradbury, and meteor expert Lincoln LaPaz among them — tried and failed to explain the 'green fireballs' seen over the lab; an Energy Department file documents a September 2015 airspace intrusion over the Pantex nuclear-weapons plant near Amarillo, Texas. The corpus registers Release 04 as context for reading the canon, not as a sign — including its nuclear subject, which touches the atomic threshold of 1945 that the canon treats as the opening of the present era, without being evidence about it."
+summary = "Four weeks after Release 03, the U.S. Department of War posted Release 04 at war.gov/UFO: 40 files — 14 documents, 19 videos, 4 audio recordings, and 3 images — from the War Department, NASA, the CIA, the FBI, and the Department of Energy. The two headline files share a subject: nuclear-weapons sites. A newly declassified transcript records a 1949 Los Alamos conference at which Manhattan Project physicists — Edward Teller, Norris Bradbury, and meteor expert Lincoln LaPaz among them — tried and failed to explain the 'green fireballs' seen over the lab; an Energy Department file documents a September 2015 airspace intrusion over the Pantex nuclear-weapons plant near Amarillo, Texas. The corpus registers Release 04 as context for reading the canon, not as a sign — including its nuclear subject, which touches the atomic threshold of 1945 on the eve of the present era, without being evidence about it."
 filed_under = "The Context of the Present"
-cross_reference = "Age of Aquarius, §III and §IX"
+cross_reference = "Age of Aquarius, §III and §XI"
 canon_links = [
     { title = "Age of Aquarius", path = "/timeline/age-of-aquarius/" },
     { title = "PURSUE", path = "/wiki/pursue/" },
@@ -33,13 +33,13 @@ sources = [
 ]
 +++
 
-*Filed under: The Context of the Present. Cross-reference: [Age of Aquarius](/timeline/age-of-aquarius/), §III and §IX. Previous dispatches: [PURSUE Release 01](/news/pursue-release-01-uap-files/), [PURSUE Release 02](/news/pursue-release-02-spheres-and-transmedium/), [PURSUE Release 03](/news/pursue-release-03-multi-agency-and-international/).*
+*Filed under: The Context of the Present. Cross-reference: [Age of Aquarius](/timeline/age-of-aquarius/), §III and §XI. Previous dispatches: [PURSUE Release 01](/news/pursue-release-01-uap-files/), [PURSUE Release 02](/news/pursue-release-02-spheres-and-transmedium/), [PURSUE Release 03](/news/pursue-release-03-multi-agency-and-international/).*
 
 ## What was released
 
-On July 10, 2026 — four weeks after Release 03 — the United States Department of War posted the fourth tranche of declassified records under the **[Presidential Unsealing and Reporting System for UAP Encounters (PURSUE)](/wiki/pursue/)** at war.gov/UFO. The release contains **40 files: 14 documents, 19 videos, 4 audio recordings, and 3 images**, drawn from the War Department, NASA, the CIA, the FBI, and — appearing as a named contributor for the first time — the **Department of Energy**.
+On July 10, 2026 — four weeks after Release 03 — the United States Department of War posted the fourth tranche of declassified records under the **[Presidential Unsealing and Reporting System for UAP Encounters (PURSUE)](/wiki/pursue/)** at war.gov/UFO. The release contains **40 files: 14 documents, 19 videos, 4 audio recordings, and 3 images**, drawn from the War Department, NASA, the CIA, the FBI, and the **Department of Energy**, which had also supplied files to Release 02.
 
-That last addition is the tranche's defining structural feature. Where Release 03's news was the arrival of the civilian intelligence and law-enforcement agencies, Release 04's is the arrival of the **custodian of the nation's nuclear-weapons complex**. And the two files the Department and mainstream coverage lead with both take that complex as their setting.
+That last contributor gives the tranche its character: it is the **custodian of the nation's nuclear-weapons complex**. The two files the Department and mainstream coverage lead with both take that complex as their setting.
 
 {{ <figure src="news/pursue-04-los-alamos-conference-1949" alt="Typewritten first page of a 1949 U.S. Atomic Energy Commission conference transcript on aerial phenomena observed over Los Alamos." caption="The scientists' own words: the first page of the declassified transcript of the 1949 Los Alamos conference on aerial phenomena, at which Manhattan Project physicists debated the “green fireballs” over the atomic laboratory and reached no conventional explanation. Source: U.S. Atomic Energy Commission, via U.S. Department of War / PURSUE Release 04 — public domain (17 U.S.C. §105)." /> }}
 
@@ -65,11 +65,11 @@ The release's three images are a single sequence — the three frames the *Colum
 
 {{ <figure src="news/pursue-04-sts80-1996-3" alt="NASA orbital photograph from the 1996 STS-80 mission, frame 3 of 3, showing the same unidentified object." caption="STS-80, frame 3 of 3. Source: NASA, via PURSUE Release 04 — public domain." /> }}
 
-The Department's framing is continuous with the first three tranches: every item is catalogued as an **unresolved case**. Chief Pentagon spokesman Sean Parnell characterized the release as "not the last disclosure under the president's executive order," with further files to follow on the established rolling cadence.
+The Department's framing is continuous with the first three tranches: every item is catalogued as an **unresolved case**. CBS News reported, citing the Pentagon, that this was "not the last disclosure under the president's executive order"; chief Pentagon spokesman Sean Parnell said that the department and its partners were "actively working on the next release of UAP files."
 
 ## What this is, in plain terms
 
-**Source claim.** Release 04 extends the multi-agency program to the Department of Energy and, with it, to the DOE's distinctive record category: incidents at nuclear-weapons installations. The cadence — now four releases across roughly nine weeks — has held. The archival floor holds at 1949, matching Release 03's Cascade Mountains material, but the new 1949 file is of a different character: a full conference transcript of the atomic-weapons scientific leadership, rather than a single item of correspondence.
+**Source claim.** Release 04 brings the Department of Energy's distinctive record category to the front: incidents at nuclear-weapons installations. The cadence — now four releases across roughly nine weeks — has held. The file of 1949 joins Release 03's Cascade Mountains material of the same year, but it is of a different character: a full conference transcript of the atomic-weapons scientific leadership, rather than a single item of correspondence.
 
 **Comparative observation.** The green-fireball episode is not new to the historical record; it is one of the better-documented early UAP cases, investigated at the time under the designation Project Twinkle and long discussed in the ufological literature. What Release 04 adds is the **primary transcript** of the scientists' own deliberation, under Atomic Energy Commission signature, in indexed and downloadable form. Its evidentiary value is documentary: it establishes what the Los Alamos leadership said to one another, not what the fireballs were.
 
@@ -77,9 +77,9 @@ Two cautions belong in the same breath as the nuclear framing. First, nuclear-we
 
 ## Where this sits in the Wheel of Heaven framework
 
-The [Age of Aquarius](/timeline/age-of-aquarius/) chapter lists the sequence of official UAP engagements among the changes that make up [the context of the present](/timeline/age-of-aquarius/) (§IX), and treats them as context, not signs. Release 04 belongs to that context. But this tranche touches the chapter at a second point as well — **§III, the atomic threshold of 1945**.
+The [Age of Aquarius](/timeline/age-of-aquarius/) chapter lists the sequence of official UAP engagements among the changes that make up [the context of the present](/timeline/age-of-aquarius/) (§XI), and treats them as context, not signs. Release 04 belongs to that context. But this tranche touches the chapter at a second point as well — **§III, the atomic threshold of 1945**.
 
-**Wheel of Heaven interpretation, marked as such.** The corpus's reading of the Aquarian age gives the atomic threshold of 1945 a load-bearing role. On that reading, the Trinity test and the Hiroshima and Nagasaki detonations are not merely one technological milestone among several; they are the **specific marker of civilizational maturity** that opened the age — the moment humanity first acquired "the capacity to destroy itself," and with it, on the alliance's assessment, "the moral standing of an adult civilization" ([Age of Aquarius](/timeline/age-of-aquarius/), §III). The alliance's stated concern across the source material is precisely whether humanity will turn that capacity to productive or to destructive ends (§XI).
+**Wheel of Heaven interpretation, marked as such.** The corpus's reading of the Aquarian age gives the atomic threshold of 1945 a load-bearing role. On that reading, the Trinity test and the Hiroshima and Nagasaki detonations are the **specific marker of civilizational maturity** that preceded the age, counted from 1946 — the moment humanity first acquired the power to destroy itself, and with it, on the corpus's reading, came of age ([Age of Aquarius](/timeline/age-of-aquarius/), §III). The alliance's stated concern across the source material is precisely whether humanity will turn that capacity to productive or to destructive ends (§IX).
 
 The coincidence of subject is plain. Release 04's anomalies cluster at the **birthplace of the bomb** (Los Alamos, 1948–49) and its **present custodial site** (Pantex, 2015), and the canon makes the bomb the hinge of the present era. The corpus records the coincidence and stops there. The canon does not say that the Elohim watched the weapons sites, and the corpus does not read the green fireballs — four years after Trinity, over the laboratory that built it — as a sign of the age or as its creators' attention made visible.
 
@@ -89,7 +89,7 @@ None of this converts an unresolved case into a resolved one, and none of it is 
 
 ## Where this sits in the broader trajectory
 
-**Wheel of Heaven interpretation, marked as such.** Four releases on a held cadence, with the contributing-agency roster now reaching from the Pentagon and the intelligence community through NASA to the Department of Energy, describe a program that is broadening rather than tapering. The DOE's inclusion is significant beyond its file count: it brings the nuclear-weapons complex — historically the most classified institutional domain in the U.S. government — into the same public release channel as the rest.
+**Wheel of Heaven interpretation, marked as such.** Four releases on a held cadence, with contributors from the Pentagon and the intelligence community through NASA to the Department of Energy, describe a program that is keeping its breadth. The DOE's part is significant beyond its file count: it brings the nuclear-weapons complex — historically the most classified institutional domain in the U.S. government — into the same public release channel as the rest.
 
 **Open question.** The Department's framing across four tranches has stayed within sensor data, operator and witness reporting, and archival historical material. Whether the program will advance toward the deeper material alleged in the 2023 congressional testimony — craft retrievals, biological remains, reverse-engineering programs — remains unknown. The corpus will track Release 05 when it appears.
 
@@ -97,7 +97,7 @@ None of this converts an unresolved case into a resolved one, and none of it is 
 
 | Date | Event | Status |
 |---|---|---|
-| 1945, Jul 16 | Trinity test at Alamogordo; the atomic threshold the canon treats as the opening of the present era | confirmed |
+| 1945, Jul 16 | Trinity test at Alamogordo; the atomic threshold, in the year before the canon's year one | confirmed |
 | 1948–49 | "Green fireballs" over Los Alamos and the New Mexico–West Texas region; Project Twinkle era | now archival, released in PURSUE Release 04 |
 | 1949 | Los Alamos conference of atomic scientists (Teller, Bradbury, LaPaz) fails to explain the fireballs | per Release 04 (AEC transcript) |
 | 1973, Dec 13 | Contact between Raël and the alliance officer at Puy-de-Lassolas | per Raëlian source |
@@ -111,12 +111,12 @@ None of this converts an unresolved case into a resolved one, and none of it is 
 | 2026, May 8 | [PURSUE Release 01](/news/pursue-release-01-uap-files/) posted at war.gov/UFO | previous dispatch |
 | 2026, May 22 | [PURSUE Release 02](/news/pursue-release-02-spheres-and-transmedium/) posted at war.gov/UFO | previous dispatch |
 | 2026, Jun 12 | [PURSUE Release 03](/news/pursue-release-03-multi-agency-and-international/) posted at war.gov/UFO | previous dispatch |
-| **2026, Jul 10** | **PURSUE Release 04 posted at war.gov/UFO — first Department of Energy tranche; nuclear-site focus** | **today** |
+| **2026, Jul 10** | **PURSUE Release 04 posted at war.gov/UFO — nuclear-site focus, with Department of Energy files** | **today** |
 | 2026 → ongoing | Further releases anticipated on continuing cadence | scheduled |
 
 ## Source tensions and unresolved issues
 
-1. **The unresolved-case framing remains in force.** No Release 04 item is characterized by the Department as confirmed non-conventional, and the corpus does not so characterize them. The tranche's structural development — the Energy Department's entry, and the nuclear-site subject matter — is independent of any verdict on the individual cases.
+1. **The unresolved-case framing remains in force.** No Release 04 item is characterized by the Department as confirmed non-conventional, and the corpus does not so characterize them. The tranche's main feature, its nuclear-site subject matter, is independent of any verdict on the individual cases.
 
 2. **Selection effects at nuclear sites are real.** The concentration of Release 04's headline cases at weapons installations coincides with the canon's emphasis on the atomic threshold, and it is also consistent with the mundane fact that such installations are watched more closely than anywhere else. {% <claim type="inferred" id="woh-claim-0057"> %}The corpus does not treat the clustering as evidence for the framework.{% </claim> %}
 

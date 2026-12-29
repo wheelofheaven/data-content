@@ -15,18 +15,20 @@ article_type = "explainer"
 category = "Comparative"
 author = "Zara Zinsfuss"
 author_slug = "zara-zinsfuss"
-summary = "For roughly the first Islamic century, the mosques do not face Mecca. On Dan Gibson's survey of the oldest datable sanctuaries, their qibla walls point north — to Petra, the abandoned Nabataean capital in southern Jordan. That single archaeological claim sits at the centre of a convergence: Mecca is absent from Ptolemy's map of Arabia; the earliest Ka'ba measurements describe an irregular four-sided structure that matches an altar in Petra, not a cube; the grammar and script of the Qur'an descend from Nabataean Aramaic, not from any Hijazi Bedouin dialect; and the earliest sources call the new religion not 'Islam' but the *Ḥanīfiyyah* — 'the religion of Abraham.' This Explainer works through each strand in turn, gives the principal critic (David A. King) his own voice, and then reads the whole through the Wheel of Heaven frame: as one more turn of the Abrahamic-restoration cycle the corpus already tracks — a movement that understood itself, explicitly, as the recovery of a lost original religion through the line of Hagar and Ishmael."
+summary = "For roughly the first Islamic century, the mosques do not face Mecca. On Dan Gibson's survey of the oldest datable sanctuaries, their qibla walls point north — to Petra, the abandoned Nabataean capital in southern Jordan. That single archaeological claim sits at the centre of a convergence: Mecca is absent from Ptolemy's map of Arabia; the earliest Ka'ba measurements describe an irregular four-sided structure that matches an altar in Petra, not a cube; the script of the Qur'an descends from Nabataean Aramaic, and one scholar derives its Arabic from the Nabataeans as well; and the early tradition calls the religion restored by Muhammad the *Ḥanīfiyyah* — 'the religion of Abraham.' This Explainer works through each strand in turn, gives the principal critic (David A. King) his own voice, and then reads the whole through the Wheel of Heaven frame: as one more turn of the Abrahamic-restoration cycle the corpus already tracks — a movement that understood itself, explicitly, as the recovery of a lost original religion through the line of Hagar and Ishmael."
 keywords = ["Petra", "Mecca", "qibla", "Dan Gibson", "Hanafiyya", "Nabataeans", "religion of Abraham", "Qur'anic Arabic", "Islamic origins", "Ishmael"]
 references = [
     { id = "the-book-which-tells-the-truth", locator = "'The Truth' chapter, 'The Sacrifice of Abraham' (Abraham as tested, recruited figure of the recovery)" },
     { id = "let-the-stones-speak", locator = "The principal statement of the qibla, Mecca-antiquity, Ka'ba-measurement, and name-migration arguments" },
     { id = "qur-anic-geography", locator = "The four-rivers reconstruction of Ptolemy's Arabia; the geographical case" },
     { id = "early-islamic-qiblas", locator = "The underlying mosque-orientation dataset (also the online Qibla Tool)" },
-    { id = "qibla-accuracy-schumm-goldstein", locator = "Statistical test: early qiblas consistent with intentional Petra orientation, error growing with distance" },
+    { title = "How Accurately Could Early (622–900 C.E.) Muslims Determine the Direction of Prayers (Qibla)?, Religions 11/3, article 102", author = "Walter R. Schumm", date = "2020", url = "https://www.mdpi.com/2077-1444/11/3/102", locator = "Statistical test: on Gibson's assumptions most early qiblas lie within five degrees of their target; accuracy not related to distance; the Negev mosques" },
+    { title = "A Statistical Assessment of Early Islamic History and the Qibla: Comparing the Theories of David King and Dan Gibson, Open Access Journal of Archaeology and Anthropology 3/1", author = "Walter R. Schumm and Zvi Goldstein", date = "2021", url = "https://nabataea.net/media/01explore/08FoundingIslam/SchummJuly2021.pdf", locator = "Gibson's theory fits sites before 900, above all before 725; King's fits most later ones" },
+    { title = "The Damascus Psalm Fragment: Middle Arabic and the Legacy of Old Ḥigāzī", author = "Ahmad Al-Jallad", date = "2020", url = "https://isac.uchicago.edu/publications/damascus-psalm-fragment-middle-arabic-and-legacy-old-higazi", locator = "pp. 57–66: the consonantal text of the Qur'an classed as Old Hijazi" },
     { id = "from-petra-back-to-makka", locator = "King's folk-astronomical 'sacred geography' counter-model — the principal scholarly rejection" },
     { id = "mecca-and-macoraba", locator = "Al-ʿUṣūr al-Wusṭā 26 (2018): no secure evidence for Mecca's antiquity; the Macoraba identification dismantled" },
     { id = "on-the-origin-of-quranic-arabic", locator = "Qur'anic Arabic descends from Nabataean Arabic; the al- article and rasm evidence" },
-    { id = "graeco-arabica-southern-levant", locator = "Epigraphic basis: the Aramaic script of the Nabataeans 'casts a clear Arabic shadow'" },
+    { id = "graeco-arabica-southern-levant", locator = "Epigraphic basis: the Arabic spoken by the Nabataeans, seen through their Aramaic and Greek texts" },
     { id = "the-life-of-muhammad-ibn-ishaq", locator = "Guillaume's translation, pp. 98–103: the four seekers of the Hanafiyya" },
     { id = "akhbar-makka", locator = "The irregular four-sided Ka'ba measurements" },
     { id = "the-history-of-al-tabari", locator = "Vols. XXI–XXIII (the Marwanid civil war): Ibn al-Zubayr's siege, al-Ḥajjāj, the Ka'ba rebuilding" },
@@ -70,12 +72,13 @@ That is one claim, and it is contested. What makes it worth a long essay is
 that it does not stand alone. It arrives braided together with three others:
 that Mecca is missing from the ancient geography of Arabia; that the earliest
 recorded measurements of the Ka'ba describe an irregular four-sided structure
-rather than a cube; and that the language and the very alphabet of the Qur'an
-descend from the Aramaic of the Nabataeans rather than from any dialect of the
-Hijaz. Underneath all four sits a fifth observation, the one the Wheel of
-Heaven corpus cares about most: that the earliest sources do not call the new
-religion *Islām* at all. They call it the *Ḥanīfiyyah* — the religion of
-Abraham.
+rather than a cube; and that the alphabet of the Qur'an, and on one view
+its language too, comes from the Nabataeans rather than from the Hijaz.
+Underneath all four sits a fifth observation, the one the Wheel of
+Heaven corpus cares about most: that beside *Islām*, the name the
+received Qur'an gives the religion in 3:19, the early tradition has
+another. It calls what Muhammad restores the *Ḥanīfiyyah* — the religion
+of Abraham.
 
 This Explainer works through the strands one at a time, because each is
 independently contestable and the argument lives or dies on whether they
@@ -144,15 +147,22 @@ structure and the practice point in two different directions, because the
 structure is older than the change of mind.
 
 The single most important external check on this came from outside Gibson's own
-work. The statisticians Walter R. Schumm and Zvi Goldstein took his raw
-orientation data and ran them through formal analysis, asking whether the early
-qiblas behaved like a set of measurements aimed at a target or like noise. Their
-peer-reviewed conclusion was that, under Gibson's assumptions, the early mosque
-qiblas are statistically consistent with intentional orientation toward Petra,
-with the scatter widening as distance from the target grows — exactly the
-signature one expects from a real but imperfect aiming method applied over
-increasing range. The statistics do not prove the history; they test whether the
-data have the shape the history requires, and they find that they do.
+work. In 2020 the social scientist Walter R. Schumm took his raw
+orientation data and ran them through formal analysis, asking whether
+the early qiblas behaved like a set of measurements aimed at a target or
+like noise. His peer-reviewed conclusion was that, under Gibson's
+assumptions, more than four in five of sixty early qiblas lie within
+five degrees of their target, with errors scattered evenly on both sides
+of zero and no larger for distant mosques than for near ones. Under
+King's assumptions the same buildings look far less exact. In 2021
+Schumm and Zvi Goldstein compared the two theories directly and found
+that Gibson's works well for sites older than 900, above all for those
+built before 725, and King's for most later ones. The statistics do not
+prove the history, and both studies rest on Gibson's own measurements;
+they test whether the data have the shape the history requires, and they
+find that they do. Schumm reports a contrary case too: a dozen small
+early mosques in the Negev whose walls "clearly do not point toward
+Petra," and point roughly toward Mecca.
 
 ## How could they aim at a city they could not see?
 
@@ -174,16 +184,15 @@ east–west, and its perpendicular runs true north–south, to within a fraction
 a degree. From an accurate set of cardinal directions, a builder who knows the
 *direction* of a distant place — preserved as tradition, as a bearing carried by
 travellers along the well-trodden caravan roads, or as a star that rises over it
-— can lay out a wall to that bearing with surprising fidelity. The method
-degrades predictably with distance, which is exactly why Gibson's far-flung
-mosques in Morocco and Central Asia scatter more widely around Petra than the
-nearby ones do, and why Schumm and Goldstein found error growing with range
-rather than staying flat or random.
+— can lay out a wall to that bearing with surprising fidelity. A bearing
+laid out in this way serves a far mosque as well as a near one, and
+Schumm in fact found no loss of accuracy with distance.
 
 The point is not that the early builders were geometers. It is that orienting a
 wall toward a remembered distant place is a solved problem of practical surveying
-that long predates Islam, and that the error-with-distance pattern in the data is
-the fingerprint of such a method honestly applied. King reads the same inability
+that long predates Islam, and that errors small and even on both sides
+of the target are what such a method, honestly applied, would leave
+behind. King reads the same inability
 to compute great circles as proof that the builders could not have aimed at
 anything precise and so fell back on his many star-and-wind schemes. The dispute
 is not over whether seventh-century people could do spherical trigonometry — both
@@ -212,8 +221,11 @@ between *Macoraba* and *Makka* does not hold. Gibson adds the cartographic
 argument: when Ptolemy's known distortions of Arabia are corrected by
 re-projecting his coordinates against rivers and sites that *can* be located,
 Macoraba does not fall where Mecca is, and no Ptolemaic city falls at Mecca's
-coordinates. The city that the tradition makes the immemorial navel of the world
-leaves no trace in the ancient geography that records its supposed neighbours.
+coordinates. The city that the tradition makes the immemorial navel of
+the world leaves no trace in the ancient geography that records its
+supposed neighbours. It is named in Arabic poems ascribed to the sixth
+and seventh centuries, which survive only through later Islamic
+tradition.
 
 This is a negative argument, and negative arguments are weaker than positive
 ones — absence of evidence is not, by itself, evidence of absence. But it does
@@ -259,8 +271,12 @@ and defeated him. The literary tradition places this siege at Mecca in the
 Hijaz. Gibson places it at Petra, and points to physical traces: at the
 structure Brown University's excavators named the Great Temple, the doors and
 gaps were barricaded for defence, and stores of catapult stones — the
-ammunition of a trebuchet bombardment — were recovered nearby and remain in the
-site's storerooms. On his reconstruction the Black Stone, the sacred object at
+ammunition of a trebuchet bombardment — were recovered nearby and remain
+in the site's storerooms. The excavators count some four hundred of
+them, and their report of 2005 dates most, provisionally, to the second
+century CE, when they served as fill beneath a floor; a siege of the
+seventh century is not the only way to explain them. On his
+reconstruction the Black Stone, the sacred object at
 the centre of the rite, was carried south during the chaos of the war, around
 65–70 AH, to keep it out of the besieging Umayyad armies; and where the Stone
 went, the holy city's *identity* followed — its name, its pilgrimage stations,
@@ -316,8 +332,10 @@ already become standard, written by a people so habituated to Aramaic that their
 *Arabic* rarely surfaces in the inscriptional record under its own name. Where
 the *al-* article does appear before Islam, a striking share of those
 inscriptions are in Nabataean script; and the Nabataean *rasm*{{ <footnote id="4" /> }},
-the consonantal skeleton, repeatedly agrees with the Qur'an. In al-Jallad's
-phrase, the Aramaic script of the Nabataeans "casts a clear Arabic shadow."
+the consonantal skeleton, repeatedly agrees with the Qur'an. Al-Jallad
+himself draws the line elsewhere: he classes the consonantal text of the
+Qur'an as Old Hijazi, the Arabic of the Hijaz, so that the script came
+from the Nabataeans and the language did not.
 
 Durie himself surfaces the tension that makes this strand matter, and he does
 not hide it. Qur'an 14:4 has God send every messenger "in the language of his
@@ -339,14 +357,14 @@ that al-Ḥajjāj added the vowel-pointing raises the possibility that the point
 fixed an Arabic reading over an older Aramaic one. Luxenberg's method is sharply
 rejected across much of mainstream Qur'anic studies, and the corpus flags it as
 the most speculative thread in the bundle. It shares the Aramaic-substrate
-premise with the far better-grounded Durie–al-Jallad argument, and it is
+premise with Durie's far better-grounded argument, and it is
 included as a possibility under examination, not as support.
 
 ## The name before the name
 
 Strip away the geography and the masonry for a moment and ask what the new
-religion called itself. The answer, in the earliest layer of the tradition, is
-not *Islām*.
+religion called itself. The received Qur'an answers *Islām* (3:19). The
+early tradition preserves a second answer.
 
 Ibn Isḥāq's biography{{ <footnote id="7" /> }} preserves a story set *before*
 Muhammad's mission. Four men of the Quraysh — Waraqa ibn Nawfal, ʿUbayd Allāh
@@ -412,17 +430,17 @@ What the frame notices is that the corpus has seen this shape before. The Wheel
 of Heaven reading of {% <wiki slug="abraham"> %}Abraham{% </wiki> %} does not treat
 him as the founder of a new faith. It treats him as a figure *recruited* after
 the Sodom intervention — the tested, verified leader around whom a diminished
-lineage was reorganised, the founder of a recovery program. The corpus states,
-in the Abraham entry, that the Abrahamic lineage "continues to produce
-alliance-cultivated traditions across subsequent ages." The pattern is
+lineage was reorganised, the founder of a recovery program. On this
+reading the Abrahamic lineage goes on producing such traditions in later
+ages. The pattern is
 restoration: each major tradition reaching back to re-establish an original it
 believes the previous custodians corrupted.
 
-The Hanafiyya is that pattern naming itself out loud. A movement whose own
-earliest self-description is "the recovery of the religion of Abraham," set
-around an altar attributed to Abraham and Ishmael, transmitted through the line
-the {% <wiki slug="abraham"> %}Abraham{% </wiki> %} entry already flags as the branch
-the alliance "protects" and invests in alongside the covenant line — this is not
+The Hanafiyya is that pattern naming itself out loud. A movement that
+described itself as the recovery of the religion of Abraham, set
+around an altar attributed to Abraham and Ishmael, transmitted through
+the line of {% <wiki slug="abraham"> %}Abraham{% </wiki> %}'s other son, who is promised a great nation beside
+the covenant line — this is not
 a new datum the corpus has to strain to fit. It is the corpus's own thesis
 appearing in seventh-century dress.
 
@@ -434,12 +452,12 @@ inventions. The Hanafiyya states that logic from the inside — older than Judai
 and Christianity, recovered rather than founded.
 
 The second is **the operational lexicon carried by language**. The
-{% <wiki slug="muhammad"> %}Muhammad{% </wiki> %} entry already notes that the Qur'an
-preserves vocabulary cognate with the Hebrew operational terms the corpus
+Qur'an preserves vocabulary cognate with the Hebrew operational terms
+the corpus
 tracks: *malak* beside *mal'akh* (messenger), *rūḥ* beside *ruaḥ* (spirit,
 breath), *sakīna* beside *shekhinah*. Those cognates run through
-Aramaic.{{ <footnote id="10" /> }} If the Qur'an's language descends from
-Nabataean Aramaic, then the new scripture inherited the older record's
+Aramaic.{{ <footnote id="10" /> }} If Durie is right and the Qur'an's language descends from
+Nabataean Arabic, then the new scripture inherited the older record's
 operational words through the same channel that carried its alphabet — the
 {% <wiki slug="nabataeans"> %}Nabataeans{% </wiki> %}, an Arab people literate in the
 language of {% <wiki slug="jesus"> %}Jesus{% </wiki> %} and of Second-Temple Jewry.
@@ -526,7 +544,8 @@ Gibson's method rather than a fact about the builders' intentions.
 
 The exchange is genuine and unresolved. King's critique runs to a
 monograph-length treatment; Gibson devotes a chapter of *Let the Stones Speak*
-to answering it, and Schumm and Goldstein add a statistical appendix. Gibson's
+to answering it, and Schumm and Goldstein have since compared the two
+theories on the same buildings. Gibson's
 counter is that King's model multiplies alignment-schemes until it can
 accommodate almost any orientation — that a theory able to fit every mosque
 predicts none of them — and that it carries an uncomfortable implication: that
@@ -557,7 +576,7 @@ judgment on Petra.
 
 The strength of the Petra hypothesis is not in any single strand, each of which
 a specialist can contest. It is in the convergence — the way an archaeologist
-counting qibla walls, a statistician testing scatter, a cartographer
+counting qibla walls, a social scientist testing scatter, a cartographer
 re-projecting Ptolemy, a historian reading al-Azraqī's tape measure, and a
 linguist tracing the *al-* article all end up pointing at the same abandoned
 city in southern Jordan, for reasons that have nothing to do with one another.

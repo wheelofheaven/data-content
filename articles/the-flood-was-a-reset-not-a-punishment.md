@@ -292,7 +292,7 @@ Now the flood arrives, and Enoch frames it with a vocabulary no other witness
 makes so explicit. It is *remediation*. The commission to {% <wiki slug="noah"> %}Noah{% </wiki> %} and the
 commission to clean up are given in the same breath:
 
-{% <library book="book-of-enoch-woh" chapter={10} verse={2} interlinear={true}> %}
+{% <library book="book-of-enoch-woh" chapter={10} verse={2} verse_end={3} interlinear={true}> %}
 Say to him in my name: Hide yourself; and reveal to him that an end is coming, for the whole earth is perishing, and a flood is about to come upon the whole earth and will destroy everything that is in it. And teach him how he may escape, and his offspring will remain for all the generations of eternity.
 {% </library> %}
 

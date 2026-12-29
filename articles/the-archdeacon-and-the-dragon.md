@@ -19,7 +19,7 @@ summary = "In 2020 a serving archdeacon of the Anglican Church in Australia publ
 keywords = ["Paul Wallis", "Escaping from Eden", "Akhekh", "Yahweh", "Elohim", "affrication", "Joshua 24", "divine council", "neo-euhemerism", "Biglino method", "paleocontact", "serpent", "dragon"]
 references = [
     # — The canon under comparison —
-    { id = "the-book-which-tells-the-truth", locator = "Chapter 1, ¶53 ('We are men like you'); Chapter 2, 'The Truth' (¶22: the dragons/dinosaurs; ¶¶28–39: Eden, the scientific books, the serpent faction and its exile; ¶58: the Flood; ¶78: the pardon); Chapter 3 (¶¶248–254: Satan and Job; ¶251: 'Elohim… those come from the sky'; ¶¶271–272: the undersea bases and Isaiah 27:1); Chapter 7, ¶56 (Yahweh president of the Council of the Eternals)" },
+    { id = "the-book-which-tells-the-truth", locator = "Chapter 1, ¶53 ('We are men like you'); Chapter 2, 'The Truth' (¶22: the dragons/dinosaurs; ¶¶28–39: Eden, the scientific books, the serpent faction and its exile; ¶58: the Flood; ¶78: the pardon); Chapter 3 (¶¶248–254: Satan and Job; ¶251: 'Elohim… those who came from the sky'; ¶¶271–272: the undersea bases and Isaiah 27:1); Chapter 7, ¶56 (Yahweh president of the Council of the Eternals)" },
     { id = "extraterrestrials-took-me-to-their-planet", locator = "the second message; Satan's Council role and the post-Flood transformation of contact" },
     { id = "intelligent-design-message-from-the-designers", locator = "the consolidated English edition of the three books" },
 
@@ -270,20 +270,15 @@ told in the cuneiform tablets."
 
 A reader of this project will recognize every element of this. The canon
 stated the plural reading, as received explanation rather than as
-hypothesis, in 1974 — *"Elohim in Hebrew is the plural of Eloha"* is among
-its most repeated observations, and its gloss on the word is functional
-rather than etymological: *"Elohim, that means literally «those come from
-the sky»"*
-({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={251}> %}TBWTT 3:251{% </libref> %}).
-Jean Sendy had built the philological case in French by 1969; Biglino
-rebuilt it from the Hebrew in 2010; the project's own
-{% <wiki slug="list-of-etymological-readings"> %}catalog of etymological
-readings{% </wiki> %} carries the whole apparatus. What Wallis adds is
+hypothesis, in 1974 — *"Elohim, in Hebrew, is the plural of Eloha"*
+({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={21}> %}TBWTT 5:21{% </libref> %}) — and it glosses the word as a statement of origin:
+*"Elohim means literally «those who came from the sky» in Hebrew"*
+({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={251}> %}TBWTT 3:251{% </libref> %}). Jean Sendy had built the philological case in French by
+1968; Biglino rebuilt it from the Hebrew in 2010; the site's
+{% <wiki slug="list-of-etymological-readings"> %}list of etymological readings{% </wiki> %} sets the dictionaries beside both. What
+Wallis adds is
 *provenance*: the same reading, reached from inside the seminary, by a man
-trained to resist it, who documents his resistance step by step. The corpus's wiki already registers him in exactly these
-terms — "the principal Anglophone popularizer of the Biglino-adjacent
-approach," who "extends the philological method to the broader Christian
-textual tradition." On the plurality itself, it is worth saying clearly,
+trained to resist it, who documents his resistance step by step. On the plurality itself, it is worth saying clearly,
 even mainstream scholarship is closer to Wallis than casual readers
 assume: the divine council{{ <footnote id="8" /> }} — Psalm 82's assembly of
 elohim, Deuteronomy 32:8–9's division of the nations among the sons of
@@ -569,14 +564,12 @@ politics inside it:
 
 The canon's {% <wiki slug="council-of-the-eternals"> %}Council of the
 Eternals{% </wiki> %} carries the same internal politics, with named
-positions: the {% <wiki slug="satan"> %}Satan{% </wiki> %} faction, "opposed to
-the creation of other intelligent beings on a planet as close as Earth"
+positions: the {% <wiki slug="satan"> %}Satan{% </wiki> %} faction, who "have always condemned the creation
+of other intelligent beings on a planet as close as Earth"
 ({% <libref book="the-book-which-tells-the-truth" chapter={3} verse={251}> %}TBWTT 3:251{% </libref> %});
 the Lucifer faction, wanting the humans educated as peers; and
-{% <wiki slug="yahweh"> %}Yahweh{% </wiki> %} presiding between them. It is
-worth recording that the corpus's own Satan entry already credits *The
-Eden Conspiracy* with "substantial Satan–Lucifer disentanglement content":
-Wallis, like the canon and like the academic historians of the devil,
+{% <wiki slug="yahweh"> %}Yahweh{% </wiki> %} presiding between them. Wallis, like the canon and like the
+academic historians of the devil,
 refuses the late conflation of the Eden serpent with the Job prosecutor —
 a distinction on which Second Temple scholarship happens to agree with
 both of them.
@@ -622,10 +615,9 @@ or Brontosaurs, and so on.
 {% </library> %}
 
 — while {% <claim type="framework" id="woh-claim-0022"> %}the Bible's *figurative* serpent-and-dragon language attaches, in
-the canon's reading, to the exiled Lucifer faction.{% </claim> %} The corpus's
-{% <wiki slug="dragons"> %}dragons{% </wiki> %} and
-{% <wiki slug="serpent"> %}serpent{% </wiki> %} entries sort the world's
-serpent-lore into two clusters — chaos-serpents (Tiamat, Apophis,
+the canon's reading, to the exiled Lucifer faction.{% </claim> %} The world's
+{% <wiki slug="dragons"> %}dragon{% </wiki> %} and {% <wiki slug="serpent"> %}serpent{% </wiki> %} lore can be sorted, on the site's reading, into two
+clusters — chaos-serpents (Tiamat, Apophis,
 {% <wiki slug="leviathan"> %}Leviathan{% </wiki> %}) preserving memory of
 pre-creation conditions and oceanic catastrophe, and wisdom-serpents
 (Quetzalcoatl, the Nagas, the caduceus) preserving memory of the exiled
@@ -728,12 +720,9 @@ The corpus's lineage runs Sendy (1963–1974), von Däniken (1968), Vorilhon
 the newest entrant and the most theologically credentialed person ever to
 work this seam: a man who spent three decades inside the interpretive
 institution the tradition critiques, and who documents the exit with the
-institution's own tools. The project's wiki already cites him across a
-dozen entries — Eden, Serpent, Lucifer, Satan, Theomachy — and its
-verdict on *The Eden Conspiracy* is on record: "broadly compatible with
-the corpus's reading; the principal accessible recent treatment." Nothing
-in this article revises that verdict. What this closer reading adds is the
-texture of the compatibility: the agreement holds at the load-bearing
+institution's own tools. His reading is broadly compatible with the
+site's own, and a closer look shows the texture of that compatibility:
+the agreement holds at the load-bearing
 joints — the plural, the enclosure, the prohibition-as-policy, the
 dissenting faction, the council, the edit — and the disagreement is
 principled, concerning the cast of characters and what, if anything,

@@ -391,7 +391,7 @@ preserves the same institution in a psalm the corpus has examined repeatedly
 in its {% <wiki slug="plurality-of-gods"> %}plurality readings{% </wiki> %}:
 
 {% <library book="psalms" chapter={82} verse={1}> %}
-God standeth in the assembly of God, he judgeth among the gods.
+God standeth in the congregation of God; He judgeth among the gods.
 {% </library> %}
 
 The parallel must be handled with the discipline it deserves. These are not
@@ -610,9 +610,9 @@ the same history: a small, technologically advanced civilisation — the
 Elohim, whose {% <wiki slug="council-of-the-eternals"> %}Council of the
 Eternals{% </wiki> %} under {% <wiki slug="yahweh"> %}Yahweh{% </wiki> %} governed
 the Earth project — its internal factional conflict, and the long cultural
-digestion of both by the humans who witnessed them. The corpus develops
-that reading systematically in the
-{% <wiki slug="theomachy"> %}Theomachy{% </wiki> %} entry: {% <claim type="framework" id="woh-claim-0008"> %}the war between an
+digestion of both by the humans who witnessed them. The {% <wiki slug="theomachy"> %}Theomachy{% </wiki> %} entry
+sets the traditions side by side and states that reading: {% <claim type="framework" id="woh-claim-0008"> %}the war
+between an
 older displaced generation of divine figures and a younger established
 pantheon, preserved from Greece to Mesoamerica, is read as common memory of
 the Council-Serpentine conflict{% </claim> %} — the political-military struggle that runs
@@ -773,7 +773,7 @@ right, no tradition on Earth was ever able to forget.
 
 - [*The East Face of Homer*](/articles/the-east-face-of-homer/) — the second half of this pair: the corridor of Near Eastern transmission behind the strata excavated here, what the borrowing can and cannot prove, and the canon's reading of Greece inside the Elohimian sphere.
 - [*The Rain Over Helicon*](/articles/the-rain-over-helicon/) — the method audit behind both: how M. L. West grades a comparative case across Hesiod, Homer, poetic craft, and the contact routes, and where documented transmission stops and the framework reading begins.
-- The {% <wiki slug="theomachy"> %}Theomachy{% </wiki> %} entry develops the corpus's full reading of the battle-of-the-gods pattern, including the Titanomachy and Gigantomachy sections summarised here.
+- The {% <wiki slug="theomachy"> %}Theomachy{% </wiki> %} entry surveys the battle-of-the-gods pattern across the traditions, the Titanomachy and the Gigantomachy included, and states this site's reading of it.
 - [*The Book Closest to the Truth*](/articles/the-book-closest-to-the-truth/) examines the canonical passage (TBWTT 5:54) on which this article's speculative layer rests.
 - [*Watchers and the Nephilim*](/articles/watchers-and-the-nephilim/) treats the human-divine interbreeding material in its biblical and Enochic forms.
 - [*Anunnaki and the Elohim*](/articles/anunnaki-and-the-elohim/) performs this article's exercise for Mesopotamia.

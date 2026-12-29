@@ -13,7 +13,7 @@ core_versions = { woh-claim-0057 = "0.2.0" }
 editorial_pass = "2026-05"
 summary = "The U.S. Department of War opened a public portal at war.gov/UFO with the first tranche of declassified UAP records — sensor returns, operator reports, and a 1972 Apollo 17 frame. The Wheel of Heaven corpus registers the release as context for reading the canon, not as a sign: no released file is evidence for the framework, whose anticipated contact is official, conditional, and undated."
 filed_under = "The Context of the Present"
-cross_reference = "Age of Aquarius, §IX"
+cross_reference = "Age of Aquarius, §XI"
 canon_links = [
     { title = "Age of Aquarius", path = "/timeline/age-of-aquarius/" },
     { title = "PURSUE", path = "/wiki/pursue/" },
@@ -25,7 +25,7 @@ canon_links = [
 sources = [
     { title = "PURSUE portal — Release 01 documents and statements", url = "https://www.war.gov/UFO", outlet = "U.S. Department of War", date = "2026-05-08" },
     { title = "Truth Social post on PURSUE Release 01", url = "https://truthsocial.com/", outlet = "Donald J. Trump", date = "2026-05-08" },
-    { title = "Truth Social directive instructing Department of War to begin file release", url = "https://truthsocial.com/", outlet = "Donald J. Trump", date = "2025-11-19" },
+    { title = "Truth Social post announcing the release of government UAP files", url = "https://truthsocial.com/", outlet = "Donald J. Trump", date = "2026-02-19" },
     { title = "Statement from Secretary of War Pete Hegseth on PURSUE program", url = "https://www.war.gov/UFO", outlet = "U.S. Department of War", date = "2026-05-08" },
     { title = "Coverage of war.gov/UFO release", outlet = "NBC News", date = "2026-05-08" },
     { title = "Coverage of war.gov/UFO release", outlet = "CNN", date = "2026-05-08" },
@@ -34,11 +34,11 @@ sources = [
 ]
 +++
 
-*Filed under: The Context of the Present. Cross-reference: [Age of Aquarius](/timeline/age-of-aquarius/), §IX.*
+*Filed under: The Context of the Present. Cross-reference: [Age of Aquarius](/timeline/age-of-aquarius/), §XI.*
 
 ## What was released
 
-On the morning of May 8, 2026, the United States Department of War — the renamed cabinet department formerly known as the Department of Defense — opened a public portal at **war.gov/UFO** and posted the first tranche of declassified records, photographs, and video from the federal government's holdings on Unidentified Anomalous Phenomena (UAP). The portal is the public face of a multi-agency program designated the **[Presidential Unsealing and Reporting System for UAP Encounters](/wiki/pursue/)**, abbreviated PURSUE, operating under direction of the Office of the Director of National Intelligence (ODNI) and coordinating, by the Department's own description, "dozens of agencies and the review of tens of millions of records, many existing only on paper, spanning many decades."
+On the morning of May 8, 2026, the United States Department of War — the renamed cabinet department formerly known as the Department of Defense — opened a public portal at **war.gov/UFO** and posted the first tranche of declassified records, photographs, and video from the federal government's holdings on Unidentified Anomalous Phenomena (UAP). The portal is the public face of a multi-agency program designated the **[Presidential Unsealing and Reporting System for UAP Encounters](/wiki/pursue/)**, abbreviated PURSUE, run by the Department of War with the support of the Office of the Director of National Intelligence (ODNI) and coordinating, by the Department's own description, "dozens of agencies and the review of tens of millions of records, many existing only on paper, spanning many decades."
 
 Release 01 contains imagery and reporting drawn from:
 
@@ -67,7 +67,7 @@ The Department's choice of model deserves note. Mainstream coverage on the day o
 
 ## Where this sits in the Wheel of Heaven framework
 
-The [Age of Aquarius](/timeline/age-of-aquarius/) chapter, in §IX ("The Context of the Present"), lists the post-2017 sequence of official UAP engagements among the changes that separate the present moment from the cultural conditions of 1973, when the Raël contact inaugurated the Aquarian-age revelatory mission. The chapter treats those changes as context, not as signs. The May 8 release belongs to that context. The contact the canon anticipates is a different kind of event: official, received at an embassy, conditional on humanity's own choice, and undated.
+The [Age of Aquarius](/timeline/age-of-aquarius/) chapter, in §XI ("The Competition and the Lights in the Sky"), lists the post-2017 sequence of official UAP engagements among the changes that separate the present moment from the cultural conditions of 1973, when the Raël contact inaugurated the Aquarian-age revelatory mission. The chapter treats those changes as context, not as signs. The May 8 release belongs to that context. The contact the canon anticipates is a different kind of event: official, received at an embassy, conditional on humanity's own choice, and undated.
 
 **Wheel of Heaven interpretation.** Three observations follow from locating the PURSUE release within the corpus's existing framework.
 
@@ -81,7 +81,7 @@ This last point is significant. The release is structured as an *open inquiry*, 
 
 ## Where this sits in the broader trajectory
 
-**Wheel of Heaven interpretation, marked as such.** The corpus has, in the Age of Aquarius chapter, treated the contemporary geopolitical environment as one of "unusual tension and unusual opportunity, with the conditions for both catastrophic failure and transformative success simultaneously present." The catastrophic-failure pole is, in the corpus's framework, an unconstrained great-power conflict — a possibility the Aquarian-age section explicitly identifies in connection with the 1945 acquisition of nuclear weapons and the species' continuing capacity for self-destruction. The transformative-success pole is the canon's alternative: a humanity unified and wise enough to receive its creators at the embassy the corpus treats in §VIII of the same chapter.
+**Wheel of Heaven interpretation, marked as such.** The corpus has, in the Age of Aquarius chapter, treated the present as a time of tension and of opportunity at once, in which humanity can fail catastrophically or succeed. The catastrophic-failure pole is, in the corpus's framework, an unconstrained great-power conflict — a possibility the Aquarian-age section explicitly identifies in connection with the 1945 acquisition of nuclear weapons and the species' continuing capacity for self-destruction. The transformative-success pole is the canon's alternative: a humanity unified and wise enough to receive its creators at the embassy the corpus treats in §VIII of the same chapter.
 
 The corpus does not read political developments as tilting the present toward either pole; the canon frames a choice, not a forecast. What can be said of the PURSUE release is narrower: it reduces the asymmetry between official knowledge and public knowledge, it commits the state to continuing transparency, and it does so in a form (institutional, multi-agency, rolling) that is harder to reverse than a one-time release would be. The corpus registers this without claiming that any single administration's broader policy can be reduced to its UAP posture. Administrations are coalitions; their policies are mixed; their effects are produced over time and assessed only in retrospect. Those are facts about a government program. The corpus does not read them as advancing the return, which stays conditional and undated.
 
@@ -97,7 +97,7 @@ The corpus does not read political developments as tilting the present toward ei
 | 2021, Jun 25 | ODNI Preliminary Assessment on UAP delivered to Congress | confirmed |
 | 2022, Jul 15 | All-domain Anomaly Resolution Office (AARO) established | confirmed |
 | 2023, Jul 26 | Congressional UAP hearing; Grusch, Graves, Fravor testimony | confirmed |
-| 2025, Nov 19 | Trump directive instructing Department of War to begin file release | per Truth Social, archived on war.gov/UFO |
+| 2026, Feb 19 | Trump announces on Truth Social that he will direct the Department of War and other agencies to begin releasing files | per Truth Social, archived on war.gov/UFO |
 | **2026, May 8** | **PURSUE Release 01 posted at war.gov/UFO** | **today** |
 | 2026 → ongoing | Rolling tranches "every few weeks" per Department of War | scheduled |
 

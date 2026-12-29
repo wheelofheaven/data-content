@@ -102,8 +102,7 @@ is usually drawn as the victory of
 {% <wiki slug="monotheism"> %}monotheism{% </wiki> %}, **one** over **many**. Israel
 escaped {% <wiki slug="plurality-of-gods"> %}Canaanite polytheism{% </wiki> %} and
 discovered one God; Christianity universalised him; Islam purified the result
-into
-{% <wiki slug="hanafiyya"> %}*tawhid*{% </wiki> %}, the uncompromising unity of
+into *tawhid*, the uncompromising unity of
 Allah. On the other side of the line stand pagans and heathens, multiplying
 gods because they have not yet reached the abstraction, or because they have
 fallen away from it. The religious map becomes arithmetic.
@@ -191,10 +190,10 @@ and a claim of jurisdiction, the same covenantal world traced through the
 [Age of Aries](/timeline/age-of-aries/):
 
 {% <library book="exodus" chapter={20} verse={2} verse_end={5}> %}
-I am Jehovah thy God, who have brought thee out of the land of Egypt, out of the house of bondage.
+I am Jehovah thy God, who brought thee out of the land of Egypt, out of the house of bondage.
 Thou shalt have no other gods before me.
-Thou shalt not make thyself any graven image, or any form of what is in the heavens above, or what is in the earth beneath, or what is in the waters under the earth:
-thou shalt not bow down thyself to them, nor serve them.
+Thou shalt not make unto thee a graven image, nor any likeness [of any thing] that is in heaven above, or that is in the earth beneath, or that is in the water under the earth.
+Thou shalt not bow down thyself unto them, nor serve them.
 {% </library> %}
 
 The sequence matters. "I brought you out" establishes a relationship; "no
@@ -226,12 +225,13 @@ Psalm 82, a central witness in the corpus's
 to flatten:
 
 {% <library book="psalms" chapter={82} verse={1}> %}
-God standeth in the assembly of God, he judgeth among the gods.
+God standeth in the congregation of God; He judgeth among the gods.
 {% </library> %}
 
 The Hebrew repeats the same noun: *Elohim* stands in the assembly of El; in the
-midst of the *elohim* he judges. The accused rulers are told, "Ye are gods, and
-all of you are children of the Most High," then sentenced to "die like men."
+midst of the *elohim* he judges. The accused rulers are told, "Ye are
+gods, And all of you sons of the Most High," then sentenced to "die like
+men."
 Interpretations differ. They have been read as human judges, foreign gods,
 members of a divine council, or a poem deliberately demoting old gods into
 mortality. What the psalm cannot be made to resemble is the clean modern
@@ -260,8 +260,8 @@ attractive human form. Half the timber heats his meal. Before the remainder he
 kneels:
 
 {% <library book="isaiah" chapter={44} verse={16} verse_end={17}> %}
-He burneth part thereof in the fire; with part thereof he eateth flesh; he roasteth roast, and is satisfied: he warmeth himself also, and saith, Aha! I am warm, I have seen the fire.
-And with the remainder thereof he maketh a god, his graven image: he falleth down unto it, and worshippeth it, and prayeth unto it, and saith, Deliver me; for thou art my god.
+He burneth part thereof in the fire; with part thereof he eateth flesh; he roasteth roast, and is satisfied; yea, he warmeth himself, and saith, Aha, I am warm, I have seen the fire.
+And the residue thereof he maketh a god, even his graven image; he falleth down unto it and worshippeth, and prayeth unto it, and saith, Deliver me; for thou art my god.
 {% </library> %}
 
 If any biblical text means "one being exists and every alleged god is inert
@@ -349,8 +349,7 @@ world" and that "there is no other God save one." A modern summary stops there.
 Paul does not:
 
 {% <library book="1-corinthians" chapter={8} verse={5} verse_end={6}> %}
-For and if indeed there are those called gods, whether in heaven or on earth, (as there are gods many, and lords many,)
-yet to us there is one God, the Father, of whom all things, and we for him; and one Lord, Jesus Christ, by whom are all things, and we by him.
+For though there be that are called gods, whether in heaven or on earth; as there are gods many, and lords many; yet to us there is one God, the Father, of whom are all things, and we unto him; and one Lord, Jesus Christ, through whom are all things, and we through him.
 {% </library> %}
 
 The two words doing the historical work are **"to us."** Paul contrasts the
@@ -400,9 +399,11 @@ seekers decide that the Quraysh have corrupted "the religion of their father
 Abraham." They reject the stone around which their people circle because "it
 could neither hear, nor see, nor hurt, nor help," and travel in search of the
 {% <wiki slug="hanafiyya"> %}Hanafiyya{% </wiki> %}. The episode was written in the
-form we possess more than a century after Muhammad, and Mun'im Sirry has shown
-that *hanif* had a more unstable prehistory than the later clean gloss
-"primordial monotheist" suggests. Still, the Qur'an's own restoration claim
+form we possess more than a century after Muhammad, and Mun'im Sirry, a
+scholar of the Qur'an and its commentators, has argued from the varied
+uses of *hanif* that its meaning was not yet settled in Muhammad's own
+time, whatever the later clean gloss "primordial monotheist" suggests.
+Still, the Qur'an's own restoration claim
 does not depend on the biography.
 
 Nor does the Abrahamic-Ishmaelite association begin from nothing in the seventh
@@ -517,7 +518,7 @@ examines that plural-to-singular transformation across modern literalist
 readings.
 
 {% <library book="the-book-which-tells-the-truth" chapter={5} verse={21}> %}
-However, their errors are great, particularly that of having put too much of the supernatural into the truth, of having badly translated the biblical writings by replacing in the usual Bibles the term Elohim, which designates the creators, with God, a term in the singular, whereas Elohim, in Hebrew, is the plural of Eloha, thus transforming the creators into a single incomprehensible God. The other errors are to have made people worship a piece of wood put in a cross in memory of Jesus Christ. A cross is not the Christ. A crossed piece of wood signifies nothing.
+However, their errors are great, particularly that of having put too much of the supernatural into the truth, of having badly translated the biblical writings by replacing in the usual Bibles the term Elohim, which designates the creators, with God, a term in the singular, whereas Elohim, in Hebrew, is the plural of Eloha, thus transforming the creators into a single incomprehensible God. The other errors are to have made people worship a piece of wood made into a cross in memory of Jesus Christ. A cross is not the Christ. A crossed piece of wood signifies nothing.
 {% </library> %}
 
 This is not a marginal analogy. It is the canon's theory of religious history:

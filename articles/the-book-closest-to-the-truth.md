@@ -128,13 +128,13 @@ published the following year, the being pauses over one tradition above all
 the others:
 
 {% <library book="the-book-which-tells-the-truth" chapter={5} verse={51}> %}
-Traces of the truth — there are not only in the Bible and the Gospels;
+Traces of the truth are not found only in the Bible and the Gospels;
 testimonies are found in practically all the religions. The Kabbalah notably
 is one of the books richest in testimonies, but it would not have been easy
 for you to procure one. If one day you can find a copy, you will be able to
 observe in it a very great number of allusions to us. In particular a
-description in the Song of Songs (V) of the planet of the creators as well as
-the distance that separates it from the Earth. It is said there that the
+description in the Song of Songs (V) of the planet of the creators as well
+as the distance that separates it from the Earth. It is said there that the
 «height of the creator» is 236,000 «parasangs» and that the «height of his
 heels» is 30 million «parasangs».
 {% </library> %}
@@ -274,10 +274,11 @@ notarized. Rabbi Ishmael reports the oath of the angel
 Metatron{{ <footnote id="8" /> }}:
 
 {% <library book="shiur-qomah-woh" chapter={1} verse={2} interlinear={true}> %}
-R. Yishmael said: Metatron, the Great Prince of Testimony, said to me: I
-testify with this testimony by YHWH, the Elohim of Israel, the living and
-enduring God, exalted and great, lofty and uplifted, who rescues us and
-redeems us and delivers me from every evil thing.
+R. Yishmael said: Metatron, the Great Prince of Testimony [Aramaic: śārāʾ
+rabbāʾ dĕ-šahădūṯāʾ], said to me: I testify with this testimony by YHWH, the
+Elohim of Israel, the living and enduring God, exalted and great, lofty and
+uplifted, who rescues us and redeems us and delivers me from every evil
+thing.
 {% </library> %}
 
 The text's name states its business. שִׁעוּר (*shiʿur*) is "measure,"
@@ -381,9 +382,9 @@ on their face the strangest:
 
 {% <library book="shiur-qomah-woh" chapter={1} verse={41} interlinear={true}> %}
 R. Yishmael said: I and R. Akiva are guarantors in this matter — that
-whoever knows this measure of our Creator and the praise of the Holy One,
-blessed be He, is assured that he is a child of the world to come; provided
-only that he recites it as Mishnah every single day.
+whoever knows this measure of our Creator [yotzer] and the praise of the
+Holy One, blessed be He, is assured that he is a child of the world to come;
+provided only that he recites it as Mishnah every single day.
 {% </library> %}
 
 Two sages standing surety, in the technical legal sense, for the salvation

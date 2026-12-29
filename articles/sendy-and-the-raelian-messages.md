@@ -97,7 +97,7 @@ The phrase *indigenous genetic material* determines the whole setting. There is 
 The Message describes the initial biological work differently:{{ <cite id="2" title="The Book Which Tells the Truth, 2:16" /> }}
 
 {% <library book="the-book-which-tells-the-truth" chapter={2} verse={16}> %}
-Then, in this magnificent and gigantic laboratory, they created plant cells from nothing other than chemical products.
+Then, in this magnificent and gigantic laboratory, they created plant cells from nothing other than chemicals.
 {% </library> %}
 
 Here the terrestrial laboratory is the setting for making living forms. The creators have already conducted experiments on their own planet, where public alarm and government prohibition give them a reason to continue elsewhere. Earth offers a suitable site. Their work develops through increasingly elaborate forms, eventually reaching humans made in their likeness.{{ <cite id="2" title="The Book Which Tells the Truth, 2:2 and 2:16–28" /> }}
@@ -357,7 +357,7 @@ Sendy's imagined biology includes highly controlled reproduction and assumptions
 The first Message's explanation of recreation specifically includes:{{ <cite id="2" title="The Book Which Tells the Truth, 7:29–31" /> }}
 
 {% <library book="the-book-which-tells-the-truth" chapter={7} verse={30}> %}
-When we truly die, from a cell taken from the little piece of our body that was removed earlier, we completely recreate the body such as it was at that moment. I do say such as it was at that moment, that is, with all its scientific knowledge and its personality of then.
+When we truly die, from a cell taken from the little piece of our body that was removed earlier, we completely recreate the body such as it was at that moment. I do say such as it was at that moment, that is, with all its scientific knowledge and its personality at that time.
 {% </library> %}
 
 Its speaker describes a body reconstructed from preserved material taken during an earlier period of life. The resulting person retains the knowledge and personality of that period. The continuity being asserted is personal and biographical: a particular individual receives another embodied existence with the attributes that identify that individual.

@@ -15,12 +15,12 @@ article_type = "explainer"
 category = "Comparative"
 author = "Zara Zinsfuss"
 author_slug = "zara-zinsfuss"
-summary = "Annie Jacobsen is a national-security reporter with no interest in ancient astronauts and no discernible metaphysics. Her method is the Freedom of Information Act, the archive, and the on-record interview; her subject, across seven books, is the secret machinery the United States built after 1945 — the Nazi scientists it imported, the test site where it hid its spy planes among its mushroom clouds, and the seventy-two-minute war plan that still waits in a leather satchel beside the president. This Explainer reads her three central books closely. It reads *Operation Paperclip* as the story of the moral bargain at the origin of the space age, *Area 51* as a documented case study in how a state manufactures and exploits a UFO mythology — including a full audit of her notorious Roswell chapter, stating plainly where it fails and what stands anyway — and *Nuclear War: A Scenario* as the most rigorous secular apocalypse ever written: a minute-by-minute account of the self-destruction the Raëlian canon has called, since 1973, humanity's final exam. The convergences are specific. The canon dates its Age of Apocalypse from the Hiroshima detonation Jacobsen's scenario ends by rhyming with; a message printed in its third book and attributed to Yahweh decoded the Book of Revelation as a nuclear-war scenario forty-five years before she wrote hers; and its account of the Great Flood is, almost image for image, the far-future epilogue with which her book closes — future archaeologists standing over our ruins, asking what happened. Where she ends on a warning, the canon claims a memory. The difference between those two readings is the subject of this article."
+summary = "Annie Jacobsen is a national-security reporter with no interest in ancient astronauts and no discernible metaphysics. Her method is the Freedom of Information Act, the archive, and the on-record interview; her subject, across seven books, is the secret machinery the United States built after 1945 — the Nazi scientists it imported, the test site where it hid its spy planes among its mushroom clouds, and the seventy-two-minute war plan that still waits in a leather satchel beside the president. This Explainer reads her three central books closely. It reads *Operation Paperclip* as the story of the moral bargain at the origin of the space age, *Area 51* as a documented case study in how a state manufactures and exploits a UFO mythology — including a full audit of her notorious Roswell chapter, stating plainly where it fails and what stands anyway — and *Nuclear War: A Scenario* as the most rigorous secular apocalypse ever written: a minute-by-minute account of the self-destruction the Raëlian canon has called, since 1973, humanity's final exam. The convergences are specific. The canon counts its Age of Apocalypse from the year after the Hiroshima detonation, with which Jacobsen's scenario ends by rhyming; a message printed in its third book and attributed to Yahweh decoded the Book of Revelation as a nuclear-war scenario forty-five years before she wrote hers; and its account of the Great Flood is, almost image for image, the far-future epilogue with which her book closes — future archaeologists standing over our ruins, asking what happened. Where she ends on a warning, the canon claims a memory. The difference between those two readings is the subject of this article."
 keywords = ["Annie Jacobsen", "Nuclear War A Scenario", "Operation Paperclip", "Area 51", "deterrence", "Launch on Warning", "sole authority", "nuclear winter", "Göbekli Tepe", "Age of Apocalypse", "1945", "Roswell", "disarmament", "secrecy", "FOIA"]
 references = [
     # — The canon under comparison —
     { id = "the-book-which-tells-the-truth", locator = "Chapter 1, ¶47 (the choice of a messenger after the first atomic explosion); Chapter 2, ¶¶55–62 (the Flood as nuclear strike and the orbital ark), ¶¶80–87 (Sodom); Chapter 5, ¶4 (the Aquarius threshold), ¶65; Chapter 6, ¶¶3–6 (geniocracy), ¶25; Chapter 7, ¶¶1–6 ('The atomic bombs'), ¶¶25–27 (the disappeared creators and the inheritance protocol), ¶39" },
-    { id = "extraterrestrials-took-me-to-their-planet", locator = "Chapter 2, ¶7 (the August 6 anniversary), ¶¶23–25 (the non-intervention rectification and the cosmic filter), ¶39 (against 'dissuasion'); Chapter 3, ¶172 (the calendar of the new era), ¶178 and ¶257 (apocalypse as the age of revelation), ¶233" },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "Chapter 2, ¶7 (the August 6 anniversary), ¶¶23–25 (the non-intervention rectification and the cosmic filter), ¶39 (against 'deterrence'); Chapter 3, ¶172 (the calendar of the new era), ¶178 and ¶257 (apocalypse as the age of revelation), ¶233" },
     { id = "lets-welcome-the-extraterrestrials", locator = "Raël's commentary (not dictated text): Chapter 3, ¶¶56–81 (the responsibility of those who obey orders). The narrated encounter and the Yahweh message, given through Raël: Chapter 2, ¶28 (the never-again vote), ¶59 (Satan's proposal), ¶96 (one chance in a hundred), ¶¶153–219 (the Revelation decode), ¶¶205–209 (the final test; the 666th generation)" },
     { id = "intelligent-design-message-from-the-designers", locator = "the consolidated English edition of the three books" },
 
@@ -234,9 +234,9 @@ destruction:
 
 {% <library book="the-book-which-tells-the-truth" chapter={6} verse={3}> %}
 Whether he discovers the wheel, gunpowder, the internal-combustion engine,
-or the atom, the genius has always made the power of men less intelligent
-than himself benefit from his inventions, often using peaceful inventions
-for murderous ends. This must change!
+or the atom, the genius has always let his inventions benefit the power of
+men less intelligent than himself, often using peaceful inventions for
+murderous ends. This must change!
 {% </library> %}
 
 The proposed remedy, {% <wiki slug="geniocracy"> %}geniocracy{% </wiki> %},
@@ -296,6 +296,10 @@ silver wings catching the sun long after ground level had gone dark.
 >
 > — *Area 51*, ch. 4
 
+The study itself, by the government historian Gerald Haines, spreads the
+claim over a longer period: over half of all reports from the late 1950s
+through the 1960s, for the U-2 and its successor together.
+
 The Agency's response was a standing three-part policy she quotes from an
 internal memo: keep files on UFOs, deny keeping files on UFOs, and
 quietly divide the sightings its own aircraft could explain from the rest.
@@ -307,8 +311,8 @@ something up," Jacobsen writes, "which, of course, it was." By the OXCART
 years the loop had closed completely: FBI agents met airliners to collect
 secrecy oaths from passengers who had seen the craft, and since almost no
 Air Force investigator was cleared for the program, the government's own
-UFO desk was cataloguing the government's own aircraft as unknowns. The
-CIA historian Gerald Haines, in the monograph she relies on, concedes the
+UFO desk was cataloguing the government's own aircraft as unknowns.
+Haines, in the monograph she relies on, concedes the
 structural result: the concealment itself "contributed greatly to later
 charges of a CIA conspiracy and cover-up."
 
@@ -319,9 +323,10 @@ caution the corpus's own {% <wiki slug="ufology"> %}ufology{% </wiki> %} entry
 already carries. Read the other way, it establishes, from the state's own
 archive, the premise of the corpus's
 {% <wiki slug="military-cover-up-of-exobiology"> %}military cover-up{% </wiki> %}
-entry: that official denials in this domain carry no evidentiary weight
-whatsoever, because the deniers spent five decades demonstrably lying, by
-policy, about exactly this subject. A reader who wants to dismiss the 2017–2024
+entry: that official denials in this domain cannot be taken at face
+value, because the agencies that issue them spent decades concealing
+their own part in the subject and at times misled the public about it as
+a matter of policy. A reader who wants to dismiss the 2017–2024
 disclosure cycle — the Navy videos, the ODNI reports, the Grusch
 testimony — with "the government would have told us" has *Area 51* to
 answer to. The canon needs nothing from Roswell
@@ -447,8 +452,8 @@ purchase. Neither touches the sourcing.
 What a reader of this project cannot miss is that the canon set this
 exam paper, in outline, fifty years before Jacobsen sat it. Its texts
 attack the doctrine of deterrence by name — the 1975 message warns
-against "those… who are partisans of the accumulation of atomic weapons
-under pretext of 'dissuasion'"
+against those "who are partisans of the accumulation of atomic weapons
+on the pretext of 'deterrence'"
 ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={39}> %}ETTMTTP 2:39{% </libref> %})
 — and Jacobsen's whole book is an engineering answer to the question she
 plants in her opening chapters: "deterrence keeps the world safe from
@@ -456,10 +461,10 @@ ever having a nuclear war. But what happens if deterrence fails?" The canon's fi
 has Yahweh answer Raël's direct question about the danger:
 
 {% <library book="the-book-which-tells-the-truth" chapter={7} verse={6}> %}
-Yes, a great danger. But that will allow us, in case of need, not to have
-much to do to destroy this civilization if men do not grow wiser. Perhaps
-they will destroy themselves. … If men no longer want to be exposed to
-this peril, it suffices for them to take the atomic weapons away from the
+Yes, a great danger. But that will allow us, in case of need, to have little
+to do to destroy this civilization if men do not grow wiser. Perhaps they
+will destroy themselves. … If men no longer want to be exposed to this
+peril, it suffices for them to take the atomic weapons away from the
 military.
 {% </library> %}
 
@@ -532,10 +537,10 @@ rescue of the many:
 {% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={23}> %}
 Humanity is now arriving at a turning point of its history and its future
 depends now only on itself. If it knows how to master its aggressiveness
-towards itself and towards the environment in which it finds itself, it
-will attain the golden age of interplanetary civilization, in universal
-happiness and blossoming. If, on the contrary, it lets itself go to
-violence, it will destroy itself by itself either directly or indirectly.
+towards itself and towards the environment in which it finds itself, it will
+attain the golden age of interplanetary civilization, in universal happiness
+and blossoming. If, on the other hand, it gives way to violence, it will
+destroy itself by itself either directly or indirectly.
 {% </library> %}
 
 And the same message generalizes the exam to a law — the canon's version
@@ -644,8 +649,8 @@ them we took up the torch. This torch that we would like to see taken up
 by the Earth.
 {% </library> %}
 
-The same protocol, the text adds, is prepared for us "in case our world
-were annihilated"
+The same protocol, the text adds, is prepared for us "should our world
+be annihilated"
 ({% <libref book="the-book-which-tells-the-truth" chapter={7} verse={27}> %}TBWTT 7:27{% </libref> %}).
 Within the frame, the chain of creators and creations that this project's
 {% <wiki slug="cosmic-chain"> %}cosmology{% </wiki> %} describes is punctuated
@@ -769,8 +774,9 @@ handed on.
 
 Her shelf, though, earns a place on this project's shortest list of
 essential outside reading, for a reason that has nothing to do with
-agreement. The corpus claims that in 1945 humanity entered an age of
-revelation whose content is a test. Annie Jacobsen, sharing none of the
+agreement. The corpus holds that with the bomb of 1945 humanity came to
+the door of an age of revelation whose content is a test. Annie
+Jacobsen, sharing none of the
 frame, has spent her career producing the test's documentation: the
 bargain that armed it, the veil that hid it, the machinery that will
 grade it in seventy-two minutes. "A nuclear crisis is not a worst-case

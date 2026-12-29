@@ -26,7 +26,7 @@ references = [
     # — Primary Qumran texts and translations —
     { id = "vermes-dead-sea-scrolls", locator = "the standard English translations quoted throughout: 1QS 3–4 (the Two Spirits), 1QpHab 7, CD 1, 11QMelchizedek, the Genesis Apocryphon, the Songs of the Sabbath Sacrifice, the New Jerusalem text" },
     { id = "vanderkam-dss-today", locator = "the standard one-volume orientation; 'as nearly as we can tell, there was no canon of scripture in Second Temple Judaism'" },
-    { id = "1-enoch-the-book-of-the-watchers", locator = "the Watchers narrative attested at Qumran in eleven Aramaic manuscripts (4Q201–212)" },
+    { id = "1-enoch-the-book-of-the-watchers", locator = "the Watchers narrative attested at Qumran in eleven Aramaic manuscripts (4Q201–202, 4Q204–212)" },
     { id = "nickelsburg-enoch-1", locator = "the standard commentary on the Qumran Enoch evidence" },
     { id = "book-of-enoch", locator = "the Ethiopic text whose antiquity the Aramaic fragments vindicated" },
     { id = "reed-fallen-angels", locator = "the reception history of the Enochic literature the caves reopened" },
@@ -221,12 +221,17 @@ halves of that sentence mattered. The sameness demolished the
 suspicion that the medieval text was a late fabrication; the 2,600
 differences demolished the fantasy that there had ever been one fixed
 original. Emanuel Tov's statistics made the pluralism quantitative:
-around 35 percent of the Qumran biblical manuscripts are proto-Masoretic,
-15 percent pre-Samaritan, 5 percent Septuagintal, 35 percent aligned
-with nothing at all. The scrolls attest both editions of Jeremiah side
+in his count of 2001, around 35 percent of the Qumran biblical
+manuscripts are proto-Masoretic, 15 percent pre-Samaritan, 5 percent
+Septuagintal, 35 percent aligned with nothing at all, and 20 percent
+written in the scribal practice of Qumran; the shares pass 100 because
+some scrolls belong to more than one group. The scrolls attest both
+editions of
+Jeremiah side
 by side, treat both as authoritative, and preserve at 1 Samuel 11 a
-whole paragraph — Nahash the Ammonite gouging out right eyes — that
-simply fell out of the text every synagogue and church has read since.
+whole paragraph — Nahash the Ammonite gouging out right eyes — that had
+fallen out of the received Hebrew text and that some modern Bibles, the
+New Revised Standard Version first among them, have put back.
 John Collins states the upshot with the bluntness it deserves: *"The
 actual words of the Bible, even the words of the Pentateuch or Torah,
 were not definitively fixed in the time of Christ."* And Eugene Ulrich,
@@ -264,7 +269,8 @@ them in bulk.
 
 The {% <wiki slug="book-of-enoch"> %}Book of Enoch{% </wiki> %}, quoted as scripture in the New Testament's letter of
 Jude and then expelled from every Bible but Ethiopia's, survived at
-Qumran in eleven Aramaic manuscripts (4Q201–212) — more copies than most
+Qumran in eleven Aramaic manuscripts (4Q201–202 and 4Q204–212) — more
+copies than most
 biblical books. The oldest fragments of its Astronomical Book date to
 the early second century BCE, pushing the composition earlier still; in
 them the angel Uriel teaches Enoch the 364-day solar
@@ -385,17 +391,15 @@ written by Hebrew hands a century before Christianity, and it was lying
 in a jar all along. Around it stood the Songs of the Sabbath
 Sacrifice — the angelic liturgy in ten copies, where the worshiping
 hosts are called *elohim* and *elim*, "godlike ones," and the cycle
-climaxes before the *merkavah*, the chariot-throne of Ezekiel — the
-liturgy scholarship treats as the seedbed of the later
-{% <wiki slug="hekhalot-literature"> %}merkavah mysticism{% </wiki> %} the
-corpus reads operationally. And in seven manuscripts across five caves
+climaxes before the *merkavah*, the chariot-throne of Ezekiel — a
+liturgy in which many scholars, though not all, see the seedbed of the
+later {% <wiki slug="hekhalot-literature"> %}merkavah mysticism{% </wiki> %}. And in seven manuscripts across five caves
 lay the Aramaic New Jerusalem, in which an angel with a seven-cubit
 measuring reed walks a seer through a city of colossal, exactly
 enumerated dimensions — twelve gates named for the tribes, block after
-uniform block — the direct ancestor of Revelation's measured city and
-the textual family behind this corpus's
-{% <wiki slug="new-jerusalem"> %}New Jerusalem{% </wiki> %} and
-{% <wiki slug="embassy"> %}embassy{% </wiki> %} entries: the future arriving
+uniform block — from the same tradition, going back to Ezekiel, as
+Revelation's measured city, and a companion to this site's
+{% <wiki slug="new-jerusalem"> %}New Jerusalem{% </wiki> %} and {% <wiki slug="embassy"> %}embassy{% </wiki> %} entries: the future arriving
 as architecture, specified to the cubit, waiting for its ground.
 
 Mark the divergence too, as this project's discipline requires. The

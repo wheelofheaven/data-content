@@ -19,8 +19,8 @@ summary = "In 1969 two historians of science — Giorgio de Santillana of MIT an
 keywords = ["Hamlet's Mill", "precession of the equinoxes", "world ages", "Great Year", "zodiac", "Mazzaroth", "mazel tov", "Age of Aquarius", "Giorgio de Santillana", "Hertha von Dechend", "Graham Hancock", "Jean Sendy", "Jane Sellers", "David Ulansey", "Nicholas Campion", "Carl Gustav Jung", "Mithraism", "swastika", "myth as knowledge transmission", "archaeoastronomy"]
 references = [
     # — The canon under comparison —
-    { id = "the-book-which-tells-the-truth", locator = "Chapter 3, ¶305 (the emblem on the craft: the swastika as infinity in time, 'certainly the most ancient symbol that has appeared on our planet'); Chapter 5, ¶7 (the Gate of the Fishes as the passage into the era of Aquarius; 'if you were born in 1946 it is not by chance')" },
-    { id = "extraterrestrials-took-me-to-their-planet", locator = "Chapter 2, ¶24 (the swastika 'found in numerous ancient writings, and which signifies the cycle'; the choice between paradise and the return to the primitive stage); Chapter 2, ¶35 (everything is cyclic; the two symbols assembled in the Bardo Thödol); Chapter 3, ¶172 (1946 as year one of the era of Aquarius, of the age of apocalypse, of the golden age)" },
+    { id = "the-book-which-tells-the-truth", locator = "Chapter 3, ¶305 (the emblem on the craft: the swastika as infinity in time, 'certainly the most ancient symbol to have appeared on our planet'); Chapter 5, ¶7 (the Fish Gate as the passage into the era of Aquarius; 'if you were born in 1946, it is not by chance')" },
+    { id = "extraterrestrials-took-me-to-their-planet", locator = "Chapter 2, ¶24 (the swastika 'which one finds in numerous ancient writings and which signifies the cycle'; the choice between paradise and the return to the primitive stage); Chapter 2, ¶35 (everything is cyclic; the two symbols assembled in the Bardo Thödol); Chapter 3, ¶172 (1946 as year one of the era of Aquarius, of the age of apocalypse, of the golden age)" },
     { id = "intelligent-design-message-from-the-designers", locator = "the consolidated English edition of the messages" },
 
     # — The lens itself —
@@ -59,7 +59,7 @@ references = [
     { title = "Naturales Quaestiones 3.29.1 (Berossus's doctrine: the world burns when the planets assemble in Cancer, drowns when they assemble in Capricorn)", author = "Seneca", date = "c. 65 CE" },
     { id = "poetic-edda", locator = "Grímnismál 23 — the 540 doors of Valhalla and the 800 warriors who issue from each: 432,000 in all" },
     { id = "prose-edda", locator = "Skáldskaparmál — Snorri's preservation of the Grottasöngr: Frodhi's mill, Fenja and Menja, the grinding of gold, then salt, then the wreck" },
-    { title = "Kalevala (runos 10 and 38–43: the forging of the Sampo with its many-colored cover, its theft, and its shattering at sea)", author = "Elias Lönnrot (comp.)", date = "1849" },
+    { title = "Kalevala (runos 10, 39–43 and 50: the forging of the Sampo with its many-colored cover, its theft, its shattering at sea, and Väinämöinen's farewell)", author = "Elias Lönnrot (comp.)", date = "1849" },
 
     # — The esoteric channel, documented as reception history —
     { title = "The Message of the Stars (the theosophical-Rosicrucian formalization of the religious ages: 'the Aryan Age... under Aries-Libra; the Piscean Age... under Pisces-Virgo; the Aquarian Age, where the signs Aquarius and Leo will be illuminated')", author = "Max Heindel", date = "1918" },
@@ -84,11 +84,11 @@ footnotes = [
     { content = "Precession in brief: the Earth spins like a top whose axis is tilted, and the gravitational pull of the Sun and Moon on its equatorial bulge makes that axis trace a slow cone — one full circuit in approximately 25,772 years at the modern rate of 50.29 arcseconds per year (roughly 1° per 71.6 years). The consequence at the horizon is that the constellation hosting the spring-equinox sunrise drifts slowly backward through the zodiac. The traditional round figures — 72 years per degree, 2,160 per sign, 25,920 for the whole cycle — overstate the modern value by about 0.6%, a rounding that buys clean arithmetic (2⁶ × 3⁴ × 5). The corpus's own entries on precession, the Great Year, and the world age carry the full technical apparatus." },
     { content = "Two different zodiacs are in play in every argument about the ages. The tropical zodiac of Western astrology is pegged to the equinox itself and so never precesses; the sidereal or constellational zodiac is the actual belt of stars, whose IAU boundaries (drawn by Eugène Delporte in 1930) are unequal — Virgo spans some 45° of ecliptic, Cancer about 20°. By those boundaries the vernal point left Aries for Pisces in 68 BC and will not cross into Aquarius until around AD 2597 (Jean Meeus's computation). Astrological datings of the Aquarian dawn instead range from the late nineteenth century to the twenty-seventh, depending on where the age's first degree is planted — which is why every author in this article carries a different date and why the corpus flags all age boundaries as approximate." },
     { content = "Hipparchus's lost treatise 'On the Displacement of the Solstitial and Equinoctial Points' survives only in Ptolemy's report (Almagest VII.2): comparing his own position for Spica against that measured by Timocharis a century and a half earlier, Hipparchus found the star's longitude shifted and inferred a slow displacement of the equinoxes of at least 1° per century. Ptolemy retained that lower bound, which yields the 36,000-year 'Platonic Year' that dominated medieval astronomy; the true rate (~50.3″/yr, 1° per ~72 years) was only settled much later. The irony is real and both sides of this article's argument use it: the man credited with the discovery had the rate wrong by 40%, while the mythic numbers — if that is what they are — carry the accurate figure." },
-    { content = "Giorgio de Santillana (1902–1974) was professor of the history and philosophy of science at MIT, author of The Crime of Galileo; Hertha von Dechend (1915–2001) taught the history of science at the J. W. Goethe-Universität Frankfurt and had been an assistant to Leo Frobenius. Hamlet's Mill was published by Gambit (Boston) in 1969. The subtitle — 'An essay investigating the origins of human knowledge and its transmission through myth' — is the authors' own hedge, and the first sentence of the Introduction repeats it: 'This is meant to be only an essay. It is a first reconnaissance of a realm well-nigh unexplored and uncharted.'" },
+    { content = "Giorgio de Santillana (1902–1974) was professor of the history and philosophy of science at MIT, author of The Crime of Galileo; Hertha von Dechend (1915–2001) taught the history of science at the J. W. Goethe-Universität Frankfurt and had been an assistant to Leo Frobenius. Hamlet's Mill was published by Gambit (Boston) in 1969. The subtitle of 1969 — 'An Essay on Myth and the Frame of Time' — is the authors' own hedge (later editions carry a longer one), and the first sentence of the Introduction repeats it: 'This is meant to be only an essay. It is a first reconnaissance of a realm well-nigh unexplored and uncharted.'" },
     { content = "The Pan-Babylonian school (Hugo Winckler, Alfred Jeremias and others, active c. 1900–1914) held that Babylonian astral religion — including, in some versions, knowledge of precession — lay behind all subsequent mythology. It collapsed under philological criticism; Otto Neugebauer's verdict, quoted by Ulansey, is that its theories were 'given up completely after the first world war.' Ulansey's footnote files Hamlet's Mill as 'a recent attempt to revive something like the Pan-Babylonian theory,' and notes that the vehemence of the original controversy left a lasting suspicion of any astronomical reading of myth — a suspicion that, in his view, also delayed the recognition of the genuinely astral iconography of Mithraism." },
     { content = "The arithmetic of the canonical numbers: 72 years per precessional degree; 72 × 30 = 2,160 years per sign; 2,160 × 12 = 25,920 for the Great Year; 2,160 × 2 = 4,320. The attested occurrences run from Berossus's 432,000 years of antediluvian kingship and the 432,000 syllables of the Rigveda (10,800 stanzas of 40 syllables) through Heraclitus's aiōn of 10,800 years (per Censorinus) and the Kali Yuga's 432,000 to the 540 doors × 800 warriors = 432,000 einherjar of Grímnismál 23 and the 108-statue avenues of Angkor (54 + 54 per gate, 540 in all, churning the Milky Ocean). Skeptics answer that humanity's favorite round numbers — 12, 30, 60, 360 — generate these products on their own; Campion's version of the objection is quoted in the critics' section." },
     { content = "Plutarch, De Iside et Osiride 13, gives Seth exactly seventy-two co-conspirators in the murder of Osiris. Sellers's observation is double-edged: no surviving Egyptian text gives the number, so it is attested only in a Greek author of the first–second century CE — after Hipparchus. Her reading is that Plutarch preserved a genuinely old datum; the skeptical reading is that the number entered the story late, from Hellenistic astrology. Hancock's practical point survives either way: 'One can hardly insert 71.6 conspirators into a story, but 72 will fit comfortably.'" },
-    { content = "Mazzaroth (מַזָּרוֹת) at Job 38:32 is a hapax legomenon — the word occurs nowhere else in the Hebrew Bible. The ancient versions already did not know what it meant: the Septuagint gives up and transliterates (μαζουρώθ), the Vulgate guesses luciferum (the morning star), the King James leaves it untranslated with 'the twelve signs' in the margin. The near-twin mazzalot (מַזָּלוֹת) at 2 Kings 23:5 is rendered 'constellations' or 'planets.' The standard philology (Klein, s.v. מַזָּל) derives both from Akkadian mazaltu / manzaltu, 'station, standing-place (of a star),' from nazāzu, 'to stand' — the word for where a star stands in its circuit." },
+    { content = "Mazzaroth (מַזָּרוֹת) at Job 38:32 is a hapax legomenon — the word occurs nowhere else in the Hebrew Bible. The ancient versions already did not know what it meant: the oldest Greek Job lacked the line, and the Greek Bible took it from Theodotion, who only writes the word out in Greek letters (μαζουρώθ); the Vulgate guesses luciferum (the morning star), the King James leaves it untranslated with 'the twelve signs' in the margin. The near-twin mazzalot (מַזָּלוֹת) at 2 Kings 23:5 is rendered 'constellations' or 'planets.' The standard philology (Klein, s.v. מַזָּל) derives both from Akkadian mazaltu / manzaltu, 'station, standing-place (of a star),' from nazāzu, 'to stand' — the word for where a star stands in its circuit." },
     { content = "Four securely identified synagogue floors carry the full zodiac wheel: Hammat Tiberias (fourth century CE), Sepphoris (fifth, with the sun as a rayed disk rather than a charioteer), Beth Alpha and Na'aran (sixth). Rachel Hachlili reads the wheels as calendars of liturgical time; Jodi Magness argues the Helios figure reflects a mystical-priestly stream of Judaism and notes that a design repeated for three centuries was 'not strictly decorative.' Either way, the mosaics falsify any simple claim that Judaism kept the zodiac at arm's length: the wheel is on the floor of the house of prayer, with Aries to Pisces labeled in Hebrew." },
     { content = "Bavli Shabbat 156a–b preserves the debate in full: Rabbi Ḥanina holds that 'mazal makes wise, mazal makes rich, and there is mazal for Israel'; Rabbi Yoḥanan answers ein mazal le-Yisrael — 'there is no constellation for Israel' — and the sugya's stories (Abraham lifted above the stars, Rabbi Akiva's daughter whose deed of charity deflects the serpent foreseen for her wedding night) come down on the side of merit overriding the stars. The dictum concedes the machinery while exempting the covenant people from it: the nations are under the wheel; Israel, on this view, answers to the wheel's owner." },
     { content = "Sweatman and Tsikritsis (Mediterranean Archaeology and Archaeometry 17:1, 2017) read the animals of Pillar 43 as zodiacal asterisms date-stamping the sky of 10,950 BC ± 250 years. The site's excavators answered in the same journal (Notroff et al., 17:2): the pillar's images are typologically ordinary for the site, the asterism identifications are 'incredibly arbitrary,' and 'it is highly unlikely that early Neolithic hunters in Upper Mesopotamia recognized the exact same celestial constellations as described by ancient Egyptian, Arabian, and Greek scholars.' The exchange is the entire Hamlet's Mill debate in miniature, replayed with radiocarbon dates." },
@@ -120,8 +120,7 @@ Giorgio de Santillana of MIT and Hertha von Dechend of Frankfurt, both
 of them professionally suspicious of pretty coincidences and both, by
 the end, convinced they had found something older than
 literature.{{ <footnote id="4" /> }} The book they published in 1969,
-*{% <wiki slug="hamlets-mill"> %}Hamlet's Mill{% </wiki> %}: An Essay Investigating the Origins of Human Knowledge
-and Its Transmission Through Myth*, is the interpretive instrument
+*{% <wiki slug="hamlets-mill"> %}Hamlet's Mill{% </wiki> %}: An Essay on Myth and the Frame of Time*, is the interpretive instrument
 this Explainer takes up: the argument that the world's great myths are
 the ruins of a technical language, that the machine the stories keep
 describing is the sky itself, and that the knowledge the stories were
@@ -235,12 +234,14 @@ massy mill-stone rent in twain* — and where the water pours through
 the hole in the sunken millstone there is a whirlpool in the sea to
 this day, and that is why the sea is salt. In Finland the same story
 wears different clothes: the smith Ilmarinen forges the *{% <wiki slug="sampo"> %}Sampo{% </wiki> %}* with
-its many-colored cover — the word, the philologists eventually
-noticed, descends from Sanskrit *skambha*, the world-pillar — and it
-grinds out flour and salt and money until it is stolen, fought over at
+its many-colored cover — Santillana and von Dechend derive the word from
+Sanskrit *skambha*, the world-pillar, though its origin is disputed —
+and it grinds out flour and salt and money until it is stolen, fought
+over at
 sea, and shattered; the fragments that wash ashore make Finland
-fertile, and the singer promises that one day someone will *construct
-another Sampo* — another cover, another moon, another sun. Greek
+fertile, and the old singer Väinämöinen, sailing away at the end, says
+that his people will need him again *to construct another Sampo*, and to
+bring them a new moon and a new sun. Greek
 popular cosmology called the heavens a millstone outright (Cleomedes:
 "the heavens there turn around in the way a millstone does"); medieval
 Arabic star-atlases name Kochab, beside the pole, *the mill-peg*; a
@@ -512,17 +513,15 @@ astronomical constellation waits until roughly 2600; Jung computes
 itself, as a mass phenomenon, to about 1890. The canon is the one
 voice in the set that names its year as revelation rather than
 computation, and it does so twice — once in the reading of
-{% <libref book="zephaniah" chapter={1} verse={10}> %}Zephaniah's Gate of
-the Fishes{% </libref> %}:
+{% <libref book="zephaniah" chapter={1} verse={10}> %}Zephaniah's Fish Gate{% </libref> %}:
 
 {% <library book="the-book-which-tells-the-truth" chapter={5} verse={7}> %}
 La Porte des Poissons c'est le passage dans l'ère nouvelle du Verseau.
 [...] Et si vous êtes né en 1946 ce n'est pas par hasard.
 
-The Gate of the Fishes is the passage into the new era of Aquarius.
-The moment when the sun rises over the Earth, on the day of the spring
-equinox, "in" Aquarius. [...] And if you were born in 1946, it is not
-by chance.
+The Fish Gate is the passage into the new era of Aquarius. The moment when
+the sun rises over the Earth, on the day of the spring equinox, "in"
+Aquarius. [...] And if you were born in 1946, it is not by chance.
 {% </library> %}
 
 — and once in the instruction to restart the calendar:
@@ -532,9 +531,9 @@ Tu dateras tes écrits en comptant l'an 1946 comme l'an un après Raël
 [...] ou l'an 31 de l'ère du Verseau, ou l'an 31 de l'âge de
 l'apocalypse, ou l'an 31 de l'âge d'or.
 
-You will date your writings counting the year 1946 as year one after
-Raël [...] or year 31 of the era of Aquarius, or year 31 of the age of
-Apocalypse, or year 31 of the golden age.
+You shall date your writings counting the year 1946 as year one after
+Raël [...] or the year 31 of the era of Aquarius, or the year 31 of the
+age of the apocalypse, or the year 31 of the golden age.
 {% </library> %}
 
 The corpus's [Age of Aquarius](/timeline/age-of-aquarius/) chapter
@@ -552,9 +551,10 @@ the years per precessional degree; 2,160, the years per sign; 4,320,
 two signs; 25,920, the {% <wiki slug="great-year"> %}Great Year{% </wiki> %}; 108 and 10,800, the halves and
 hundredfolds; 432,000, the grand multiple.{{ <footnote id="6" /> }}
 
-They surface where no one was looking for them. Berossus, the priest
-of Marduk who opened an astrology school on Kos, assigns the {% <wiki slug="sumerian-king-list"> %}kings of
-Sumer before the Flood{% </wiki> %} a combined reign of 432,000 years. The Rigveda,
+They surface where no one was looking for them. {% <wiki slug="berossus"> %}Berossus{% </wiki> %}, the priest of
+Marduk who opened an astrology school on Kos, gives the kings before the
+Flood a combined reign of 432,000 years; his ancient model, the
+{% <wiki slug="sumerian-king-list"> %}Sumerian King List{% </wiki> %}, has 241,200. The Rigveda,
 composed a continent away, runs to 10,800 stanzas of 40 syllables:
 432,000 syllables. The Kali Yuga lasts 432,000 years; Heraclitus's
 aiōn, per Censorinus, 10,800. In the *Grímnismál*, Valhalla has 540
@@ -726,8 +726,9 @@ one verse the interrogation turns to the wheel:
 
 *{% <wiki slug="mazzaroth"> %}Mazzaroth{% </wiki> %}* is a hapax legomenon; the word occurs exactly once in the
 Bible, and by the time the ancient translators reached it, the meaning
-was already lost — the Septuagint simply transliterates, the Vulgate
-guesses at Venus, and the King James gives up gracefully, carrying the
+was already lost — the Greek Bible, at a loss, simply writes it out in
+its own letters, the Vulgate guesses at Venus, and the King James gives
+up gracefully, carrying the
 Hebrew untranslated with a marginal note: *the twelve
 signs*.{{ <footnote id="8" /> }} The philology beneath it, though, is
 firm and telling. Its near-twin *mazzalot* appears at
@@ -824,10 +825,11 @@ et que tout est cyclique. L'étoile de David représente l'infini dans
 l'espace [...] et la swastika représente l'infini dans le temps. Il
 s'agit certainement du plus ancien symbole apparu sur notre planète.
 
-This symbol signifies that what is above is like what is below, and
-that everything is cyclic. The Star of David represents infinity in
-space [...] and the swastika represents infinity in time. It is
-certainly the most ancient symbol that has appeared on our planet.
+This symbol signifies that what is above is like what is below and that
+everything is cyclical. The Star of David represents infinity in space
+[...]
+and the swastika represents infinity in time. It is certainly the most
+ancient symbol to have appeared on our planet.
 {% </library> %}
 
 The second book extends the gloss to the moral scale of the ages — the
@@ -839,10 +841,10 @@ l'on retrouve dans de nombreux écrits anciens et qui signifie le
 cycle. C'est le choix entre le paradis, qu'une utilisation pacifique
 de la science permet, et l'enfer d'un retour au stade primitif.
 
-That is why our emblem carries the swastika [...] which is found in
-numerous ancient writings, and which signifies the cycle. It is the
-choice between the paradise that a peaceful use of science makes
-possible, and the hell of a return to the primitive stage.
+It is for this that in our emblem figures the swastika [...] which one finds
+in numerous ancient writings and which signifies the cycle. It is the choice
+between paradise, which a peaceful use of science permits, and the hell of a
+return to the primitive stage.
 {% </library> %}
 
 On the canon's account, then, the oldest symbol on the planet is old

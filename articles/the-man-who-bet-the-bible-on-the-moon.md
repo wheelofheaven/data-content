@@ -15,7 +15,7 @@ article_type = "explainer"
 category = "Comparative"
 author = "Zara Zinsfuss"
 author_slug = "zara-zinsfuss"
-summary = "Jean Sendy (1910–1978) — Russian-born Parisian, wartime correspondent, translator of Raymond Chandler, amateur joiner, monocled dandy of the 1930s avant-garde — published in 1963 the first finished statement of the reading this project lives inside: the Hebrew Bible, taken at the letter, relates the sojourn on Earth of plural, physical, mortal Elohim. He then did something no one else in the lineage has done before or since: he staked the entire reading on a falsifiable prediction, in print, with a deadline — traces of the Elohim's installations would be found on the Moon within a year of the first landing, and if they were not, 'my hypothesis is to be held false.' This Explainer reads his whole corpus closely in the French — the 1963 Cahiers de cours de Moïse, La lune, clé de la Bible, Ces dieux qui firent le ciel et la terre, Nous autres, gens du Moyen Âge, L'Ère du Verseau, and the late Temps messianiques — and compares notes with the Raëlian canon at the depth the kinship deserves. It walks through his two genuinely original theses: that medieval exegesis stood closer to the text's real meaning than Renaissance and Enlightenment secularism ever did, and that the Kabbalah, engaged through Chief Rabbi Alexandre Safran, preserves a teaching older than Moses whose core promise — 'man will renew the acts related at the beginning of Genesis' — is a program now underway. It audits the wager honestly: Apollo found nothing, and by Sendy's own charlatan-clause the lunar ark stands refuted as formulated, a verdict he faced with more grace than his imitators ever acknowledge. And it handles, without polemic, the question that has flattened his reputation from both sides — whether the 1974 Raëlian revelation owes anything to the books Sendy said this 'brave jeune homme' had read — while marking the structural divergences between the two: his Elohim recolonize a ruined Earth rather than create life, his Yahweh is an immaterial Principle rather than a president, and his celestials, in all likelihood, are never coming back."
+summary = "Jean Sendy (1910–1978) — Russian-born Parisian, London correspondent from 1945, translator of Raymond Chandler, amateur joiner, monocled dandy of the 1930s avant-garde — published in 1963 the first finished statement of the reading this project lives inside: the Hebrew Bible, taken at the letter, relates the sojourn on Earth of plural, physical, mortal Elohim. He then did something no one else in the lineage has done before or since: he staked the entire reading on a falsifiable prediction, in print, with a deadline — traces of the Elohim's installations would be found on the Moon within a year of the first landing, and if they were not, 'my hypothesis is to be held false.' This Explainer reads his whole corpus closely in the French — the 1963 Cahiers de cours de Moïse, La lune, clé de la Bible, Ces dieux qui firent le ciel et la terre, Nous autres, gens du Moyen Âge, L'Ère du Verseau, and the late Temps messianiques — and compares notes with the Raëlian canon at the depth the kinship deserves. It walks through his two genuinely original theses: that medieval exegesis stood closer to the text's real meaning than Renaissance and Enlightenment secularism ever did, and that the Kabbalah, engaged through Chief Rabbi Alexandre Safran, preserves a teaching older than Moses whose core promise — 'man will renew the acts related at the beginning of Genesis' — is a program now underway. It audits the wager honestly: Apollo found nothing, and by Sendy's own charlatan-clause the lunar ark stands refuted as formulated, a verdict he faced with more grace than his imitators ever acknowledge. And it handles, without polemic, the question that has flattened his reputation from both sides — whether the 1974 Raëlian revelation owes anything to the books Sendy said this 'brave jeune homme' had read — while marking the structural divergences between the two: his Elohim recolonize a ruined Earth rather than create life, his Yahweh is an immaterial Principle rather than a president, and his celestials, in all likelihood, are never coming back."
 keywords = ["Jean Sendy", "Elohim", "Célestes", "Theosites", "Galaxiens", "La lune clé de la Bible", "Moon Outpost of the Gods", "arc d'alliance", "precession of the equinoxes", "Age of Aquarius", "medievalism", "humanism", "Giordano Bruno", "Alexandre Safran", "Kabbalah", "tikkun olam", "Hamlet's Mill", "falsifiability", "paleocontact", "neo-euhemerism", "Raël", "Stefano Bigliardi"]
 references = [
     # — The canon under comparison —
@@ -68,7 +68,7 @@ footnotes = [
     { content = "Édouard Dhorme's translation of the Hebrew Bible for the Bibliothèque de la Pléiade (1956–1959) is the scholarly French rendering that preserves 'Iahvé Elohim' and refuses the 'linguistically indefensible' Éternel Dieu of confessional Bibles. Sendy told readers to check him against the Hebrew or against Dhorme and nothing else. The corpus documents this translation in its own right in the Dhorme Bible translation entry." },
     { content = "Sendy's names for the visitors shift with the book: Théosites (from a home planet 'Theos') in the 1963 Cahiers, les Célestes and les Venus-du-ciel ('the Come-from-the-sky') from 1968, Galaxiens in L'Ère du Verseau — with Elohim as the Hebrew term under all of them. He kept the terminology loose on purpose; the referent, plural physical beings, never moved." },
     { content = "Mascons ('mass concentrations') are gravitational anomalies detected under the lunar maria in 1968 by P. M. Muller and W. L. Sjogren from Lunar Orbiter Doppler data (Science 161, 680–684). Sendy, corresponding with JPL, seized on a provisional negative anomaly — a mass deficit — near 56°N 75°W as the possible signature of 'his' hollow base, and printed the coordinates. Post-Apollo selenophysics explains mascons by basin-filling basalt and mantle rebound; the deficit Sendy cited dissolved into better data, and the Moon's synchronous rotation and low bulk density — his two other 'irritating enigmas' — are now standard results of tidal locking and the giant-impact origin. The anomalies he leaned on were real gaps in 1968–70 lunar science; they have since closed naturally." },
-    { content = "Alexandre Safran (1910–2006) was elected Chief Rabbi of Romania in 1940, at twenty-nine, worked to obstruct the deportation of Romanian Jewry during the war, was expelled by the communist regime in 1947, and served as Chief Rabbi of Geneva from 1948 until his death. His La Cabale (Payot) is a rabbinically authoritative exposition, not an occultist one — which is precisely why Sendy valued it. Sendy reports (L'Ère du Verseau, pp. 64, 297) that Safran agreed to chair his 1969 Geneva lecture and confirmed, to a skeptical listener, that Sendy's postulate was compatible with the Tradition — while attributing the Tradition's antiquity to supernatural Revelation, where Sendy attributed it to physical visitors. Each borrowed the other's facts and declined the other's frame." },
+    { content = "Alexandre Safran (1910–2006) was elected Chief Rabbi of Romania in 1940, at twenty-nine, worked to obstruct the deportation of Romanian Jewry during the war, was expelled by the communist regime in 1947, and served as Chief Rabbi of Geneva from 1948 until his death. His La Cabale (Payot) is a rabbinically authoritative exposition, not an occultist one — which is precisely why Sendy valued it. Sendy reports (L'Ère du Verseau, pp. 64, 297) that Safran agreed to chair his 1969 Geneva lecture and confirmed, to a skeptical listener, that the Zohar teaches that the Earth goes round the Sun — while attributing the Tradition's antiquity to supernatural Revelation, where Sendy attributed it to physical visitors. Each borrowed the other's facts and declined the other's frame." },
     { content = "The heleq ('part') is a real unit of the Hebrew calendar: 1/1080 of an hour, about 3.33 seconds, used to this day in computing the molad, the mean lunar conjunction. Sendy's argument concerns its further subdivision (the rega and finer parts, per the religious manuals he cites) and a midrash he quotes from Bereshith Rabba X, 9 — that the Elohim alone 'enter into time to the breadth of a hair.' From these he builds a numerological case that the unit encodes a relation between the Earth, the number thirteen, and the speed of light. The argument is the most speculative in his corpus and he knew it; it is reported here as a datum about Sendy, not endorsed." },
     { content = "Sendy is routinely shelved with Louis Pauwels and Jacques Bergier's Le Matin des magiciens (1960) and the Planète milieu of 'fantastic realism.' He detested the association: chapter II of Les dieux nous sont nés opens on a Pauwels–Bergier quotation and attacks them for pages, and he defined réalisme fantastique as 'what the grocer's supplier has understood and retained of surrealism.' The confusion has a comic monument: Hergé, 'strongly unsettled' by Sendy's theses, put a Sendy-Bergier composite into Flight 714 as the telepathic Mik Ezdanitoff of the magazine Comète." },
     { content = "Three of Sendy's books reached English, all translated by Lowell Bair for Berkley in New York: Those Gods Who Made Heaven and Earth (1972, from Ces dieux qui firent le ciel et la terre), The Coming of the Gods (1973, from L'Ère du Verseau — the English title has misled more than one bibliography into treating it as a separate work), and The Moon: Outpost of the Gods (1975, from La lune, clé de la Bible). The Cahiers, Les dieux nous sont nés, Nous autres and Les temps messianiques were never translated — which means the medieval thesis and the Safran engagement, arguably his two most original contributions, remain invisible to Anglophone readers." },
@@ -81,10 +81,10 @@ found it have agreed not to publish, there is a grave marked with a
 name, two dates — 1910–1978 — and one sentence:
 
 > *L'ambition de l'honnête homme n'est pas de tout savoir sur tout,
-> mais de réduire au minimum le nombre de ses idées fausses.*
+> mais de réduire au minimum ses idées fausses.*
 >
 > The ambition of the honest man is not to know everything about
-> everything, but to reduce the number of his wrong ideas to a minimum.
+> everything, but to reduce his wrong ideas to a minimum.
 
 The name on the stone, Jean Sendy, was itself a reduction. The man
 under it was born Dimitri Abelson in Petrograd on 16 November 1910,
@@ -93,7 +93,7 @@ harbor at the age of eight, off a liner from Kristiania in May
 1919{{ <footnote id="1" /> }} — and finally to Paris, where the 1930s
 photographs by Wols show a young man with slicked-back hair, a
 patterned necktie, and a monocle. Naturalized French in 1938 as a
-"journalist," he surfaces after the war filing from London for the
+"journalist," he surfaces in 1945, filing from London for the
 Resistance-founded *Parisien libéré*, then disappears into the engine
 room of French publishing: translator of Raymond Chandler, James
 Hadley Chase and Peter Cheyney for the crime imprints, of Fredric
@@ -232,7 +232,7 @@ sinister" managers of the later Italian literature — Stefano
 Bigliardi, the one academic to have studied Sendy closely, calls his
 Celestials *"diaphanous, elusive, and fascinating figures."* They live
 in couples, recycle everything (including, on the millennial voyage
-out, their own dead — *"ils savent qu'ils ont mangé leurs ancêtres"*),
+out, their own dead: they *"savent qu'ils ont mangé leurs ancêtres"*),
 practice a severe efficiency ethic, and are bored in the way only a
 completed civilization can be bored. When he needs to convey their
 outlook he writes first-person chapters *as one of them* — the "novel"
@@ -250,7 +250,8 @@ deadline, and accepted in print what its failure would mean.
 
 The logic, laid out in *La lune, clé de la Bible* (1968): if the
 Celestials were physically *"à notre image,"* in our image, then their
-seven-millennium operation on Earth needed a staging base, and celestial
+operation on Earth, some fourteen thousand years long, needed a staging
+base, and celestial
 mechanics dictates where — the Moon, whose escape velocity is a fifth
 of Earth's. They would have fitted it out as what he calls, in perhaps
 the most Sendy phrase in six books, *"un Orly cosmonautique"* — a
@@ -259,11 +260,11 @@ the lunar subsoil should still hold traces: casemates on the visible
 face for watching Earth, observatories and a cosmodrome on the far
 side. And therefore:
 
-> *Il suffirait d'un tesson de poterie (ou une pièce de mécanique en
-> inox, ni soviétique ni U.S.) retrouvé sur le sol lunaire…*
+> *Il suffirait d'un tesson de poterie (ou d'une pièce de mécanique en
+> inox, ni soviétique ni U.S.) sur le sol lunaire…*
 >
 > A single pottery shard would suffice — or a piece of stainless-steel
-> machinery, neither Soviet nor American — found on lunar soil… to
+> machinery, neither Soviet nor American — on the lunar soil… to
 > validate the totality of the biblical text that allowed me to
 > predict, by theory, the discovery.
 >
@@ -311,16 +312,17 @@ the record, and it is what he would have demanded be written.
 
 What did the man himself do? Something in between grabbing branches
 and full concession, and the record should be stated exactly. The 1975
-book does not directly discuss the null result of Apollo; it quietly
-relocates the target — an underground cavity of some hundred cubic
+book does not directly discuss the null result of Apollo; it relocates
+the target — an underground cavity of some hundred cubic
 kilometers, to be sounded by Space Shuttle missions he expected around
 1980 — and re-arms the case with two new "anomalies," the fine
 structure of the Hebrew calendar's *heleq*{{ <footnote id="9" /> }} and
 the suspicious elegance of the lunar orbit. By the letter of his own
 charlatan-clause, the relocation is a branch grabbed, and honesty
 requires saying so. But the same honesty requires recording the
-rest: he never denied the miss, never re-dated the prophecy the way
-failed apocalypticists do, never founded anything, monetized nothing,
+rest: he moved the date once, in the open, and let the same condition
+ride on it. If the cavity proved to be only a cavity, he wrote, his
+hypothesis was false. He never founded anything, monetized nothing,
 gathered no followers, and kept telling interviewers that his first
 book had proposed *"a hypothesis"* which he had developed *"from book
 to book."* At the 1974 science-fiction congress at Clermont-Ferrand,
@@ -341,10 +343,11 @@ prehistorian of the age, whom he revered and who did *not* endorse his
 hypothesis — for correcting his Lascaux dating; he thanks the
 astrophysicist Evry Schatzman, militant rationalist and president of
 the Union Rationaliste, for redoing his energy calculations, which had
-been wrong by orders of magnitude; and he prints the geneticist
-Hilaire Cuny's verdict that the chromosome-compatibility problem
-leaves the interbreeding of Celestials and humans *"no more than a
-0.01% chance of being right."* He published the number. It was
+been wrong by orders of magnitude; and he prints the objection of
+Hilaire Cuny, who read the manuscript and asked whether Celestials and
+humans could have been alike enough biologically to have children. Cuny,
+he adds, gives him *"no more than a 0.01% chance of being right."* He
+published the number. It was
 Schatzman — a communist astrophysicist who believed in
 extraterrestrial life and saw in Sendy's ideas a way of
 "naturalizing" scripture — who wrote him the introductions for his
@@ -428,12 +431,14 @@ chapter on him remains the most loving thing in his six books.
 
 It is worth pausing on how strange and how disciplined this position
 is. Sendy does not reject science for the Middle Ages; he claims the
-Middle Ages *for* science — *"Nous, nous raisonnons comme le Moyen
-Age: nous partons d'un Principe, et nous en cherchons la vérification
-expérimentale… Les médiévaux appelaient « Dieu » le Principe Initial?
-Et alors? Nous, nous l'appelons Physique Théorique"* — we reason like
+Middle Ages *for* science — *"Nous, nous raisonnons comme le Moyen Age,
+nous partons d'un Principe, et nous en cherchons la vérification
+expérimentale. Les médiévaux d'il y a cinq siècles appelaient « Dieu »
+le Principe Initial ? Et alors ? Nous, nous l'appelons Physique
+Théorique"* — we reason like
 the Middle Ages: we start from a Principle and seek its experimental
-verification; the medievals called the Initial Principle "God" — so
+verification; the medievals of five centuries ago called the Initial
+Principle "God" — so
 what? We call it Theoretical Physics. The villain of his history of
 exegesis is Plotinus, whose casuistry — the ontologically different,
 purely spiritual pre-Fall man — retrojected supernatural categories
@@ -507,8 +512,8 @@ beneath its opaque clouds — *"et Carl Sagan a un projet très au point
 pour dissiper les nuages de Vénus et y faire briller la lumière du
 Soleil"* — and Carl Sagan has a well-developed project to disperse the
 clouds of Venus and make the light of the Sun shine there. The Venera
-probes as the *ruach* over the waters; Sagan's terraforming papers as
-*let there be light*; humanity, one Genesis day into its own
+probes as the *ruach* over the waters; Sagan's Venus project as *let
+there be light*; humanity, one Genesis day into its own
 curriculum, redoing the fathers' works in order. He never uses the
 Lurianic phrase *tikkun olam*, and the scrupulous will keep the
 concepts distinct — the kabbalists' repair is cosmic and liturgical,
@@ -527,11 +532,11 @@ in which *"l'homme saura accomplir les actes attribués… aux Élohim par
 la Genèse."*
 
 The connection to Safran was personal, and the detail matters because
-it is the only endorsement of its kind in the whole ancient-astronaut
-literature: in 1969, in Geneva, the Chief Rabbi agreed to *chair*
+few authors in the ancient-astronaut literature can show anything like
+it: in 1969, in Geneva, the Chief Rabbi agreed to *chair*
 Sendy's public lecture, and — Sendy reports in *L'Ère du Verseau*,
-naming him — confirmed to a skeptical member of the audience that
-Sendy's initial postulate was compatible with the Tradition. Safran,
+naming him — confirmed to a skeptical member of the audience that the
+Zohar teaches that the Earth goes round the Sun. Safran,
 of course, held the Tradition's antiquity to be the mark of
 supernatural Revelation; Sendy held it to be the mark of physical
 teachers; each man took the other's facts and left the other's frame
@@ -542,8 +547,8 @@ supernatural."* Around this axis he arranged the rest of his Hebrew
 apparatus: Rashi consulted on the Nephilim; the Zohar read for its
 heliocentrism and for *"Le Commencement fit les Élohim"*; the
 gematria worked like crossword discipline (Eliezer = 318 = Abraham's
-armed men — the text *"libellé comme un chèque,"* drawn up like a
-check); Léon Askénazi — "Manitou," the great post-war teacher of
+armed men — the two chapters *"libellés comme un chèque,"* drawn up like
+a check); Léon Askénazi — "Manitou," the great post-war teacher of
 French Jewry — quoted, with authorization, confirming that the
 hypothesis was compatible with the kabbalistic Tradition without
 endorsing its conclusions. And, at the far speculative edge, the
@@ -575,7 +580,7 @@ same way, as testimony:
 {% <library book="the-book-which-tells-the-truth" chapter={3} verse={251}> %}
 Elohim, cela veut dire littéralement «venus du ciel» en Hébreu.
 
-Elohim literally means "those come from the sky" in Hebrew.
+Elohim means literally "those who came from the sky" in Hebrew.
 {% </library> %}
 
 The convergence here is nearly verbal — Sendy's coinage and the
@@ -611,7 +616,8 @@ reading this project has set out at length in [The Flood Was a Reset,
 Not a Punishment](/articles/the-flood-was-a-reset-not-a-punishment/).
 Babel follows in both tellings as unauthorized rocketry: Sendy's
 launch tower born of doubt, the canon's account of a people who
-*"undertook the conquest of space"* toward the creators' planet before
+*"undertook to launch into the conquest of space"* toward the creators'
+planet before
 being scattered
 ({% <libref book="the-book-which-tells-the-truth" chapter={2} verse={72}> %}TBWTT 2:72{% </libref> %}).
 
@@ -623,12 +629,13 @@ the {% <wiki slug="great-year"> %}Great Year{% </wiki> %}'s turn into
 Aquarius around 1950 — is, at architectural scale, the corpus's own
 {% <wiki slug="world-age"> %}world-age{% </wiki> %} framework, and the
 [Age of Aquarius](/timeline/age-of-aquarius/) of this project's
-timeline opens within five years of Sendy's date: the canon fixes the
-era of the Apocalypse — apocalypse as unveiling — at 1945, the year
-science became capable of both self-destruction and creation, where
-Sendy fixes 1950 by the vernal point. Five years apart, by two
-entirely different roads: one dates the age by an astronomical clock,
-the other by Hiroshima. Sendy's strongest argument in this register —
+timeline opens within a few years of Sendy's date: the canon counts the
+era of the Apocalypse — apocalypse as unveiling — from 1946, the first
+year after Hiroshima, where Sendy fixes 1950 by the vernal point. Four
+years apart, by two entirely different roads: one dates the age by an
+astronomical clock, the other by the event that put humanity's
+destruction in its own hands. Sendy's strongest argument in this
+register —
 that prophecies assigning the Golden Age to Aquarius are a millennium
 older than Hipparchus, the first man demonstrably *able* to discover
 precession, so that someone before history must have been told — is
@@ -660,9 +667,10 @@ bamboo control towers after the Americans left "toward the heavens" —
 four decades before Biglino's John Frum chapters; the insistence, in
 both systems, that *nothing supernatural exists* and that
 {% <wiki slug="infinity"> %}infinity{% </wiki> %} is the only honest name
-for what religion gestured at. Sendy: *"Iahvé est aussi immatériel
-qu'un principe mathématique"* — as immaterial as a mathematical
-principle. The canon: no Person at the top, because there is no top.
+for what religion gestured at. Sendy: *"YHWH désigne un principe, aussi
+immatériel qu'un principe mathématique"* — YHWH designates a principle,
+as immaterial as a mathematical principle. The canon: no Person at the
+top, because there is no top.
 
 ## Where the readings part ways
 
@@ -728,9 +736,10 @@ that *elohim* is plural and concrete, and diverge only on the org
 chart above it.{% </claim> %} The plural is in the text; the presidency, the canon
 would agree, took testimony to learn.
 
-**The return.** Sendy expected none. *"Les cosmonautes, selon toute
-vraisemblance, ne reviendront pas"* — the cosmonauts, in all
-likelihood, will not come back (*Ces dieux*, p. 238). What awaits
+**The return.** Sendy expected none. The very reason that makes their
+ancient stay probable to him *"me fait tenir pour infiniment improbable
+leur retour"* — makes me hold their return to be infinitely improbable
+(*Ces dieux*, ch. 34). What awaits
 mankind, in his system, is an inheritance to *collect* — the lunar
 archive, the "arc of the covenant" — and, beyond it, radio-and-laser
 contact between equals: the Galactic community whose membership
@@ -744,10 +753,10 @@ rendezvous, and it flows from the deepest difference of all —
 
 **Testimony versus hypothesis.** — which is the one the reader has
 been waiting for. In 1974 Claude Vorilhon published [*The Book Which
-Tells the Truth*](/library/the-book-which-tells-the-truth/); by 1975,
-in *Les temps messianiques*, Sendy had read it, or heard enough, and
-left one sentence about it, in a passage on the Betty and Barney Hill
-affair:
+Tells the Truth*](/library/the-book-which-tells-the-truth/); in 1975, in
+*Les temps messianiques*, in a passage on the Betty and Barney Hill
+affair, Sendy left one sentence that has been read ever since as a
+remark about its author:
 
 > *…l'aimable fumisterie du brave jeune homme qui, ayant lu mes
 > livres, a décidé d'appeler « les Élohim » ces extraterrestres
@@ -760,8 +769,9 @@ affair:
 >
 > — *Les temps messianiques*, p. 233
 
-He does not name Vorilhon; in 1975 France no other candidate exists.
-The sentence is drily affectionate as Sendy's insults go — *aimable*,
+He names nobody. It is Bigliardi who takes the young man to be Vorilhon,
+and no better candidate has been proposed. The sentence is drily
+affectionate as Sendy's insults go — *aimable*,
 *brave* — and it states, as fact, the claim at the center of the
 plagiarism dossier{{ <footnote id="12" /> }} that has shadowed both men's
 reputations since: that the young contactee had *read his books*.
@@ -831,9 +841,9 @@ point precisely because he paid up.
 exegesis — Byzantine Hebraists, Eckhart, Bruno, the Kabbalah of
 Safran — as *closer to the text* than the Enlightenment's God-or-fable
 dilemma. The corpus's stance that the supernatural is a late
-corruption of a concrete record, and its
-{% <wiki slug="four-levels"> %}four-level{% </wiki> %} reading discipline,
-have their modern charter in *Nous autres, gens du Moyen Âge*.
+corruption of a concrete record, and its habit of reading a text on
+several levels, have their modern charter in *Nous autres, gens du Moyen
+Âge*.
 
 **The precessional spine.** The Genesis days as world-ages, the
 Hipparchus argument for the antiquity of precessional knowledge, the
@@ -853,9 +863,9 @@ kind of oddity his method was built to notice. His UFO position —
 skeptical of visitation, insistent that the phenomenon be studied
 statistically, open to exotic-but-physical mechanisms like his laser
 holograms — maps almost exactly onto the corpus's own
-{% <wiki slug="ufology"> %}ufology{% </wiki> %} stance, and his contempt
-for the *"littérature nauséabonde"* of the saucer press is the
-ancestor of this project's allergy to the same.
+{% <wiki slug="ufology"> %}ufology{% </wiki> %} stance, and his contempt for the saucer press, *"une
+littérature que je tiens pour nauséabonde,"* is the ancestor of this
+project's allergy to the same.
 
 **A register.** Last and largest: the tone. *"Personne ne vous
 demande de croire… je n'apporte pas un évangile, je propose une
@@ -899,11 +909,11 @@ inherit his conditions, his register, his wheel of ages — and his
 unfinished question. The canon holds that the rendezvous stands, at
 different coordinates: an embassy on Earth rather than an archive on
 the Moon, hosts rather than excavators. Sendy would have demanded the
-usual thing of that claim — a consequence, checkable, with a date —
-and the canon, unusually for a religion, offers one: the creators
-return when the embassy is built and the age completes; the
-{% <wiki slug="third-temple"> %}terms are in writing{% </wiki> %}. He
-would have read the fine print with his monocle and made a joke. It
+usual thing of that claim — a consequence, checkable, with a date. The
+canon, unusually for a religion, offers half of it: the
+{% <wiki slug="great-return"> %}conditions of the return{% </wiki> %} are in writing, among them an embassy that has
+yet to be built, and no date is given. He would have read the fine print
+with his monocle and made a joke. It
 is a loss to the whole conversation that he did not live to make it.
 *Pari tenu.*
 

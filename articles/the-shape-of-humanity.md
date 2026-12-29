@@ -26,7 +26,7 @@ references = [
 
     # — The framework as the project has articulated it —
     { title = "Cosmic Competition — Wheel of Heaven wiki (the multiple-humanities framework: Earth as one of several humanities evaluated for the inheritance)", author = "Wheel of Heaven", date = "2026" },
-    { title = "Saṃsāra — Wheel of Heaven wiki (the civilizational rereading of the cycle: rise to scientific capacity, then escape or fall back to the primitive state)", author = "Wheel of Heaven", date = "2026" },
+    { title = "Saṃsāra — Wheel of Heaven wiki (the wheel of rebirth in the Indian religions, and the second Message's application of it to whole humanities)", author = "Wheel of Heaven", date = "2026" },
     { title = "Golden Age — Wheel of Heaven wiki (the operational form of life available if the Aquarian-age threshold is navigated successfully)", author = "Wheel of Heaven", date = "2026" },
     { title = "Cosmic Chain — Wheel of Heaven wiki (the indefinitely extended sequence of created-and-creating civilizations)", author = "Wheel of Heaven", date = "2026" },
     { title = "Mass Effect — Wheel of Heaven wiki (the Law of Masstime; the scale-dependence of biological time invoked in 'The Infinite in Both Directions')", author = "Wheel of Heaven", date = "2026" },
@@ -123,8 +123,8 @@ fail to be born.
 
 The Wheel of Heaven project has a name for the parts of that picture. The
 comparison of humanities across worlds it calls
-{% <wiki slug="cosmic-competition"> %}Cosmic Competition{% </wiki> %}; the
-failure mode it calls {% <wiki slug="samsara"> %}Saṃsāra{% </wiki> %}; the
+{% <wiki slug="cosmic-competition"> %}Cosmic Competition{% </wiki> %}; the relapse into the primitive state it reads, with
+the second Message, in the Buddhist picture of {% <wiki slug="samsara"> %}saṃsāra{% </wiki> %}; the
 successful outcome it calls the {% <wiki slug="golden-age"> %}Golden
 Age{% </wiki> %}. What it does not yet have is a name for the *science itself*
 — the discipline that would study the organism as an organism. This
@@ -427,8 +427,9 @@ now literally visible from orbit: a planet that eight decades ago had no
 integrated nervous system now has one, carrying the signals of eight
 billion cells across itself at the speed of light. The canon named the
 threshold precisely — the {% <wiki slug="apocalypse"> %}Age of the
-Apocalypse{% </wiki> %}, the age of *revelation*, dated to 1945, defined by the
-moment humanity could both destroy itself with the atom and speak across
+Apocalypse{% </wiki> %}, the age of *revelation*, counted from 1946, the year
+after Hiroshima, and defined by the moment humanity could both destroy
+itself with the atom and speak across
 the oceans and see with electronic eyes. Read morphologically, that is the
 description of an organism whose nervous system has just switched on, in
 the same instant that it acquired the power to kill itself.
@@ -526,9 +527,9 @@ back into the cycle each time it is in a position to choose; these demons
 are aggressiveness against one's fellows or against the nature in which one
 lives, and the state of beatitude through awakening is the golden age of
 civilizations where science is at the service of men … It is the choice
-between paradise, which a pacific use of science permits, and the hell of a
-return to the primitive stage, where man undergoes nature instead of
-dominating it to profit from it.
+between paradise, which a peaceful use of science permits, and the hell of a
+return to the primitive stage, where man is at the mercy of nature instead
+of mastering it to profit from it.
 {% </library> %}
 
 This is the failure mode stated as cosmology. A humanity that reaches the
@@ -543,7 +544,7 @@ entails of sufferings." The wheel turns; the organism miscarries; another
 humanity, on this world or another, starts the gestation over. This is
 what the {% <wiki slug="swastika"> %}swastika{% </wiki> %} at the center of the
 Elohim's emblem means, on Yahweh's own gloss — not a political obscenity
-but the oldest human sign for the cycle, "the svastika or gammadion cross
+but the oldest human sign for the cycle, "the swastika or gammadion cross
 which one finds in numerous ancient writings and which signifies the
 cycle."
 
@@ -726,13 +727,10 @@ the first time, divide on purpose.
 - [Cosmic Competition](/wiki/cosmic-competition/) — the multiple-humanities
   framework: Earth as one of several humanities created and evaluated for
   the inheritance.
-- [Saṃsāra](/wiki/samsara/) — the civilizational rereading of the cycle:
-  rise to scientific capacity, then escape into the Golden Age or fall back
-  to the primitive state.
+- [Saṃsāra](/wiki/samsara/) — the wheel of rebirth in the Indian religions, and the second Message's application of it to whole humanities: escape into the Golden Age, or a fall back to the primitive state.
 - [The Golden Age](/wiki/golden-age/) — the operational form of life that
   becomes available if humanity navigates the Aquarian-age threshold.
-- [The Apocalypse](/wiki/apocalypse/) — the age of revelation, dated to
-  1945: the moment the organism's nervous system switched on alongside the
+- [The Apocalypse](/wiki/apocalypse/) — the age of revelation, counted from 1946: the moment the organism's nervous system switched on alongside the
   power to end itself.
 - [Mass Effect](/wiki/mass-effect/) and
   [*The Infinite in Both Directions*](/articles/the-infinite-in-both-directions/)

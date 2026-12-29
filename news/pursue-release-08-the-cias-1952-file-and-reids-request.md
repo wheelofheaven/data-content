@@ -13,7 +13,7 @@ core_versions = { woh-claim-0057 = "0.2.0" }
 editorial_pass = "2026-05"
 summary = "Four weeks after Release 07, the U.S. Department of War posted Release 08 at war.gov/UFO: 43 files — 40 documents and three infrared videos — of which 37 come from the Department and six from the Central Intelligence Agency. The CIA files are the agency's own record of the summer and autumn of 1952, when a wave of sightings over Washington led its Office of Scientific Intelligence to study the subject, keep its interest secret, and propose a panel of scientists; one memorandum states that \"interplanetary aspects and alien origin\" had not been \"thoroughly excluded from consideration.\" The release also completes the paper trail of the Defense Intelligence Agency's 2008–2012 AAWSAP program from the government's side: Senator Harry Reid's 2009 request to place it under a restricted special access program, and the DIA's finding that there were \"insufficient grounds\" to do so. Beside them sit the contractor's 538-page ten-month report, the two file numbers Release 07 had skipped, a 1953 sighting by Lockheed's chief engineer Clarence \"Kelly\" Johnson, and seventeen Air Force reports from the weeks after Sputnik, among them the Levelland engine stoppages and the Kearney contact claim of Reinhold Schmidt. The corpus registers Release 08 as context for reading the canon, not as a sign of the return."
 filed_under = "The Context of the Present"
-cross_reference = "Age of Aquarius, §IX"
+cross_reference = "Age of Aquarius, §XI"
 canon_links = [
     { title = "Age of Aquarius", path = "/timeline/age-of-aquarius/" },
     { title = "PURSUE", path = "/wiki/pursue/" },
@@ -42,7 +42,7 @@ sources = [
 ]
 +++
 
-*Filed under: The Context of the Present. Cross-reference: [Age of Aquarius](/timeline/age-of-aquarius/), §IX. Previous dispatches: [PURSUE Release 01](/news/pursue-release-01-uap-files/), [PURSUE Release 02](/news/pursue-release-02-spheres-and-transmedium/), [PURSUE Release 03](/news/pursue-release-03-multi-agency-and-international/), [PURSUE Release 04](/news/pursue-release-04-the-nuclear-nexus/), [PURSUE Release 05](/news/pursue-release-05-triangles-and-the-white-house-file/), [PURSUE Release 06](/news/pursue-release-06-warp-drives-and-the-tremonton-film/), [PURSUE Release 07](/news/pursue-release-07-a-black-triangle-and-the-utah-ranch/).*
+*Filed under: The Context of the Present. Cross-reference: [Age of Aquarius](/timeline/age-of-aquarius/), §XI. Previous dispatches: [PURSUE Release 01](/news/pursue-release-01-uap-files/), [PURSUE Release 02](/news/pursue-release-02-spheres-and-transmedium/), [PURSUE Release 03](/news/pursue-release-03-multi-agency-and-international/), [PURSUE Release 04](/news/pursue-release-04-the-nuclear-nexus/), [PURSUE Release 05](/news/pursue-release-05-triangles-and-the-white-house-file/), [PURSUE Release 06](/news/pursue-release-06-warp-drives-and-the-tremonton-film/), [PURSUE Release 07](/news/pursue-release-07-a-black-triangle-and-the-utah-ranch/).*
 
 ## What was released
 
@@ -88,7 +88,7 @@ Two cautions attach to the headline material. First, the CIA's phrase about "ali
 
 ## Where this sits in the Wheel of Heaven framework
 
-The [Age of Aquarius](/timeline/age-of-aquarius/) chapter lists the sequence of official UAP engagements among the changes that make up the context of the present (§IX), and treats them as context, not signs. Release 08 belongs to that context. The contact the canon anticipates is official, conditional, and undated, and no file release moves it.
+The [Age of Aquarius](/timeline/age-of-aquarius/) chapter lists the sequence of official UAP engagements among the changes that make up the context of the present (§XI), and treats them as context, not signs. Release 08 belongs to that context. The contact the canon anticipates is official, conditional, and undated, and no file release moves it.
 
 **Wheel of Heaven interpretation, marked as such.** Two items carry the framework's interest. The first is the CIA's choice in August 1952. Faced with a few hundred reports it could not explain, the agency decided to keep studying them and to make sure the public did not learn that it was doing so, because public knowledge of its interest would be taken as confirmation of "unpublished facts." Release 07 published the Kennedy-era rule that the government should never "conjecture on the origin of an object." Release 08 shows the same posture a decade earlier, written down at its source: the question of origin stays open inside the government and closed outside it. The canon's account of the [Elohim](/wiki/elohim/) assumes that acknowledgment, when it comes, will come from governments; these files show how early, and how deliberately, the American government chose silence on it.
 

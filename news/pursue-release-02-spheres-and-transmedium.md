@@ -1,6 +1,6 @@
 +++
 title = "PURSUE Release 02: Spheres, Transmedium Cases, and the First Color Video"
-description = "On May 22, 2026, the Department of War published the second PURSUE tranche — 50+ items including 40+ videos, the first color sphere footage, and the Jordan–Syria Reaper case."
+description = "On May 22, 2026, the Department of War published the second PURSUE tranche — 64 files including 51 videos, the first color sphere footage, and the Jordan–Syria Reaper case."
 date = 2026-05-22
 template = "news-page.html"
 
@@ -11,9 +11,9 @@ claim_type = "inferred"
 core_claim_ids = ["woh-claim-0057"]
 core_versions = { woh-claim-0057 = "0.2.0" }
 editorial_pass = "2026-05"
-summary = "Two weeks after PURSUE Release 01, the U.S. Department of War posted Release 02 at war.gov/UFO: more than fifty previously classified items, including the first non-thermal, full-color UAP video, an MQ-9 Reaper weapons-lock incident on the Jordan–Syria border, a March 2022 submarine encounter with transmedium spherical objects, and 116 archival pages from Sandia, New Mexico, 1948–1950. The corpus registers Release 02 as context for reading the canon, not as a sign of the return."
+summary = "Two weeks after PURSUE Release 01, the U.S. Department of War posted Release 02 at war.gov/UFO: 64 files, 51 of them videos, including the first non-thermal, full-color UAP video, an MQ-9 Reaper weapons-lock incident on the Jordan–Syria border, a March 2022 submarine encounter with transmedium spherical objects, and 116 archival pages from Sandia, New Mexico, 1948–1950. The corpus registers Release 02 as context for reading the canon, not as a sign of the return."
 filed_under = "The Context of the Present"
-cross_reference = "Age of Aquarius, §IX"
+cross_reference = "Age of Aquarius, §XI"
 canon_links = [
     { title = "Age of Aquarius", path = "/timeline/age-of-aquarius/" },
     { title = "PURSUE", path = "/wiki/pursue/" },
@@ -32,11 +32,11 @@ sources = [
 ]
 +++
 
-*Filed under: The Context of the Present. Cross-reference: [Age of Aquarius](/timeline/age-of-aquarius/), §IX. Previous dispatch: [PURSUE Release 01](/news/pursue-release-01-uap-files/).*
+*Filed under: The Context of the Present. Cross-reference: [Age of Aquarius](/timeline/age-of-aquarius/), §XI. Previous dispatch: [PURSUE Release 01](/news/pursue-release-01-uap-files/).*
 
 ## What was released
 
-On May 22, 2026 — two weeks to the day after the opening tranche — the United States Department of War posted the second release of declassified records under the **[Presidential Unsealing and Reporting System for UAP Encounters (PURSUE)](/wiki/pursue/)** at war.gov/UFO. The new batch contains more than fifty previously classified items, of which over forty are videos. The cadence the Department promised at launch — rolling tranches "every few weeks" — has held.
+On May 22, 2026 — two weeks to the day after the opening tranche — the United States Department of War posted the second release of declassified records under the **[Presidential Unsealing and Reporting System for UAP Encounters (PURSUE)](/wiki/pursue/)** at war.gov/UFO. The new batch contains 64 files: 51 videos, 7 audio recordings and 6 documents. The cadence the Department promised at launch — rolling tranches "every few weeks" — has held.
 
 Release 02 is materially different from Release 01 in three respects: the imagery is dramatically clearer, the case mix tilts toward sensor footage from active military platforms rather than archival stills, and the release includes for the first time a **non-thermal, full-color** video of an unidentified object. The notable items, named by the Department and mainstream coverage, include:
 
@@ -65,11 +65,11 @@ First, the **image-quality jump**. Release 01 drew criticism — including from 
 
 Second, the **transmedium category**. The March 2022 submarine encounter and the foreign-sub-surfacing clip introduce, for the first time on a dot-gov domain with full institutional backing, the category of objects operating across the air-water boundary — the "transmedium" capability that has been a recurring claim in unofficial UAP discourse for decades and that the All-domain Anomaly Resolution Office has begun to acknowledge in classified briefings. Its appearance in a public-facing release is a structural change in what the U.S. government is willing to put on the record.
 
-Third, the **temporal range**. The 1948–1950 Sandia documents are the deepest archival material PURSUE has surfaced so far. Sandia in that window was the principal U.S. nuclear-weapons engineering site, and a sustained series of unresolved aerial-anomaly sightings at that location, in those years, is the kind of historical material that previous declassification efforts have consistently declined to release in indexed form. The Department has now done so.
+Third, the **temporal range**. The 1948–1950 Sandia documents are the oldest material in this release; Release 01 already had an FBI file that begins in 1947 and an Air Force report of November 1948. Sandia in that window was the principal U.S. nuclear-weapons engineering site, and a sustained series of unresolved aerial-anomaly sightings at that location, in those years, is the kind of historical material that previous declassification efforts have consistently declined to release in indexed form. The Department has now done so.
 
 ## Where this sits in the Wheel of Heaven framework
 
-The [Age of Aquarius](/timeline/age-of-aquarius/) chapter, in §IX ("The Context of the Present"), lists the post-2017 sequence of official UAP engagements among the changes that separate the present moment from the cultural conditions of 1973, and treats them as context, not signs. Release 02 belongs to that context. The contact the canon anticipates remains what it was before the release: official, conditional, and undated.
+The [Age of Aquarius](/timeline/age-of-aquarius/) chapter, in §XI ("The Competition and the Lights in the Sky"), lists the post-2017 sequence of official UAP engagements among the changes that separate the present moment from the cultural conditions of 1973, and treats them as context, not signs. Release 02 belongs to that context. The contact the canon anticipates remains what it was before the release: official, conditional, and undated.
 
 **Wheel of Heaven interpretation.** Four observations follow from locating Release 02 within the framework.
 
@@ -79,7 +79,7 @@ Second, the **specific motif** running through Release 02 — spherical objects,
 
 Third, the **transmedium category** is the one the standard skeptical explanations — optical artifacts, weather balloons, drones, parallax effects — have least to say about, and its arrival in the public-facing record will sharpen that debate. The corpus records this as a fact about the debate. It does not count the category in the framework's favour: the framework rests on the canon's reports, not on what any sensor recorded.
 
-Fourth, the **1948–1950 Sandia documents** come from the years just after the atomic threshold of 1945, which the canon treats as the opening of the present era. The post-1945 period saw a sustained pattern of unresolved aerial-anomaly reports at nuclear weapons facilities specifically. {% <claim type="inferred" id="woh-claim-0057"> %}The Sandia documents are not evidence for the framework, and the corpus does not read them as traces of the Elohim; what they do is place primary-source material from that period and that class of site into the public record for the first time at institutional scale.{% </claim> %}
+Fourth, the **1948–1950 Sandia documents** come from the years just after the atomic threshold of 1945; the canon counts the present era from the year that followed. The post-1945 period saw a sustained pattern of unresolved aerial-anomaly reports at nuclear weapons facilities specifically. {% <claim type="inferred" id="woh-claim-0057"> %}The Sandia documents are not evidence for the framework, and the corpus does not read them as traces of the Elohim; what they do is place primary-source material from that period and that class of site into the public record for the first time at institutional scale.{% </claim> %}
 
 ## Where this sits in the broader trajectory
 
@@ -101,7 +101,7 @@ Fourth, the **1948–1950 Sandia documents** come from the years just after the 
 | 2023, Jul 26 | Congressional UAP hearing; Grusch, Graves, Fravor testimony | confirmed |
 | 2024, Jun | "Pulsing orb over water" encounter | per Release 02 |
 | Undated | DOW-UAP-PR051 MQ-9 Reaper weapons-lock on Jordan–Syria border | per Release 02 |
-| 2025, Nov 19 | Trump directive to Department of War to begin file release | per Truth Social |
+| 2026, Feb 19 | Trump announces on Truth Social that he will direct the release of files | per Truth Social |
 | 2026, May 8 | [PURSUE Release 01](/news/pursue-release-01-uap-files/) posted at war.gov/UFO | previous dispatch |
 | **2026, May 22** | **PURSUE Release 02 posted at war.gov/UFO** | **today** |
 | 2026 → ongoing | Release 03 "actively being processed for publication" per Department of War | scheduled |

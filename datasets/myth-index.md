@@ -7,7 +7,7 @@ template = "dataset-page.html"
 core_claim_ids = ["woh-claim-0056", "woh-claim-0060"]
 core_versions = { woh-claim-0056 = "0.1.0", woh-claim-0060 = "0.1.0" }
 dataset_name = "Wheel of Heaven Myth Index"
-dataset_version = "1.1"
+dataset_version = "1.2"
 license = "CC0-1.0"
 license_url = "https://creativecommons.org/publicdomain/zero/1.0/"
 updated = "2026-11-20"
@@ -25,12 +25,12 @@ downloads = [
     { label = "JSON", url = "https://api.wheelofheaven.world/v1/datasets/myth-index.json", format = "application/json", note = "Self-describing: columns + rows; motif lists as arrays." },
 ]
 
-citation_text = "Zinsfuss, Zara. Wheel of Heaven Myth Index, version 1.1. Wheel of Heaven, 2026. CC0-1.0. https://www.wheelofheaven.world/datasets/myth-index/"
+citation_text = "Zinsfuss, Zara. Wheel of Heaven Myth Index, version 1.2. Wheel of Heaven, 2026. CC0-1.0. https://www.wheelofheaven.world/datasets/myth-index/"
 citation_bibtex = '''@misc{woh-myth-index,
   title  = {Wheel of Heaven Myth Index},
   author = {Zinsfuss, Zara},
   year   = {2026},
-  note   = {Version 1.1; CC0-1.0 public domain},
+  note   = {Version 1.2; CC0-1.0 public domain},
   url    = {https://www.wheelofheaven.world/datasets/myth-index/}
 }'''
 +++

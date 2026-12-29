@@ -80,7 +80,7 @@ footnotes = [
     { content = "The auxiliary-language commitments are specific, and they connect. 'Abdu'l-Bahá praised Esperanto as a candidate for the Bahá'í principle of a universal auxiliary language, and Lidia Zamenhof — youngest daughter of Esperanto's inventor — became a Bahá'í in 1925 and translated its literature. Oomoto adopted Esperanto from the early 1920s (one account traces the decision to interfaith contact with Bahá'ís in 1921) and still publishes in it; the motto over its Kameoka center reads Unu Dio, Unu Mondo, Unu Interlingvo — one God, one world, one interlanguage. The Raëlian canon, without naming Esperanto, orders 'a new language, inspired by all of them,' compulsory in every school on Earth (TBWTT 6:16)." },
     { content = "Tam Kỳ Phổ Độ — 'the Third Great Universal Amnesty' (or Salvation) — is Caodaism's periodization of revelation: two prior amnesties delivered the founders of the world's religions; their messages decayed in transmission; the third and final amnesty dispenses with human intermediaries, God dictating directly through the séance basket. The full official name of the religion, Đại Đạo Tam Kỳ Phổ Độ, carries the doctrine in its title." },
     { content = "The Caodaist founding declaration (the Khai Đạo petition to the French colonial administration) is dated 7 October 1926 — the same calendar date the Raëlian canon gives, forty-nine years later, for the second encounter. Nothing is claimed for the coincidence here; it is recorded because the corpus's readers notice such things, and it is better recorded with its weight stated: none." },
-    { content = "The phrase 'forty prophets' does not occur verbatim in the three founding books. The number enters the canon at the 1975 meal scene — 'The forty men and women present at this meal are all beings representative of the religions created following our contacts on the Earth' (ETTMTTP 2:64) — and the movement's later usage ('the last of forty prophets') is an articulation of that sentence. No complete list of the forty exists anywhere in the canon or the movement's literature; the corpus's own catalog marks the enumeration as reconstruction." },
+    { content = "The phrase 'forty prophets' does not occur verbatim in the three founding books. The number enters the canon at the 1975 meal scene — 'The forty or so men and women present at this meal are all beings representative of the religions created following our contacts on the Earth' (ETTMTTP 2:64) — and the movement's later usage ('the last of forty prophets') is an articulation of that sentence. No complete list of the forty exists anywhere in the canon or the movement's literature; the corpus's own catalog marks the enumeration as reconstruction." },
     { content = "Geniocracy, the 1977 program: intelligence measured by 'sophisticated scientific tests'; the franchise restricted to those 10 percent above the mean, eligibility for office to those 50 percent above it — by the book's own arithmetic, an electorate of 27.5 percent of the population. The book packages itself as secular political philosophy; the Elohim appear in the main text essentially not at all, and the disclosure that geniocracy is 'practiced by the Elohim on their own planet' sits in the advertising back matter. The proposal's vocabulary for the excluded is of its era and reads accordingly today; the movement itself has treated the program as aspirational rather than operative." }
 ]
 +++
@@ -175,19 +175,18 @@ Asked, in the first book, why he of all people had been chosen, the being
 gives a sociological rationale for the choice:
 
 {% <library book="the-book-which-tells-the-truth" chapter={1} verse={46}> %}
-For many reasons. First, we needed someone in a country where new ideas
-are well received and it is possible to express them. France is the
-country where democracy was born, and its image throughout the world is
-that of the land of liberty. Next, we needed someone intelligent and open
-to everything. Finally—and above all—we needed someone who is a
-free-thinker without being anti-religious. With a Jewish father and a
-Catholic mother, you happen to be the ideal link between two peoples very
-important in the history of the world. Moreover, your occupation does not
-predispose you in any way to revelations that most would find
-unbelievable, which will make your words more credible. Not being a
-scientist, you will not complicate matters and will explain them simply.
-Not being a literary man, you will not write convoluted sentences that are
-hard for most people to read.
+For many reasons. First, we needed someone in a country where new ideas are
+well received and it is possible to express them. France is the country
+where democracy was born, and its image throughout the world is that of the
+land of liberty. Next, we needed someone intelligent and open to everything.
+Finally—and above all—we needed someone who is a free-thinker without being
+anti-religious. With a Jewish father and a Catholic mother, you happen to be
+the ideal link between two peoples very important in the history of the
+world. Moreover, your occupation does not predispose you in any way to
+revelations that are, for the most part, unbelievable, which will make your
+words more credible. Not being a scientist, you will not complicate matters
+and will explain them simply. Not being a literary man, you will not write
+convoluted sentences that are hard for most people to read.
 {% </library> %}
 
 A text that makes its messenger's lack of qualifications a qualification
@@ -302,12 +301,12 @@ a meal on the planet of the eternals, the host
 identifies the company:
 
 {% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={64}> %}
-At his right is found Moses, at his left Elijah, at the left of Jesus is
-seated the one whom, on Earth, one remembers under the name of Buddha. A
-little further you can see Mohammed in whose writings I am called Allah
-for he did not dare to name me out of respect. The forty men and women
-present at this meal are all beings representative of the religions
-created following our contacts on the Earth.
+On his right is Moses, at his left Elijah, at the left of Jesus is seated
+the one whom, on Earth, one remembers under the name of Buddha. A little
+further you can see Mohammed in whose writings I am called Allah for he did
+not dare to name me out of respect. The forty or so men and women present at
+this meal are all beings representative of the religions created following
+our contacts on the Earth.
 {% </library> %}
 
 This paragraph provides the textual basis for the movement's later
@@ -346,7 +345,8 @@ without contradiction, while the phrase "I insist" acknowledges that a
 reader may find them difficult to reconcile.
 
 The third book completes the escalation. In *Let's Welcome the
-Extraterrestrials* (1979), Yahweh discloses the messenger's paternity:
+Extraterrestrials* (1979), Raël relates a further meeting at which
+Yahweh discloses the messenger's paternity:
 
 {% <library book="lets-welcome-the-extraterrestrials" chapter={2} verse={85}> %}
 The person whom you looked upon as your father was not your real father.
@@ -435,8 +435,8 @@ soul. Its political program, published in 1977 as *{% <wiki slug="geniocracy"> %
 the "selective democracy" of the intelligent. The movement has retained it
 as an aspiration, while critics cite it as evidence of elitism.{{ <footnote id="12" /> }}
 
-The third book develops this self-definition through an etymology
-discussed in the corpus's {% <wiki slug="religion"> %}religion entry{% </wiki> %}:
+In the third book Raël develops this self-definition in his own voice,
+through an etymology discussed in the corpus's {% <wiki slug="religion"> %}religion entry{% </wiki> %}:
 
 {% <library book="lets-welcome-the-extraterrestrials" chapter={3} verse={25}> %}
 Thus it becomes clear that the Raelian Movement is a religion; it ties the
@@ -447,8 +447,8 @@ form of divinity".
 {% </library> %}
 
 *Religare*, to bind back: religion as the maintained link between
-creators and created, with belief in the supernatural treated, in the
-canon, as an accident of the primitive phase. The same chapter names the prophets the
+creators and created, with belief in the supernatural treated as an
+accident of the primitive phase. The same chapter names the prophets the
 link ran through — "Jesus… Moses, Buddha, Mohammed, Joseph Smith, and
 all the other great prophets" (LWTE 3:27), the 1830 American prophet
 included as casually as the rest — and the first chapter of the same book
@@ -521,7 +521,8 @@ post-1947 setting more clearly than it identifies the movement's theology
 or lineage.
 
 **Atheistic religion.** Emic, and precise. The canon asserts it (ETTMTTP
-2:105, LWTE 3:25), several scholars adopt it, and the nearest
+2:105), Raël's commentary explains it (LWTE 3:25), several scholars
+adopt it, and the nearest
 comparison is the one the movement's own literature reaches for:
 Theravada Buddhism, a soteriology without a creator god. The label's
 limit is that it names an absence. "Atheistic religion" tells you what
@@ -591,8 +592,9 @@ atheistic religion; by *epistemic posture* it presents itself as
 scientific; by *social fit* it has been described as postmodern; by
 *content, form, lineage, and eschatology* it can be read as Abrahamic — a
 religion whose scripture comments on the Tanakh and the Gospels, whose
-name for the creators is a Hebrew plural, and whose messenger petitions
-Jerusalem for a temple site. The phrase "the youngest
+name for the creators is a Hebrew plural, and whose messenger asks the
+State of Israel for land near Jerusalem on which to build an embassy he
+identifies with the Third Temple. The phrase "the youngest
 Abrahamic religion" appears nowhere in the scholarly literature — the
 descriptor stops at Palmer's adjective. The substantive claim is therefore
 this corpus's own inference rather than a scholarly consensus. The founding
@@ -874,8 +876,8 @@ temple and landing pad, eschatological expectation and diplomatic protocol
 {% <library book="the-book-which-tells-the-truth" chapter={6} verse={25}> %}
 When they are numerous enough and have intensely enough the desire to see
 us, without religious mysticism, as responsible men but respecting their
-creators, we will come in broad daylight and we will give the men of the
-Earth our scientific inheritance.
+creators, we will come openly and we will give the men of the Earth our
+scientific inheritance.
 {% </library> %}
 
 ## Further reading
@@ -887,7 +889,7 @@ Earth our scientific inheritance.
   and religions{% </wiki> %}, for the corpus's tiered catalog behind this
   article's comparative section.
 - The {% <wiki slug="religion"> %}religion{% </wiki> %} entry, for the
-  *religare* etymology the canon's self-definition runs on.
+  *religare* etymology on which Raël's account of the movement runs.
 - The {% <wiki slug="embassy"> %}embassy{% </wiki> %} and
   {% <wiki slug="third-temple"> %}Third Temple{% </wiki> %} entries, for the
   building project this article ends on.

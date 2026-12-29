@@ -78,7 +78,7 @@ footnotes = [
     { content = "*Kitzmiller v. Dover Area School District* (M.D. Pa., Dec. 20, 2005). Judge John E. Jones III held that Intelligent Design 'is not science' and that teaching it in public-school biology violated the Establishment Clause. The trial's most quoted exhibit was the word 'cdesign proponentsists,' a botched find-and-replace in a draft of the textbook *Of Pandas and People* where 'creationists' had been half-converted to 'design proponents' after the 1987 *Edwards v. Aguillard* ruling struck down creation science — a transitional-fossil of the terminology itself." },
     { content = "Francis Crick and Leslie Orgel, 'Directed Panspermia,' *Icarus* 19 (1973): 341–346, proposed that life on Earth may have been deliberately seeded by an advanced extraterrestrial civilization. Their suggestive evidence included the universality of the genetic code (consistent with a single founding event) and life's heavy reliance on molybdenum despite its cosmic scarcity. Crick expanded the case in *Life Itself* (1981), whose final chapter, 'Should We Infect the Galaxy?', asks whether humanity should one day do the seeding. Idan Ginsburg and Manasvi Lingam (RNAAS, 2021) trace the idea's longer history." },
     { content = "Meyer's distinction, in *Return of the God Hypothesis* ch. 13, is between an *immanent* intelligence — one 'within the cosmos,' a 'space alien' — and a *transcendent* one existing 'independently of the material universe.' His conclusion is that only a transcendent mind has 'the right skill set' to account for the origin and fine-tuning of the universe, because those were fixed at the beginning of the universe, before any immanent intelligence could have existed. The argument is valid; the question this article presses is what it actually rules out." },
-    { content = "In 2010 the J. Craig Venter Institute booted a bacterial cell running a chemically synthesized genome (Mycoplasma mycoides JCVI-syn1.0); in 2016 they published JCVI-syn3.0, a designed minimal genome of 473 genes — the smallest genome of any known free-living organism, and a partly *engineered* one. It is the nearest thing the present has to the operation the canon places 25,000 years in the past: a genome written to specification and installed in a working cell." },
+    { content = "In 2010 the J. Craig Venter Institute booted a bacterial cell running a chemically synthesized genome (Mycoplasma mycoides JCVI-syn1.0); in 2016 they published JCVI-syn3.0, a designed minimal genome of 473 genes — smaller than that of any autonomously replicating cell found in nature. It is the nearest thing the present has to the operation the canon places 25,000 years in the past: a genome written to specification and installed in a working cell." },
     { content = "In Hume's *Dialogues Concerning Natural Religion* (1779), the character Philo grants, for argument, that the world shows design, and then observes that the inference is far weaker than the theologians want: the designer 'might be' finite, or an apprentice, or one of many working in committee, or long dead, or nothing like the God of worship. The design inference, honestly run, under-determines the designer. Movement Intelligent Design has spent thirty years trying to close that gap upward, toward God; the Raëlian canon closes it sideways, toward finite plural engineers — which is one of the readings Hume's own text leaves open." }
 ]
 +++
@@ -377,11 +377,14 @@ had raised from the seabed was broken by the blasts, its fragments sent
 was swept: "all the living matter including immense forests, animals and even
 Man" went under "immediately and all together," in a ring around the point of
 impact. {% <claim type="framework" id="woh-claim-0071"> %}Today's continents are the pieces, still moving. The fossil beds are
-the burial, and the canon reads their sequence as a record of what died when,
+the burial, and the essay reads their sequence as a record of what died
+when,
 in the aftermath of the initial explosion, and not as a hundred million years
-of quiet deposition.{% </claim> %} On that one question the canon stands with Snelling and
-Wise against the textbook: the rock record is the signature of a catastrophe.
-It parts from them on everything around the agreement — the age of the
+of quiet deposition.{% </claim> %} On that one question Terrusse, and this site
+with him, stands with Snelling and Wise against the textbook: the rock
+record is the signature of a catastrophe.
+The canon parts from them on everything around the agreement — the age
+of the
 planet, the date of the event, its cause, and the identity of its author.
 What it keeps, with the film, is the one thing both refuse to surrender to the
 myth-only reading: that the text is a memory of real events, badly
@@ -602,7 +605,7 @@ requires a pre-cosmic fine-tuner than the temperature of a particular pond
 requires a pond-maker who existed before water. Meyer's transcendent designer
 is the answer to a question — "who set the dials at the start?" — that the canon
 regards, in Yahweh's words, as "a stupid question which proves that the person
-who poses this question has not taken consciousness of the infinite."
+who poses this question has not become aware of the infinite."
 
 So the dismissal fails, though not for the reason a hostile reader might reach
 for. It is not shallow: it is a valid argument resting on a premise its target rejects, aimed
@@ -642,7 +645,7 @@ created the creators of the Elohim?
 The question is posed and then *dissolved*, not answered — because in an
 infinite cosmos it is the same shape of question as "where is the edge of
 space," and it has the same non-answer. There is no first designer. The chain
-of {% <wiki slug="forerunners"> %}makers{% </wiki> %} runs backward without end, as
+of {% <wiki slug="cosmic-chain"> %}makers{% </wiki> %} runs backward without end, as
 the ladder of scales runs up and down without end. This is not evasion; it is
 the single most philosophically disciplined feature of the whole framework,
 and it is the exact point on which it out-thinks the movement it otherwise
@@ -737,8 +740,8 @@ chemically synthesized genome; in 2016 they published a *designed* minimal
 genome, a living organism whose 473-gene blueprint was written to
 specification and installed.{{ <footnote id="9" /> }} The canon's account of the
 Elohim is not a fairy tale about gods; it is a description of
-{% <wiki slug="synthetic-genomics"> %}synthetic genomics{% </wiki> %}, dated 25,000
-years early. The Elohim, on the canon's telling, did to us what Venter's team
+{% <wiki slug="synthetic-genomics"> %}synthetic genomics{% </wiki> %}, begun on this planet some 25,000 years before
+Venter. The Elohim, on the canon's telling, did to us what Venter's team
 did to *Mycoplasma* — and told us we would learn to do it in turn:
 
 {% <library book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={102}> %}
@@ -759,10 +762,9 @@ supernatural but a résumé we are learning to read because we are learning to
 write it. When the framework reads Genesis 1:26 —
 
 {% <library book="the-book-which-tells-the-truth" chapter={2} verse={26}> %}
-«Let us make man in our image, after our likeness! And let them have dominion
-over the fish of the sea, and over the fowl of the air, and over the cattle,
-and over all the wild beasts, and over every creeping thing that creepeth upon
-the earth!» (Genesis, I-26)
+«Let us make man in our image, in our likeness! Let him have authority over
+the fish of the sea and over the birds of the heavens, over the cattle, over
+all the wild beasts and over all the reptiles that creep upon the earth!»
 {% </library> %}
 
 — it does not hear a solitary God soliloquizing in the royal plural. It hears a
@@ -882,10 +884,10 @@ watchmaker had to be the last one in the line.
   with movement ID and the Crick-Orgel directed-panspermia precedent.
 - The {% <wiki slug="life-engineering"> %}Life engineering{% </wiki> %},
   {% <wiki slug="synthetic-genomics"> %}Synthetic genomics{% </wiki> %}, and
-  {% <wiki slug="pantropy"> %}Pantropy{% </wiki> %} entries, for the contemporary
-  science the canon reads as the recovery of the Elohim's capability.
-- The {% <wiki slug="forerunners"> %}Forerunners{% </wiki> %} and
-  {% <wiki slug="cosmic-pluralism"> %}Cosmic pluralism{% </wiki> %} entries, for the
+  {% <wiki slug="pantropy"> %}Pantropy{% </wiki> %} entries, for the present-day
+  science, and in the last case the proposals and the fiction, in which this
+  site sees the recovery of the Elohim's capability.
+- The {% <wiki slug="cosmic-chain"> %}Cosmic chain{% </wiki> %} entry, for the
   chain-of-designers ontology that answers Hume's regress without a first maker.
 - [*The Book Which Tells the Truth*](/library/the-book-which-tells-the-truth/),
   chapter 2, for the canon's account of the laboratory creation quoted

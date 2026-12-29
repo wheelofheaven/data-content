@@ -25,7 +25,8 @@ references = [
     { id = "intelligent-design-message-from-the-designers", locator = "the consolidated English edition collecting the three books; 'Neither God nor Soul' and the Four Levels" },
 
     # — The framework as the project has articulated it so far —
-    { title = "Mass Effect — Wheel of Heaven wiki (the Law of Masstime; the two equivalent formulations; the engagement with relativity and allometry)", author = "Wheel of Heaven", date = "2026" },
+    { title = "Fast-Paced Lives Demand Faster Vision: Ecology Shapes How Animals Experience Time", author = "University of Galway", date = "February 24, 2026", url = "https://www.universityofgalway.ie/about-us/news-and-events/news-archive/2026/february/fast-paced-lives-demand-faster-vision-ecology-shapes-how-animals-experience-time.html" },
+    { title = "Mass Effect — Wheel of Heaven wiki (the Law of Masstime, and its comparison with relativity and allometry)", author = "Wheel of Heaven", date = "2026" },
     { title = "Infinity — Wheel of Heaven wiki (the three mutually reinforcing dimensions: spatial, temporal, hierarchical)", author = "Wheel of Heaven", date = "2026" },
     { title = "Fractal Cosmology — Wheel of Heaven wiki (the spatial dimension of Infinity: self-similarity across scales)", author = "Wheel of Heaven", date = "2026" },
 
@@ -134,7 +135,7 @@ the close, he changes register entirely — from history to cosmology — and
 says something that has no obvious connection to anything before it:
 
 {% <library book="the-book-which-tells-the-truth" chapter={5} verse={57}> %}
-Progress continues, and our own research pursues itself with the aim of
+Progress continues, and our own research goes on with the aim of
 understanding and entering into relation with the great being of which we
 are all a part and of which we are the parasites of the atoms, these atoms
 being the planets and the stars. We have indeed been able to discover that
@@ -172,11 +173,11 @@ Starting from there we have discovered that the stars and the planets are
 the atoms of a gigantic being, which itself certainly contemplates other
 stars with curiosity. It is also quite possible that the beings who live on
 the infinitely small of the infinitely large being and its fellows have
-known periods when they believed in an immaterial "good god". You must
+known periods when they believed in an immaterial "good Lord". You must
 understand well that all is in all. At this moment in an atom of your arm,
 millions of worlds are being born and others are dying, believing or not in
-a god and a soul and while a millennium elapses, the gigantic being of
-which the sun is an atom has had only the time to take one step.
+a god and a soul and while a millennium elapses, the gigantic being of which
+the sun is an atom has had only the time to take one step.
 {% </library> %}
 
 And then, in the very next breath, the sentence this whole article orbits —
@@ -208,14 +209,14 @@ centre,"* so there is no privileged place for a heaven or a throne
 If matter is eternal — *"nothing is lost, nothing is created, all is
 transformed"* — then asking what there was "at the beginning" is a category
 error, *"a stupid question which proves that the person who poses this
-question has not taken consciousness of the infinite which exists in time
-as in space"*
+question has not become aware of the infinite which exists in time as in
+space"*
 ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={34}> %}ETTMTTP 2:34{% </libref> %}).
 And the difficulty most people have in swallowing any of this is itself
 diagnosed: the *"finite" human brain* wants a universe *"well defined, well
 delimited, bounded in a way in the image of his brain,"* and recoils from an
-infinity that makes man *"not something exceptional, but some being situated
-at some period in some place of the infinite universe"*
+infinity that makes man *"not something exceptional, but just any being,
+at just any period, in just any place in the infinite universe"*
 ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={36}> %}ETTMTTP 2:36{% </libref> %}).
 Yahweh even records, with evident pleasure, an image Raël had used in a
 lecture — of people who deny life on other worlds as *frogs at the bottom
@@ -315,8 +316,8 @@ The two are reciprocals; the canon uses the second when it says
 a human millennium is one step for the star-atom being, and the first when
 it says the fly-scaled worlds inside your arm are born and die *"while a
 millennium elapses."* The {% <wiki slug="mass-effect"> %}Mass Effect{% </wiki> %}
-wiki entry sets both formulations out carefully, and this article will not
-repeat that labor. What it will do is press on the word *"proportional"* —
+wiki entry collects the passages; this article will press on the word
+*"proportional"* —
 because it is almost certainly not exactly true, and the way in which it is
 wrong is the most interesting thing about it.
 
@@ -341,9 +342,12 @@ number of heartbeats in a life — rate multiplied by span,
 from shrew to whale. Measured
 in its own heartbeats rather than in our seconds, every mammal lives about
 the same length of life. The elephant is not granted more time than the
-mouse. It is granted the *same* time, run slower. That is the Mass Effect,
-stated in the currency biology actually uses, and it is not Raëlian
-speculation — it is Max Kleiber and a century of confirmations.
+mouse. It is granted the *same* time, run slower. That is the direction
+in which the Mass Effect points, in the currency biology actually uses,
+and it owes nothing to Raël: Max Kleiber published his law in 1932. The
+figures are averages. Bats outlive other mammals of their weight by a
+wide margin, and the exact exponent is still disputed, but the trend
+from shrew to whale is not.
 
 The quarter-powers even come with a mechanism, and the mechanism is the
 hinge of this whole article. In 1997 Geoffrey West, James Brown, and Brian
@@ -358,13 +362,16 @@ the fractal geometry are not two facts. They are one fact seen twice.
 And the effect is not merely metabolic bookkeeping; it reaches perception
 itself. Small animals do not just live fast — they *see* fast. The critical
 flicker fusion frequency{{ <footnote id="3" /> }}, the frame rate of the visual
-system, scales down with body size exactly as the Mass Effect would demand
-(Healy et al., 2013). A fly experiences our lunging hand in something like
-slow motion because, to the fly, our second genuinely contains more moments.
-This is the elephant and the fly upgraded from folk wisdom to instrument
-reading. *"For the little mould that is humanity, it is difficult for you to
-realize it because of the time lag."* The time lag is measurable. It has
-units.
+system, falls as body size and slowness of metabolism rise (Healy et
+al., 2013), though a larger survey of 2026 found that way of life
+matters too: animals that fly or chase their prey see fastest. A fly
+sees
+our lunging hand in something like slow motion because its eye separates
+more moments within our second. Here the elephant and the fly pass from
+folk wisdom to instrument reading. *"For the little mould that is
+humanity, it is difficult for you to
+realize it because of the time lag."* In the eye, at least, the time lag
+is measurable. It has units.
 
 Now push up the scale, past biology, into physics — and the law does not
 disappear; it changes uniform. General relativity says that mass slows time:
@@ -372,25 +379,26 @@ a clock deep in a gravitational well ticks slower than one higher
 up.{{ <footnote id="4" /> }} This is not analogy; it is the confirmed content
 of Einstein's 1915 field equations, checked from the Pound–Rebka tower in
 1960 to a thirty-three-centimetre height difference in 2010, and corrected
-for every day in the GPS satellites over your head. More mass, slower time.
-The canon's sentence, restricted to the regime physicists have tested, is
-*general relativity's own statement*. Where the Mass Effect goes beyond the
-mainstream is not in the direction of the claim but in its reach: it asserts
-that the same qualitative relation — bigger is slower — governs not just
-gravitational clocks and metabolic clocks but the *subjective* clocks of
-beings at every scale, continuously, without a top or a bottom.
+for every day in the GPS satellites over your head. More mass, slower
+time: physics, too, ties the two together. It does so by position. What
+counts is how deep in the well the clock stands, and a mouse and an
+elephant side by side age at the same rate. The Mass Effect makes a
+claim of its own, that the size of the being sets the pace, and it
+carries the relation — bigger is slower — from metabolic clocks to the
+*subjective* clocks of beings at every scale, continuously, without a
+top or a bottom.
 
 So the formalization comes to this. The exact functional form is a research
 question, not a settled equation — inverse-first-power in the canon's
-compressed phrasing, quarter-powers in the biology, the full relativistic
-metric in the gravitational regime, and very possibly something else again
-at scales we cannot yet probe. The project does not pretend to have the
-final coefficient. What it has is something rarer and sturdier: a
-qualitative law, anchored in an ordinary observation, confirmed
-independently in metabolism, in heart rates, in lifespans, in perception,
-and in gravitation, every one of which says the same thing in a different
-dialect. *Bigger is slower.* The canon's only heresy is to refuse to stop
-saying it.
+compressed phrasing, quarter-powers in the biology, and very possibly
+something else again at scales we cannot yet probe. The project does not
+pretend to have the
+final coefficient. What it has is a qualitative rule, anchored in an
+ordinary observation, which holds on average for metabolism, heart
+rates, lifespans and the speed of sight wherever living bodies can be
+weighed and timed. *Bigger is slower.* Biology stops at the largest
+animal, because it does not count planets and stars among the living.
+The canon does, and its heresy is to refuse to stop there.
 
 ## The name for a universe like this
 
@@ -668,9 +676,10 @@ how a person stands in the world, and the ontology is built to deliver a
 specific ethical and emotional result.
 
 Strip a human being of the center of the universe and two things happen at
-once. The first is a demotion, and the canon does not soften it: man is *"not
-something exceptional, but some being situated at some period in some place
-of the infinite universe,"* a *"disease"* on a body too vast to feel him, a
+once. The first is a demotion, and the canon does not soften it: man is
+*"not something exceptional, but just any being, at just any period, in
+just any place in the infinite universe,"* a *"disease"* on a body too
+vast to feel him, a
 mould on a living Earth. In a centerless, beginningless, endless cosmos
 nothing we do echoes cosmically; the infinite is, as the later books put it,
 *"infinitely indifferent"* to our decisions. This is the vertigo the *finite
@@ -679,8 +688,9 @@ brain* recoils from — the frog refusing to believe in the other ponds.
 But the second thing is a liberation, and the canon builds a practice around
 it. The same demotion that makes us cosmically small frees us from the
 crushing weight of cosmic significance, and returns meaning to the scales
-where we actually live. Yahweh gives Raël the {% <wiki slug="four-levels"> %}Four
-Levels{% </wiki> %} to hold at once — *"in relation to the infinite; in relation
+where we actually live. "The Keys," the chapter Raël says the Elohim
+wrote through his hand, gives {% <wiki slug="four-levels"> %}four levels{% </wiki> %} to hold at once — *"in
+relation to the infinite; in relation
 to the Elohim our fathers, our creators; then in relation to human society;
 finally in relation to the individual"*
 ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={5}> %}ETTMTTP 3:5{% </libref> %})
@@ -742,9 +752,7 @@ forever becoming low and the low forever becoming high.
 
 ## Further reading
 
-- [Mass Effect](/wiki/mass-effect/) — the Law of Masstime in full: the two
-  formulations, the allometric and relativistic parallels, and the open
-  questions about the law's exact mathematical form.
+- [Mass Effect](/wiki/mass-effect/) — the Law of Masstime, with the allometric and relativistic parallels and the objections to them.
 - [Infinity](/wiki/infinity/) — the foundational framework: the three
   mutually reinforcing dimensions of the infinite, and its consequences for
   cosmology, theology, and ethics.

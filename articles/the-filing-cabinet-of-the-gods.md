@@ -20,7 +20,7 @@ keywords = ["Stith Thompson", "Motif-Index of Folk-Literature", "mytheme", "comp
 
 references = [
     # — The canon under comparison —
-    { id = "the-book-which-tells-the-truth", locator = "Chapter 2 (¶¶28–39: the exiled scientist-creators and the serpent; ¶58: the Flood; ¶72: Babel); Chapter 3 (¶251: 'Elohim… those come from the sky'); Chapter 7 (¶56: Yahweh president of the Council of the Eternals)" },
+    { id = "the-book-which-tells-the-truth", locator = "Chapter 2 (¶¶28–39: the exiled scientist-creators and the serpent; ¶58: the Flood; ¶72: Babel); Chapter 3 (¶251: 'Elohim… those who came from the sky'); Chapter 7 (¶56: Yahweh president of the Council of the Eternals)" },
     { id = "intelligent-design-message-from-the-designers", locator = "the consolidated English edition of the three books" },
 
     # — The instrument and its makers —
@@ -96,7 +96,7 @@ treatment is the whole character of the instrument, and the reason it
 can be trusted: the man who built it was not trying to prove anything.
 
 The instrument is the *Motif-Index of Folk-Literature*, six volumes,
-roughly forty thousand entries, assembled by the Indiana University
+some forty-six thousand entries, assembled by the Indiana University
 folklorist Stith Thompson between 1922 and 1958. It is the closest
 thing comparative mythology has to a telescope — a device that does not
 tell you what the sky means, only what is in it. This Explainer is
@@ -154,8 +154,8 @@ mortals and gods. Under each number Thompson stacked attestations —
 laconic pointers into the collected folklore of Ireland and Iceland,
 India and Indonesia, the Jewish legend compendia of Neuman, the
 Hawaiian myth collections of Beckwith, the Bureau of American
-Ethnology's Amazonian field reports. The revised edition runs to some
-forty thousand motifs. It remains, seventy years on, the standard
+Ethnology's Amazonian field reports. The revised edition runs to 46,248
+motifs, sub-motifs included. It remains, seventy years on, the standard
 reference instrument of folkloristics, the spine against which
 regional indexes — Irish, Indian, Icelandic, Arabian — are still built.
 
@@ -253,11 +253,11 @@ Babylonian. The proof text is a taunt addressed to Baal in the Baal
 cycle, where Death reminds the storm god of his greatest
 victory:{{ <footnote id="3" /> }}
 
-{% <library book="baal-cycle-woh" chapter={5} verse={1}> %}
-Because you smote Leviathan the twisting serpent, (and) made an end of
-the crooked serpent, the tyrant with seven heads, the skies will
-become hot (and) will shine.
-{% </library> %}
+> Because you smote Leviathan the twisting serpent, (and) made an end
+> of the crooked serpent, the tyrant with seven heads, the skies will
+> become hot (and) will shine.
+>
+> — KTU 1.5 I 1–4, in Day's translation
 
 Set beside it the oracle of {% <libref book="isaiah" chapter={27} verse={1}> %}Isaiah 27:1{% </libref> %},
 composed the better part of a millennium after Ugarit burned:
@@ -500,9 +500,10 @@ begins; the body becomes building material — Marduk splits Tiamat
 "like a fish for drying" and roofs the sky with half of her. The
 framework's reading, and its relation to the serpent-teacher motif
 just above, is developed in the project's Explainer on Paul Wallis,
-[The Archdeacon and the Dragon](/articles/the-archdeacon-and-the-dragon/),
-and in the {% <wiki slug="dragons"> %}Dragons{% </wiki> %} entry; the short
-form is that the dragon-combat cluster is read as the victors' version
+[The Archdeacon and the
+Dragon](/articles/the-archdeacon-and-the-dragon/); the {% <wiki slug="dragons"> %}Dragons{% </wiki> %} entry
+sets out the texts. The short form is that the dragon-combat cluster is
+read as the victors' version
 of the same factional history the serpent cluster preserves from the
 other side — the chaos-monster as the demonized memory of the losing
 party, which is also, canonically, the party that had been humanity's
@@ -526,8 +527,7 @@ crossing a title. The scholarly reading is legitimacy: divine ancestry
 as the political technology by which exceptional men were explained
 and dynasties chartered — and that reading is plainly right about how
 the motif was *used*. The framework reading concerns where it *began*:
-a canon whose creators are flesh-and-blood
-{% <wiki slug="life-engineering"> %}genetic engineers{% </wiki> %} makes
+a canon whose creators are flesh-and-blood {% <wiki slug="genetic-engineering"> %}genetic engineers{% </wiki> %} makes
 boundary-crossing offspring a live biological possibility rather than
 a metaphor, and the project reads the
 {% <wiki slug="antediluvian"> %}antediluvian{% </wiki> %} hybrid traditions
@@ -792,8 +792,8 @@ of an argument, never the end of one.
 And an index cannot hear what was never written down. Thompson's
 coverage mirrors the collecting history of folkloristics — thick where
 European scholars collected, thin across Africa and much of the
-Pacific — and the project's catalogue notes the same skew in its own
-open-questions section. Silence in the index is silence of the
+Pacific — and the project's catalogue notes the same skew in its section
+on the limits of the indexes. Silence in the index is silence of the
 archive, never evidence of absence in the world.
 
 Within those limits, the instrument does the one thing nothing else

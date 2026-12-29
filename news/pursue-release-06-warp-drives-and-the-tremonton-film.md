@@ -13,7 +13,7 @@ core_versions = { woh-claim-0057 = "0.2.0" }
 editorial_pass = "2026-05"
 summary = "Six weeks after Release 05, the U.S. Department of War posted Release 06 at war.gov/UFO: 71 files by the Department's count as reported at publication — 55 documents, 15 videos, and one audio recording — 67 of them from the Department itself and four from a local law-enforcement agency in Colorado, the program's first non-federal contributor. The tranche's center of gravity is a paper trail: the statement of objectives, contract award, and five modifications of the Defense Intelligence Agency's Advanced Aerospace Weapon System Applications Program (2008–2012), together with 37 of the 38 reference papers it commissioned on warp drives, traversable wormholes, antigravity, negative-mass propulsion, invisibility cloaking, a statistical Drake equation, and reported injuries from close encounters. Beside it sits the oldest film in the archive — Navy warrant officer Delbert C. Newhouse's July 2, 1952 footage of twelve to fourteen bright objects over Tremonton, Utah, with its complete Project Blue Book file — and a March 1952 recording of Captain Edward J. Ruppelt, the first head of Blue Book, telling an audience that a fifth of the Air Force's 800 cases were unexplained and that the reports clustered around Los Alamos, Albuquerque, and Oak Ridge. The corpus registers Release 06 as context for reading the canon, not as a sign of the return — and reads the Department's September 14 legal waiver, which opens a protected channel for current and former personnel and contractors to bring UAP information to PURSUE, as the more consequential development of the interval."
 filed_under = "The Context of the Present"
-cross_reference = "Age of Aquarius, §IX"
+cross_reference = "Age of Aquarius, §XI"
 canon_links = [
     { title = "Age of Aquarius", path = "/timeline/age-of-aquarius/" },
     { title = "PURSUE", path = "/wiki/pursue/" },
@@ -39,7 +39,7 @@ sources = [
 ]
 +++
 
-*Filed under: The Context of the Present. Cross-reference: [Age of Aquarius](/timeline/age-of-aquarius/), §IX. Previous dispatches: [PURSUE Release 01](/news/pursue-release-01-uap-files/), [PURSUE Release 02](/news/pursue-release-02-spheres-and-transmedium/), [PURSUE Release 03](/news/pursue-release-03-multi-agency-and-international/), [PURSUE Release 04](/news/pursue-release-04-the-nuclear-nexus/), [PURSUE Release 05](/news/pursue-release-05-triangles-and-the-white-house-file/).*
+*Filed under: The Context of the Present. Cross-reference: [Age of Aquarius](/timeline/age-of-aquarius/), §XI. Previous dispatches: [PURSUE Release 01](/news/pursue-release-01-uap-files/), [PURSUE Release 02](/news/pursue-release-02-spheres-and-transmedium/), [PURSUE Release 03](/news/pursue-release-03-multi-agency-and-international/), [PURSUE Release 04](/news/pursue-release-04-the-nuclear-nexus/), [PURSUE Release 05](/news/pursue-release-05-triangles-and-the-white-house-file/).*
 
 ## What was released
 
@@ -81,7 +81,7 @@ Three cautions attach to the headline material. First, the reference documents a
 
 ## Where this sits in the Wheel of Heaven framework
 
-The [Age of Aquarius](/timeline/age-of-aquarius/) chapter lists the sequence of official UAP engagements among the changes that make up the context of the present (§IX), and treats them as context, not signs. Release 06 belongs to that context — and it is the point at which the archive turns from what the government *saw* to what the government *studied*.
+The [Age of Aquarius](/timeline/age-of-aquarius/) chapter lists the sequence of official UAP engagements among the changes that make up the context of the present (§XI), and treats them as context, not signs. Release 06 belongs to that context — and it is the point at which the archive turns from what the government *saw* to what the government *studied*.
 
 **Wheel of Heaven interpretation, marked as such.** The canon's account of the [Elohim](/wiki/elohim/) states, as a matter of record rather than of physics, that they came to this planet from another and left again: interstellar travel is, within the source material, an accomplished fact of engineering. The AAWSAP shelf approaches the same subject from the opposite side. It is not a report of anyone's arrival; it is a government's inventory of what any such arrival would require — lift, propulsion, "spatial/temporal translation," signature reduction, and the effects of such systems on human bodies — commissioned as a threat assessment with a horizon of 2050. That the Defense Intelligence Agency paid, in the same program, for a statistical treatment of the Drake equation — a formal model of how many communicating civilizations exist and how far apart they are — is the kind of convergence of subject the corpus records without weighing. The framework's own answer to the Drake question rests on the canon's reports, not on a probability distribution; the papers establish nothing about anyone's craft, and the Department's annotations say as much. Registered, not enlisted.
 

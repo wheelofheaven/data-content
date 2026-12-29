@@ -44,7 +44,7 @@ references = [
 # bibliographic references above.
 footnotes = [
     { content = "The French title carries the same ambiguity — *Les extra-terrestres m'ont emmené sur leur planète*. Read as 'a planet of theirs,' the title is defensible: the planet of the Eternals is Elohim territory, seat of their Council. Read as 'their home planet' — the natural reading, and the one most summaries adopt — it contradicts the itinerary the book itself narrates. The title is not wrong so much as it is the first document in the reception history of the error." },
-    { content = "The received English text is not the 1974/1975/1979 French first printings. The clearest seam: MADECH — the organization the historical 1974 edition instructed Vorilhon to found — occurs sixteen times in the second book and zero times in the first, whose text now reads 'Your movement you will call it the Raëlian Movement' (TBWTT 6:29). The harmonization creates the contradiction it was presumably meant to remove: as printed, Yahweh names in December 1973 a movement the second book says Raël only created in 1975, after founding and restructuring MADECH. Claims in this article about 'what book one says' are claims about this edition, flagged wherever the edition-state matters." },
+    { content = "The received English text is not the 1974/1975/1979 French first printings. The clearest seam: MADECH — the organization the historical 1974 edition instructed Vorilhon to found — occurs sixteen times in the second book and zero times in the first, whose text now reads 'You will call your movement the Raëlian Movement' (TBWTT 6:29). The harmonization creates the contradiction it was presumably meant to remove: as printed, Yahweh names in December 1973 a movement the second book says Raël only created in 1975, after founding and restructuring MADECH. Claims in this article about 'what book one says' are claims about this edition, flagged wherever the edition-state matters." },
     { content = "This edition prints the dry-bones citation as 'Ezekiel, XXVII, 3, 7-8, 10' (ETTMTTP 2:72) where the passage quoted is Ezekiel 37 — a Roman-numeral X lost somewhere in transmission. A copying error inside a book about copying errors: the kind of small, dateable corruption a critical apparatus exists to record." },
     { content = "A translation-variant caveat: the twenty-two thousand of TBWTT 5:4 could in principle be an artifact of one edition's rendering rather than the original figure. The project has not yet collated the French printings on this verse. Until it does, the reading stands as the received text's one unmanaged number — and collating it is among the first questions the apparatus this article calls for would settle." },
     { content = "The six-day count (TBWTT 7:16, 7:76) does not map cleanly onto the seven chapters: chapter 4 has a departure formula but no arrival, chapter 3 an arrival but no departure, chapter 7 neither. One chapter-pair must share a session for the count to hold, and the text does not say which. The day-structure of the founding week is, strictly, underdetermined by the founding document." },
@@ -238,15 +238,14 @@ thirty paragraphs of teaching under the domed hall's black sky before
 the speaker turns the map on:
 
 {% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={43}> %}
-But you are no doubt wondering where you find yourself. You are
-currently in a base situated relatively near the earth. In the first
-message you noted that we moved seven times faster than light, this was
-true twenty-five thousand years ago when we landed on the earth. Since
-then we have progressed much and we now travel in space much faster
-still. It takes us only a few instants to effect the journey we put
-nearly two months to cover at that epoch, and we continue to progress.
-If you will kindly follow me we are now going to effect a little voyage
-together.
+But you are no doubt wondering where you find yourself. You are currently in
+a base situated relatively near the earth. In the first message you noted
+that we moved seven times faster than light, this was true twenty-five
+thousand years ago when we landed on the earth. Since then we have
+progressed much and we now travel in space much faster still. It takes us
+only a few moments to make the journey that took us nearly two months at
+that time, and we continue to progress. If you will kindly follow me we are
+now going to effect a little voyage together.
 {% </library> %}
 
 One paragraph performs three operations at once: it names the setting
@@ -255,7 +254,8 @@ seven-times-light speed, reassigned to the technology of twenty-five
 millennia ago), and it announces the next stage of the journey. The
 return leg confirms the architecture and gives the base its name — "I
 found myself in the great vessel which set me down in the observation
-station. There, I refollowed the same circuit as the day before and I
+station. There, I went through the same circuit again as the day before
+and I
 found myself with my clothes in the small vessel which set me down
 where it had taken me, at the Roc-Plat. I looked at my watch: it was
 midnight"
@@ -274,13 +274,12 @@ on the Elohim's own planet. Book 2 upgrades the geography with an
 accurate self-citation:
 
 {% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={50}> %}
-In my first message I had spoken to you of a residence found on our
-planet where men of the Earth were maintained in life thanks to the
-scientific secret of eternity from a cell, and among whom were found
-Jesus, Moses, Elijah, etc. This residence is in fact very big since it
-is a planet entire where also live the members of the council of the
-eternals. My name is Yahweh and I am the president of the council of
-the eternals. […]
+In my first message I had spoken to you of a residence found on our planet
+where men of the Earth were kept alive thanks to the scientific secret of
+eternity from a cell, and among whom were found Jesus, Moses, Elijah, etc.
+This residence is in fact very big since it is an entire planet where also
+live the members of the council of the eternals. My name is Yahweh and I am
+the president of the council of the eternals. […]
 {% </library> %}
 
 The enlargement is flagged as an enlargement — "this residence is in
@@ -345,13 +344,13 @@ because it converts the revelation's evidential weakness into its
 central test:
 
 {% <library book="the-book-which-tells-the-truth" chapter={6} verse={26}> %}
-We will never help you openly nor in any way that could serve as proof
-to the skeptics, skepticism often going hand in hand with
-aggressiveness. The intelligent will believe you, for what you are
-going to say has nothing mystical. That is important for us; that you
-be believed without material proof proves to us more than anything else
-that one is intelligent and therefore worthy of receiving from us the
-scientific inheritance.
+We will never help you openly nor in any way that could serve as proof to
+the skeptics, skepticism often going hand in hand with aggressiveness. The
+intelligent will believe you, for what you are going to say has nothing
+mystical about it. That is important to us: that people believe you
+without material
+proof proves to us more than anything else that they are intelligent and
+therefore worthy of receiving from us the scientific inheritance.
 {% </library> %}
 
 This sits in visible tension with the first morning's promise of
@@ -518,9 +517,9 @@ and the landing on Earth is dated twenty-five thousand years back by
 book 2 ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={43}> %}ETTMTTP 2:43{% </libref> %})
 — four numbers, two books, one system. The forty-or-so banquet guests
 of 1975, a throwaway count, resurface correct in 1979 ("the great
-prophets – nearly 40 in all"); the count's own translation history —
-French *la quarantaine*, hardened by the English edition into a
-definite forty — is examined in [*The Forty Chairs*](/articles/the-forty-chairs/). The geniocracy
+prophets – nearly 40 in all"); the count's own wording — French *la
+quarantaine*, a round "forty or so" — is examined in [*The Forty
+Chairs*](/articles/the-forty-chairs/). The geniocracy
 thresholds (eligibility at 50 percent above average, franchise at 10)
 recur verbatim, introduced with an explicit cross-reference, "As is
 said in the first part of this book"
@@ -555,8 +554,9 @@ posture of an archivist, not an improviser.
 ## Where the numbers bend
 
 The failed column is shorter, and its shape is diagnostic. The first
-book says, in passing, that "for the twenty-two thousand years since
-the creators decided to do their work on Earth, everything is foreseen"
+book says, in passing, that "since the creators decided, twenty-two
+thousand years ago, to do their work on Earth, everything has been
+foreseen"
 ({% <libref book="the-book-which-tells-the-truth" chapter={5} verse={4}> %}TBWTT 5:4{% </libref> %}).
 Twenty-two thousand appears once and is never used again. Book 2 dates
 the landing at twenty-five thousand; and the third book, answering an
@@ -652,8 +652,8 @@ the uncorrected reading.
 The largest seam is organizational. MADECH — the acronym of the
 association the historical 1974 edition instructed Vorilhon to found —
 occurs sixteen times in the second book and zero times in the first,
-whose text now has Yahweh command, in December 1973, "Your movement you
-will call it the Raëlian Movement"
+whose text now has Yahweh command, in December 1973, "You will call your
+movement the Raëlian Movement"
 ({% <libref book="the-book-which-tells-the-truth" chapter={6} verse={29}> %}TBWTT 6:29{% </libref> %}).
 As printed, the corpus has Yahweh naming in 1973 an organization the
 second book says was created only in 1975, after MADECH had been
@@ -775,6 +775,6 @@ is simply, as of this writing, unredeemed.
 - [*The Man Who Bet the Bible on the
   Moon*](/articles/the-man-who-bet-the-bible-on-the-moon/), on Jean
   Sendy and the French bibliography adjacent to the first message.
-- The {% <wiki slug="list-of-close-encounters"> %}list of close
-  encounters{% </wiki> %}, the reference chronology of the 1973 and 1975
-  events this article's frame analysis presupposes.
+- The {% <wiki slug="puy-de-lassolas-encounter"> %}Puy-de-Lassolas encounter{% </wiki> %},
+  for the documented record of the events of 1973 that this article's
+  frame analysis presupposes.

@@ -197,7 +197,7 @@ usually reported as twenty-four Palestinian pounds — on the order of a
 hundred dollars for the oldest Bible manuscripts on Earth.
 
 That autumn the other half of the find — a second Isaiah scroll, a
-scroll of hymns, and a manual for an apocalyptic war — reached Eleazar
+scroll of hymns, and a manual for an apocalyptic war — reached Eliezer
 Sukenik, professor of archaeology at the Hebrew University, through an
 Armenian dealer. Jerusalem was already dividing into armed zones, and
 the first authentication of the {% <wiki slug="dead-sea-scrolls"> %}Dead Sea Scrolls{% </wiki> %} was performed across
@@ -359,7 +359,7 @@ student named Martin Abegg reverse-engineered the scrolls from it
 with a computer, and in September 1991 the reconstructed texts were
 published over the editors' fury. Days later the Huntington Library in
 California announced that a forgotten security set of photographs in
-its vault was open to all comers; the Israel Antiquities Authority
+its vault was open to all its readers; the Israel Antiquities Authority
 protested, William Safire called its officials "insular jerks" in the
 *New York Times*, and on October 27, 1991 the monopoly collapsed. Under
 Emanuel Tov, thirty-three volumes of the official edition appeared in
@@ -378,10 +378,11 @@ except Esther turned up in the caves — and so, in bulk, did books the
 later canon expelled. Fragments of the
 [Book of Enoch](/library/book-of-enoch/) surfaced in
 their original Aramaic, roughly eleven manuscripts' worth from Cave 4
-alone; before Qumran, the book had survived only in Ethiopic, and its
-Jewish origin could still be doubted. The Book of Jubilees — a
+alone; before Qumran, the whole book was known only in Ethiopic, with a
+good part of it in Greek, and its first language could only be guessed
+at. The Book of Jubilees — a
 retelling of {% <wiki slug="genesis"> %}Genesis{% </wiki> %} on a 364-day
-solar calendar — appears in around fifteen copies and is *cited as an
+solar calendar — appears in fourteen or more copies and is *cited as an
 authority* in the sect's own Damascus Document. Collins draws the
 uncomfortable arithmetic plainly: "If we judge by the number of copies
 preserved, such books as 1 Enoch and Jubilees were more important to
@@ -397,7 +398,7 @@ The text of the canonical books was equally unsettled. The caves
 yielded Hebrew manuscripts agreeing with the {% <wiki slug="masoretic-text"> %}Masoretic text{% </wiki> %}, others
 agreeing with the Samaritan Pentateuch, others agreeing with the Greek
 {% <wiki slug="septuagint"> %}Septuagint{% </wiki> %} where it diverges — including a short Hebrew Jeremiah
-one-eighth leaner than the received book — side by side in the same
+about one-seventh leaner than the received book — side by side in the same
 collection, with no sign the sect cared. Collins spells out the
 consequence: "For Christians brought up to believe in verbal
 inspiration, this may come as something of a shock. The actual words
@@ -437,9 +438,8 @@ judges" — and names the standing *elohim*:
 Melchizedek.{{ <footnote id="6" /> }} A community of Torah-observant
 Judeans, two centuries before the rabbis, read *elohim* as a word that
 could designate a member of a class of powerful beings and applied it
-to an individual who was neither the Most High nor a metaphor. The
-corpus's {% <wiki slug="list-of-etymological-readings"> %}etymological
-case{% </wiki> %} has never had a better ancient witness.
+to an individual who was neither the Most High nor a metaphor. This
+site's {% <wiki slug="elohim"> %}reading of the word{% </wiki> %} has never had a better ancient witness.
 
 The messianic file from the caves runs in the same direction. The
 Community Rule expects two anointed ones, "the messiahs of Aaron and

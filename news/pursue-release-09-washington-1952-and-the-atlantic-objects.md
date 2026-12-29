@@ -13,7 +13,7 @@ core_versions = { woh-claim-0057 = "0.2.0" }
 editorial_pass = "2026-05"
 summary = "Three weeks after Release 08, the U.S. Department of War posted Release 09 at war.gov/UFO: 81 files — 78 documents and three audio recordings — from the Department of War (67), the Federal Aviation Administration (12), and the National Archives and Records Administration (2), the last two contributing for the first time. Most of the tranche is the U.S. Air Force's own record of the summer of 1952, when radar targets and lights over Washington drew fighter interceptors, a call from the White House, and an Air Force press conference whose transcript and audio are released complete. In it, the Air Force's Director of Intelligence, Major General John A. Samford, spoke of \"credible observers of relatively incredible things\" and said reports of this kind \"go back to biblical times.\" The rest runs from 2013 to 2026: Navy hazard reports of small objects in a training area off Virginia, FAA reports of \"basketball sized\" objects near Mach 1 in the same airspace, two informal emails from the George W. Bush presidential records, and an AARO memorandum on a silent, smoke-like object seen at a sensitive site this year. The corpus registers Release 09 as context for reading the canon, not as a sign of the return."
 filed_under = "The Context of the Present"
-cross_reference = "Age of Aquarius, §IX"
+cross_reference = "Age of Aquarius, §XI"
 canon_links = [
     { title = "Age of Aquarius", path = "/timeline/age-of-aquarius/" },
     { title = "PURSUE", path = "/wiki/pursue/" },
@@ -41,7 +41,7 @@ sources = [
 ]
 +++
 
-*Filed under: The Context of the Present. Cross-reference: [Age of Aquarius](/timeline/age-of-aquarius/), §IX. Previous dispatches: [PURSUE Release 01](/news/pursue-release-01-uap-files/), [PURSUE Release 02](/news/pursue-release-02-spheres-and-transmedium/), [PURSUE Release 03](/news/pursue-release-03-multi-agency-and-international/), [PURSUE Release 04](/news/pursue-release-04-the-nuclear-nexus/), [PURSUE Release 05](/news/pursue-release-05-triangles-and-the-white-house-file/), [PURSUE Release 06](/news/pursue-release-06-warp-drives-and-the-tremonton-film/), [PURSUE Release 07](/news/pursue-release-07-a-black-triangle-and-the-utah-ranch/), [PURSUE Release 08](/news/pursue-release-08-the-cias-1952-file-and-reids-request/).*
+*Filed under: The Context of the Present. Cross-reference: [Age of Aquarius](/timeline/age-of-aquarius/), §XI. Previous dispatches: [PURSUE Release 01](/news/pursue-release-01-uap-files/), [PURSUE Release 02](/news/pursue-release-02-spheres-and-transmedium/), [PURSUE Release 03](/news/pursue-release-03-multi-agency-and-international/), [PURSUE Release 04](/news/pursue-release-04-the-nuclear-nexus/), [PURSUE Release 05](/news/pursue-release-05-triangles-and-the-white-house-file/), [PURSUE Release 06](/news/pursue-release-06-warp-drives-and-the-tremonton-film/), [PURSUE Release 07](/news/pursue-release-07-a-black-triangle-and-the-utah-ranch/), [PURSUE Release 08](/news/pursue-release-08-the-cias-1952-file-and-reids-request/).*
 
 ## What was released
 
@@ -83,7 +83,7 @@ Two cautions attach to the headline material. First, Samford's "relatively incre
 
 ## Where this sits in the Wheel of Heaven framework
 
-The [Age of Aquarius](/timeline/age-of-aquarius/) chapter lists the sequence of official UAP engagements among the changes that make up the context of the present (§IX), and treats them as context, not signs. Release 09 belongs to that context. The contact the canon anticipates is official, conditional, and undated, and no file release moves it.
+The [Age of Aquarius](/timeline/age-of-aquarius/) chapter lists the sequence of official UAP engagements among the changes that make up the context of the present (§XI), and treats them as context, not signs. Release 09 belongs to that context. The contact the canon anticipates is official, conditional, and undated, and no file release moves it.
 
 **Wheel of Heaven interpretation, marked as such.** Two items carry the framework's interest. The first is a sentence in Samford's opening remarks. Explaining why the volume of reports rises and falls, the Air Force's chief of intelligence said: "We know that reports of this kind go back to biblical times." He offered it as background and moved on. The canon gives the same observation its weight. In [*The Book Which Tells the Truth*](/library/the-book-which-tells-the-truth/), the alliance officer who spoke to Raël in 1973 reads the Bible as a record of the [Elohim](/wiki/elohim/) and their craft, and he singles out one text: "But it is in Ezekiel that the most interesting description of one of our flying craft is found" — the vision of [Ezekiel](/wiki/ezekiel/), with its wheels, its fire, and its living creatures, read as a landing seen by a man without the words for it. {% <claim type="framework"> %}On the canon's account, the biblical reports are early sightings of the same visitors.{% </claim> %} Samford did not mean that, and the corpus does not read him as meaning it. It notes that in 1952 a government record placed the reports in a line running back to the Bible, a line the canon begins much earlier and explains.
 

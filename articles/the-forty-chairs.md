@@ -70,7 +70,7 @@ references = [
 ]
 
 footnotes = [
-    { content = "The published English translation reads 'The forty men and women present at this meal…'; the French original reads *la quarantaine d'hommes et de femmes* — 'the forty-or-so men and women.' The definite number is an artifact of translation. The corpus's own catalogue accordingly describes the total as 'approximately forty' and marks every enumeration beyond the canon's named figures as reconstruction. No complete list of the forty exists anywhere in the canon or in the movement's literature." },
+    { content = "The French original reads *la quarantaine d'hommes et de femmes*, 'the forty or so men and women.' Earlier English texts had 'The forty men and women present at this meal,' a definite number that came in with the translation. The site's list of prophets treats every name beyond those the books give as a judgment for which it must state reasons. No complete list of the forty exists anywhere in the canon or in the movement's literature." },
     { content = "The 'criteria of authenticity' were codified for historical-Jesus research most influentially by John P. Meier: *embarrassment* (material awkward for the early church is unlikely to have been invented), *discontinuity* (material underivable from Judaism or the early church), *multiple attestation* (material in independent sources and forms), and *coherence*. The 2012 Keith–Le Donne collection argued the criteria cannot mechanically extract an uninterpreted past from interpreted sources — a verdict this article accepts, and builds into the instrument by treating its tests as argument discipline rather than as an algorithm." },
     { content = "An *isnād* is the chain of named transmitters prefixed to every hadith report ('A told me, who heard it from B, who heard the Prophet say…'). The grading sciences assess each link — biography, memory, honesty, chronological plausibility of the meetings — and file the report as ṣaḥīḥ (sound), ḥasan (good), ḍaʿīf (weak), or mawḍūʿ (fabricated). By tradition, al-Bukhārī sifted some six hundred thousand reports and retained a few thousand; the figures are conventional rather than audited, but the scale of the rejection is the point. It remains the most elaborate authenticity instrument any religious civilization has built for its own materials." },
     { content = "The once-standard story that a rabbinic 'Council of Jamnia' (Yavneh, c. 90 CE) formally closed the Hebrew canon is a nineteenth-century construction, proposed by Heinrich Graetz in 1871 and largely abandoned in current scholarship. The rabbis at Yavneh debated the status of particular books; the notion of a convened canon-closing council is retrojection. The correction is worth carrying because it illustrates the instrument's fourth test from inside the scholarly literature itself: even accounts of *how canons are made* need their chain of custody checked." },
@@ -98,19 +98,18 @@ sentence on which the whole architecture of this corpus's comparative
 work turns:
 
 {% <library book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={64}> %}
-At his right is found Moses, at his left Elijah, at the left of Jesus
-is seated the one whom, on Earth, one remembers under the name of
-Buddha. A little further you can see Mohammed in whose writings I am
-called Allah for he did not dare to name me out of respect. The forty
-men and women present at this meal are all beings representative of the
-religions created following our contacts on the Earth.
+On his right is Moses, at his left Elijah, at the left of Jesus is seated
+the one whom, on Earth, one remembers under the name of Buddha. A little
+further you can see Mohammed in whose writings I am called Allah for he did
+not dare to name me out of respect. The forty or so men and women present at
+this meal are all beings representative of the religions created following
+our contacts on the Earth.
 {% </library> %}
 
 Five guests are named. The other thirty-five are a number. And even the
-number is softer than the English suggests: the French original says
-*la quarantaine d'hommes et de femmes* — the forty-*or-so* — a
-roundness the published translation quietly hardened into a
-count.{{ <footnote id="1" /> }} The canon never returns to the table with
+number is a round one: the French original says *la quarantaine d'hommes
+et de femmes*, the forty *or so*.{{ <footnote id="1" /> }} The canon never returns to the
+table with
 a list. It never says who sat between Buddha and Muhammad, or whether
 the woman across from Elijah founded a religion still practiced or one
 extinct for three thousand years, or how many chairs held
@@ -130,24 +129,23 @@ chairs, no more — and then leaves the seating chart almost entirely
 blank. {% <claim type="inferred" id="woh-claim-0054"> %}The blank is an assignment. Somebody has to work out, tradition
 by tradition, with reasons stated in public, who was plausibly at that
 table.{% </claim> %} And the canon raises the stakes of the assignment in its own
-voice, because two years earlier it had already warned that the age
-would be crowded with claimants:
+voice, because the same book also warns that the age would be crowded
+with claimants:
 
 {% <library book="extraterrestrials-took-me-to-their-planet" chapter={3} verse={179}> %}
-It is said that when the times have come there will be many false
-prophets: you have only to look around you to perceive that the times
-have arrived. False prophets the makers of horoscopes, the newspapers
-are full of them; false prophets those who want to hold, to the letter,
-to the ancient writings, that is to say to the messages given by the
-Elohim to the primitives of remote epochs, and who refuse the benefits
-of science. They prefer to believe what primitive and narrow-minded men
-recopied trembling with fear while listening to those they took for
-gods because they came from the sky, rather than the message
-transmitted to beings who no longer kneel stupidly before all that
-comes from the sky and who try to understand the universe, to whom one
-can address oneself as to adults. Look around you and you will see the
-crowd of fanatical and obscurantist religious sects, which attract the
-permeable young people, thirsty for truth.
+It is said that when the times have come there will be many false prophets:
+you have only to look around you to perceive that the times have arrived.
+False prophets are the makers of horoscopes, the newspapers are full of
+them; false prophets are those who want to hold, to the letter, to the
+ancient writings, that is to say to the messages given by the Elohim to the
+primitives of remote epochs, and who refuse the benefits of science. They
+prefer to believe what primitive and narrow-minded men recopied trembling
+with fear while listening to those they took for gods because they came from
+the sky, rather than the message transmitted to beings who no longer kneel
+stupidly before all that comes from the sky and who try to understand the
+universe, to whom one can address oneself as to adults. Look around you and
+you will see the crowd of fanatical and obscurantist religious sects, which
+attract the permeable young people, thirsty for truth.
 {% </library> %}
 
 Forty-or-so authentic lines; a crowd of false ones; and a messenger
@@ -428,8 +426,8 @@ less well, and the balance shifts.
 the false-prophet passage quoted above, and the only test that is
 explicitly temporal. The {% <wiki slug="prophet"> %}prophets{% </wiki> %}
 spoke in religious vocabulary because their audiences could process no
-other; the {% <wiki slug="apocalypse"> %}Apocalypse{% </wiki> %} — the age
-of revelation, counted from 1945 — is defined precisely by the arrival
+other; the {% <wiki slug="apocalypse"> %}Apocalypse{% </wiki> %} — the age of revelation, counted from 1946 — is
+defined precisely by the arrival
 of an audience that can finally be addressed in the vocabulary of
 science. A claimed revelation *after* that threshold that retreats
 into mystification — horoscope logic, initiatory secrecy, vibratory
@@ -556,8 +554,8 @@ wide, direct, disintermediated founding narrowed by its inheritors into
 an apparatus.
 
 The stratum even preserves its own name, and the name is a thesis.
-Before "Islam" — *submission* — settled as the movement's label, the
-earliest layer calls the religion it seeks and restores
+Beside "Islam" — *submission*, the name the received Qur'an gives the
+religion in 3:19 — the early tradition calls what it seeks and restores
 *al-Ḥanīfiyyah*: the religion of Abraham, from *ḥanīf*, "one who
 inclines away" — away from the idols, toward the upright original
 worship. The Qur'an's central Abraham verse stakes the whole claim —
@@ -578,8 +576,8 @@ and whose ethical register is the Meccan suras' care for the orphan and
 the traveler. Gibson's parallel is the right one: the earliest
 Christians were followers of "the Way" before Antioch coined
 "Christian," and on his reading Hanafiyya stood to "Islam" the same
-way — the corpus's {% <wiki slug="hanafiyya"> %}Hanafiyya{% </wiki> %} entry
-carries the full file.
+way — the {% <wiki slug="hanafiyya"> %}Hanafiyya{% </wiki> %} entry sets out the passages and what scholars make
+of them.
 
 What the institution then did to that stratum is the decay model with
 dates attached. Within a generation of the founder's death the
@@ -1169,7 +1167,7 @@ labelled as its own.
   {% <wiki slug="forerunners"> %}forerunners{% </wiki> %} entries, for the
   framework's prophetology and the reconstruction of the named forty.
 - The {% <wiki slug="apocalypse"> %}Apocalypse{% </wiki> %} entry, for the
-  false-prophet category and the 1945 threshold behind Test 6.
+  false-prophet category and the threshold of 1946 behind Test 6.
 - The {% <wiki slug="religion"> %}religion{% </wiki> %} and
   {% <wiki slug="kabbalah"> %}Kabbalah{% </wiki> %} entries, for the
   *religare* frame and the paradigm case of custodial legitimacy.

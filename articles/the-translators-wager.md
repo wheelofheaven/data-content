@@ -15,11 +15,11 @@ article_type = "explainer"
 category = "Comparative"
 author = "Zara Zinsfuss"
 author_slug = "zara-zinsfuss"
-summary = "For roughly two decades an unassuming scholar from the Susa Valley translated the Hebrew Bible, word under word, for Edizioni San Paolo — the Catholic publishing house whose interlinear editions sit in seminary libraries across Italy. Nineteen books of the Masoretic text passed through his hands; seventeen were published; the last two were paid for and quietly shelved, because by then Mauro Biglino had written a book of his own. This Explainer reads Biglino's whole corpus closely — the foundational 2010 book, *Il Dio Alieno della Bibbia*, *La Bibbia non è un libro sacro*, the Mondadori collaboration with jurist Lorena Forni, the book-length interview *The Naked Bible*, and the consolidated English statement *Gods of the Bible* — and compares notes with the Raëlian canon. It walks through his method (the wager he calls 'facciamo finta che' — pretend the text is true, and check whether coherence results), his lexicon of the concrete (Elohim as plural individuals, kavod as a heavy flying thing, tselem as the material quid that carries an image, olam as long duration rather than eternity, Psalm 82's dying gods), and it audits the philology honestly: where he stands on bedrock, where he stands inside live scholarly debate, and where the reading leaps. It also handles, with care, a datum the Wallis comparison could not offer: the bibliographies of Biglino's early books list Raël's texts, silently, between the Sumerologists. The kinship is deep, the divergences are structural — above all on the rank of Yahweh and the person of Jesus — and the article marks both with the same discipline it asks of its subject."
+summary = "For some years an unassuming scholar from the Susa Valley translated the Hebrew Bible, word under word, for Edizioni San Paolo — the Catholic publishing house whose interlinear editions sit in seminary libraries across Italy. Nineteen books of the Masoretic text passed through his hands; seventeen were published; the last two were paid for and quietly shelved, because by then Mauro Biglino had written a book of his own. This Explainer reads Biglino's whole corpus closely — the foundational 2010 book, *Il Dio Alieno della Bibbia*, *La Bibbia non è un libro sacro*, the Mondadori collaboration with jurist Lorena Forni, the book-length interview *The Naked Bible*, and the consolidated English statement *Gods of the Bible* — and compares notes with the Raëlian canon. It walks through his method (the wager he calls 'facciamo finta che' — pretend the text is true, and check whether coherence results), his lexicon of the concrete (Elohim as plural individuals, kavod as a heavy flying thing, tselem as the material quid that carries an image, olam as long duration rather than eternity, Psalm 82's dying gods), and it audits the philology honestly: where he stands on bedrock, where he stands inside live scholarly debate, and where the reading leaps. It also handles, with care, a datum the Wallis comparison could not offer: the bibliographies of Biglino's early books list Raël's texts, silently, between the Sumerologists. The kinship is deep, the divergences are structural — above all on the rank of Yahweh and the person of Jesus — and the article marks both with the same discipline it asks of its subject."
 keywords = ["Mauro Biglino", "Elohim", "Yahweh", "kavod", "ruach", "tselem", "olam", "Psalm 82", "Deuteronomy 32", "Edizioni San Paolo", "facciamo finta che", "Biglino method", "The Naked Bible", "Gods of the Bible", "Giorgio Cattaneo", "Lorena Forni", "Paul Wallis", "neo-euhemerism", "paleocontact"]
 references = [
     # — The canon under comparison —
-    { id = "the-book-which-tells-the-truth", locator = "Chapter 1, ¶53 ('We are men like you'); Chapter 2 (¶¶25–27: the artificial creation and the striking resemblance; ¶30: the scientific books; ¶¶35–39: the serpent faction; ¶55: the sons of the creators and the daughters of men; ¶57: good and evil defined; ¶58: the Flood decision); Chapter 3 (¶33: the 'glory' as flying craft; ¶184: recreation from a particle; ¶251: 'Elohim… those come from the sky'); Chapter 6, ¶27 (the conserved remains); Chapter 7 (¶¶30–31: the secret of eternity; ¶56: the president of the Council)" },
+    { id = "the-book-which-tells-the-truth", locator = "Chapter 1, ¶53 ('We are men like you'); Chapter 2 (¶¶25–27: the artificial creation and the striking resemblance; ¶30: the scientific books; ¶¶35–39: the serpent faction; ¶55: the sons of the creators and the daughters of men; ¶57: good and evil defined; ¶58: the Flood decision); Chapter 3 (¶33: the 'glory' as flying craft; ¶184: recreation from a particle; ¶251: 'Elohim… those who came from the sky'); Chapter 6, ¶27 (the conserved remains); Chapter 7 (¶¶30–31: the secret of eternity; ¶56: the president of the Council)" },
     { id = "extraterrestrials-took-me-to-their-planet", locator = "the second message; the account of scientific rebirth and the eternals' polity" },
     { id = "intelligent-design-message-from-the-designers", locator = "the consolidated English edition of the three books" },
 
@@ -77,7 +77,7 @@ footnotes = [
     { content = "*Ruach* carries the primary senses 'wind, breath, moving air'; 'spirit' is a real but secondary semantic development, and every serious lexicon presents the concrete senses first. Genesis 1:2's *merachefet* ('hovering, fluttering') is used elsewhere of a bird over its nest (Deuteronomy 32:11). None of this is contested; what Biglino adds is the claim that in specific narrative contexts the moving-air term names a moving object." },
     { content = "Mainstream philology reads *tselem* as 'image' in the sense of a statue or cut figure — the word is used of idols and of molded images — and reads Genesis 1:26–27 through the ancient Near Eastern royal ideology in which the king is the living statue-image of the god, his representative on the ground. The Brown-Driver-Briggs entry 'something cut out' that Biglino leans on belongs to that statue semantics. The step from 'a cut-out material thing that carries a likeness' to 'DNA' is Biglino's own, and no lexicon takes it with him. What the mainstream reading and Biglino's reading share, against the devotional reading, is concreteness: on either account the word does not mean an immaterial spiritual resemblance." },
     { content = "In 2009 the Radboud University scholar Ellen van Wolde argued, in a peer-reviewed venue, that *bara* in Genesis 1 means 'to spatially separate' rather than 'to create.' The proposal was widely contested and remains a minority position, but it was contested as scholarship, not dismissed as fantasy — which is the point of citing it: the semantic ground Biglino's *bara* argument stands on is genuinely disputed territory inside the academy, not territory the academy has settled against him." },
-    { content = "*Olam* denotes remotest time or unbounded duration — 'ancient days,' 'as long as,' 'in perpetuity' — and only in post-biblical Hebrew does it firm up toward the philosophical 'eternity' (and acquire the sense 'world'). The corpus's own catalogue of etymological readings records the same range. Rome's Chief Rabbi Riccardo Di Segni, quoted in *The Naked Bible*: 'Nowhere is it written that the word olam means eternity.'" },
+    { content = "*Olam* denotes remotest time or unbounded duration — 'ancient days,' 'as long as,' 'in perpetuity' — and the dictionaries allow 'eternity' or 'for ever' in a number of biblical verses, among them Isaiah 45:17; the sense 'world' is post-biblical. The site's article on etymological readings records the same range. Rome's Chief Rabbi Riccardo Di Segni, quoted in *The Naked Bible*: 'Nowhere is it written that the word olam means eternity.'" },
     { content = "The 'divine council' is mainstream scholarship's own term for the assembly of divine beings the Hebrew Bible stages around its God — Psalm 82's 'El takes his stand in the divine assembly, among the elohim he gives judgment,' Job 1's sons of the Elohim, 1 Kings 22's deliberating spirits. Michael Heiser, the scholar who did most to press this corpus on conservative readers, was simultaneously one of the ancient-astronaut tradition's most energetic debunkers — and Biglino quotes him, correctly, for the observation that the elohim of Psalm 82 are divine beings, not human judges. The plurality is in the text on any reading; only the referent is in dispute." },
     { content = "At Deuteronomy 32:8–9 the Masoretic text says the Most High divided the nations 'according to the number of the sons of Israel'; the Qumran fragment 4QDeut(j) reads 'sons of elohim,' and the Septuagint 'angels of God.' Most scholars judge the Qumran reading original: the nations were allotted to divine beings, and 'Yahweh's portion is his people, Jacob his allotted share.' The verse is load-bearing for Biglino, for Wallis, for the canon, and for the mainstream divine-council literature alike." },
     { content = "Cargo cults arose in Melanesia around the Second World War, when islanders who had watched American logistics — airstrips, radios, cargo drops — built ritual replicas of the equipment to call the goods and their bringers back. The John Frum movement on Tanna (Vanuatu), plausibly from 'John from America,' still awaits its returning benefactor. Biglino's use of the analogy is double: the name YHWH as the phonetic residue of a foreign proper name, and religion itself as the ritualized memory of a technological contact — a reading the corpus shares at the structural level." },
@@ -96,7 +96,7 @@ whose editions furnish Italy's seminaries, he found something that should
 not have been there: a wrong word in the Hebrew of Exodus 33:16, *elai*
 where *jiwwada* belonged, a typo carried over from the previous verse.
 *"So I decided to write to the publisher, obviously with a lot of
-apprehension and humility,"* he recalled decades later. *"I told myself
+apprehension and humility,"* he recalled later. *"I told myself
 they'd never answer me!"*
 
 They answered quickly. The director of the interlinear series, Don
@@ -109,9 +109,10 @@ literal translation you executed corresponds almost exactly to ours.
 Where do you live? … A more personal meeting could be useful."* The
 meeting led to a contract for the Five Megillot{{ <footnote id="3" /> }};
 the Megillot led to the Book of the Twelve; the Twelve led to Joshua and
-Judges. Mauro Biglino, autodidact, would spend the better part of two
-decades as a credited translator of the Hebrew Bible for one of the most
-established Catholic publishers in Europe.
+Judges. Mauro Biglino, autodidact, had become a credited translator of
+the Hebrew Bible for one of the most established Catholic publishers in
+Europe; the national library catalogue dates his two volumes 2008 and
+2010.
 
 The arrangement ended the way the reader has already guessed. In 2010
 Biglino published a book of his own — *Il libro che cambierà per sempre
@@ -236,10 +237,9 @@ riddles.*
 
 What the wager yields, across thirteen years of books, is less a theory
 than a lexicon — a small set of Hebrew terms read for their concrete
-sense, each one a load-bearing wall of the theological building. The
-corpus maintains its own
-{% <wiki slug="list-of-etymological-readings"> %}catalogue of etymological
-readings{% </wiki> %}; what follows is Biglino's, quoted at the length it
+sense, each one a load-bearing wall of the theological building. This
+site has its own {% <wiki slug="list-of-etymological-readings"> %}list of etymological readings{% </wiki> %}; what follows is
+Biglino's, quoted at the length it
 deserves.
 
 **Elohim.** The plural-form noun
@@ -598,9 +598,8 @@ understood it:
 {% <library book="the-book-which-tells-the-truth" chapter={2} verse={57}> %}
 Evil — that is, the desire to become a people equal to its creators, a
 scientific and independent people. Good, for them, was that man should
-remain a primitive being vegetating on Earth. Evil was that he should
-want to make progress, risking one day being in a position to rejoin his
-creators.
+remain a primitive being vegetating on Earth. Evil was that he should want
+to make progress, risking one day being in a position to reach his creators.
 {% </library> %}
 
 Biglino's reading of the expulsion is the same scene from ground level:
@@ -627,7 +626,9 @@ uncanny in its details, because Biglino, working from Job and Zechariah,
 reaches the same disambiguation: his *satan* is a function, a
 prosecutor's office that works *for* the presiding authority — *"he is
 often a faithful executor because he does exactly what 'God' wants"* —
-and his Lucifer is a Latin misreading of a taunt against a Persian king.
+and his Lucifer is a Latin misreading of a taunt against a king: the
+king of Babylon in Isaiah's text, and behind him, as Biglino argues,
+Xerxes of Persia.
 Two readers, two routes, one conclusion the mainstream historians of the
 devil also endorse: the Eden serpent and the Job adversary were never
 the same person.
@@ -636,17 +637,17 @@ the same person.
 is the canon's plainly named vehicle:
 
 {% <library book="the-book-which-tells-the-truth" chapter={3} verse={33}> %}
-There you have the description of the «glory» — in reality the flying
-craft — of the creators, and as you have been able to notice, at the
-moment of departure it takes on a coloring similar to that of fire.
+There you have the description of the «glory» — in reality the flying craft
+— of the creators, and as you may have noticed, at the moment of departure
+it takes on a coloring similar to that of fire.
 {% </library> %}
 
-The corpus's etymological catalogue had already registered the root
+The site's list of etymological readings records the root
 *kbd*, "to be heavy," and the operational reading; Biglino supplies the
 verse-by-verse ballistics — the appointment-only viewing, the shielding
 rocks, Moses' burned face, Ezekiel's takeoffs. On *ruach* the match is
-the same: the catalogue reads Genesis 1:2's hovering as the
-reconnaissance phase of the Elohim's survey, and Biglino reads the same
+the same: the canon explains Genesis 1:2's hovering by the creators'
+reconnaissance trips, and Biglino reads the same
 verse, via the same bird-over-nest verb, as a machine holding station
 over the waters.
 
@@ -658,11 +659,11 @@ lifespans and then discloses the machinery the psalm's dying gods would
 seem to lack:
 
 {% <library book="the-book-which-tells-the-truth" chapter={7} verse={30}> %}
-Our body lives ten times longer on average than yours, like the first
-men of the Bible. Between seven hundred fifty and one thousand two
-hundred years. But our mind, therefore our true personage, can be truly
-immortal. I explained to you that from any cell whatever of a body one
-can recreate the entire being with new living matter…
+Our body lives ten times longer on average than yours, like the first men of
+the Bible. Between seven hundred fifty and one thousand two hundred years.
+But our mind, and therefore our true self, can be truly immortal. I
+explained to you that from any cell whatever of a body one can recreate the
+entire being with new living matter…
 {% </library> %}
 
 The canon's "eternity" is thus not a divine attribute but a technology —
@@ -843,8 +844,8 @@ method{% </wiki> %} as necessary but not sufficient, and this close reading
 confirms the formula while filling in its texture. Necessary: the
 plural restored, the terms untranslated, the concreteness recovered —
 without that floor, the canon's own reading of
-{% <libref book="the-book-which-tells-the-truth" chapter={3} verse={251}> %}Elohim
-as "those come from the sky"{% </libref> %} has no philological interlocutor,
+{% <libref book="the-book-which-tells-the-truth" chapter={3} verse={251}> %}Elohim as "those who came from the sky"{% </libref> %} has no philological
+interlocutor,
 and the whole conversation stays trapped between devotion and dismissal.
 Not sufficient: by design, the wager cannot say who won it. Biglino
 proves, at most, that the text reads coherently as the chronicle of a
@@ -889,9 +890,9 @@ open.
   the formal statement of the methodology this article reads in the
   wild, and {% <wiki slug="sendys-conditions-of-coherence"> %}Sendy's
   conditions of coherence{% </wiki> %} for its 1969 ancestor.
-- The {% <wiki slug="list-of-etymological-readings"> %}catalogue of
-  etymological readings{% </wiki> %}, for the corpus's own entries on
-  *elohim*, *kavod*, *ruach*, and *olam* compared above.
+- The {% <wiki slug="list-of-etymological-readings"> %}list of
+  etymological readings{% </wiki> %}, for the dictionary meanings and the
+  proposed readings of *elohim*, *kavod*, *ruach*, and *olam*.
 - [The Archdeacon and the
   Dragon](/articles/the-archdeacon-and-the-dragon/), for the sibling
   study of Paul Wallis — the Anglophone extension of the method, and the

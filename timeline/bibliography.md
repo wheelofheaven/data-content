@@ -528,6 +528,7 @@ Everything cited, quoted or argued with, including works whose conclusions this 
 - Kokkinos, Nikos. “The Location of Tarichaea: North or South of Tiberias?” *Palestine Exploration Quarterly* 142, no. 1 (2010): 7–23. [doi:10.1179/003103209x12483454548167](https://doi.org/10.1179/003103209x12483454548167)
 - Kong, Augustine, et al. “Rate of De Novo Mutations and the Importance of Father’s Age to Disease Risk.” *Nature* 488 (2012): 471–475. [doi:10.1038/nature11396](https://doi.org/10.1038/nature11396)
 - Konopka, Ronald J., and Seymour Benzer. “Clock Mutants of *Drosophila melanogaster*.” *Proceedings of the National Academy of Sciences* 68 (1971): 2112–2116. [doi:10.1073/pnas.68.9.2112](https://doi.org/10.1073/pnas.68.9.2112)
+- Kopparapu, Ravi Kumar, et al. “Habitable Zones around Main-Sequence Stars: New Estimates.” *Astrophysical Journal* 765, no. 2 (2013): 131. [doi:10.1088/0004-637X/765/2/131](https://doi.org/10.1088/0004-637X/765/2/131)
 - Kosuri, Sriram, and George M. Church. “Large-Scale De Novo DNA Synthesis: Technologies and Applications.” *Nature Methods* 11 (2014): 499–507. [doi:10.1038/nmeth.2918](https://doi.org/10.1038/nmeth.2918)
 - Kouwenhoven, W. B., James R. Jude, and G. Guy Knickerbocker. “Closed-Chest Cardiac Massage.” *JAMA* 173, no. 10 (1960): 1064–67. [doi:10.1001/jama.1960.03020280004002](https://doi.org/10.1001/jama.1960.03020280004002)
 - Kramer, Samuel Noah. “The ‘Babel of Tongues’: A Sumerian Version.” *Journal of the American Oriental Society* 88, no. 1 (1968): 108–111. [doi:10.2307/597903](https://doi.org/10.2307/597903)
