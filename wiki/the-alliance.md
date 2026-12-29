@@ -106,7 +106,7 @@ The other is “The Keys”, a text in the book of 1975 that Raël presents as d
 
 None of the three books calls this an alliance or a covenant, in French or in English.
 The Message dated December 13, 1997 does use the word, of Israel: “The link we have with the people of Israel is about to be severed, and the new Alliance is coming to an end”.{{ <cite id="intelligent-design-message-from-the-designers" text="[22]" title="Intelligent Design, p. 359" /> }}
-The Canadian sociologist Susan J. Palmer, author of the standard study of the movement, does use the word: the Raëlians sought Israel's help for their {% <wiki slug="embassy"> %}embassy{% </wiki> %}, Palmer writes, because “the ancient Israelites had a special covenant with our creators”.{{ <cite id="aliens-adored" text="[21]" title="Palmer, Aliens Adored, p. 83" /> }}
+The Canadian sociologist Susan J. Palmer, author of the standard study of the movement, speaks of a covenant: the Raëlians sought Israel's help for their {% <wiki slug="embassy"> %}embassy{% </wiki> %}, Palmer writes, because “the ancient Israelites had a special covenant with our creators”.{{ <cite id="aliens-adored" text="[21]" title="Palmer, Aliens Adored, p. 83" /> }}
 In the three books the Message of 1975 comes nearest to such a bond where it says that the Jews “are our direct descendants on the Earth” and that “a particular destiny is reserved for them” ({% <libref book="extraterrestrials-took-me-to-their-planet" chapter={2} verse={104}> %}2:104{% </libref> %}).{{ <cite id="extraterrestrials-took-me-to-their-planet" text="[2]" title="Extraterrestrials Took Me to Their Planet 2:104" /> }}
 
 ## Covenants in the Bible

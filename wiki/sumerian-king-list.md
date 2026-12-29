@@ -202,7 +202,7 @@ The museum gives Larsa as its probable origin.{{ <cite id="3" text="[3]" title="
 Jacobsen judged from the language that the opening “is a later addition”.
 Its formulas differ from those of the main list, and it favors Eridu, where he supposed the tradition had arisen.
 W-B 62 showed him that this tradition had also circulated on its own.
-He saw further that it is close in wording to the Sumerian {% <wiki slug="sumerian-flood-story"> %}Flood Story{% </wiki> %}, known from a copy of about 1600 BCE, in which kingship “had come down from heaven” and the same five cities are founded in the same order.{{ <cite id="2" text="[2]" title="Jacobsen 1939, pp. 55–64" /> }}{{ <cite id="8" text="[8]" title="The Flood Story, segment B" /> }}{{ <cite id="13" text="[13]" title="Day 2020, for the date" /> }}
+He saw further that it is close in wording to the Sumerian {% <wiki slug="sumerian-flood-story"> %}Flood Story{% </wiki> %}, known from a copy of about 1600 BCE, in which kingship “had come down from heaven” and the same five cities are founded in the same order.{{ <cite id="2" text="[2]" title="Jacobsen 1939, pp. 55–64" /> }}{{ <cite id="8" text="[8]" title="The Flood Story, column 2" /> }}{{ <cite id="13" text="[13]" title="Day 2020, for the date" /> }}
 
 The Ur III copy, unknown to Jacobsen, confirmed his view.
 Its opening reads, in the translation of the Assyriologists Walther Sallaberger and Ingo Schrakamp, “When kingship descended from heaven, (the city of) Kish was king.”{{ <cite id="4" text="[4]" title="Sallaberger and Schrakamp 2015, p. 13" /> }}

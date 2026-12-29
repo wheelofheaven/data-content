@@ -232,7 +232,7 @@ Wheel of Heaven compares 48 traditions with contact as the Messages describe it.
 {% <claim type="inferred" id="woh-claim-0054"> %}A grade says how closely the story of a tradition's beginning resembles that account{% </claim> %}.
 The questions are whether it tells of a meeting with beings from the sky, whether its teaching touches the same subjects, how well founder and event are attested, how well the texts are preserved, and whether another explanation serves as well.
 The scale is the site's own.
-It does not measure the truth or the worth of a religion, and it is not taken from the Messages, though they do judge single religions: that of 1997 calls Buddhism “the religion that is closest to the Truth”.{{ <cite id="intelligent-design-message-from-the-designers" text="[52]" title="Intelligent Design, p. 360" /> }}
+It does not measure the truth or the worth of a religion, and it is not taken from the Messages, though they do judge single religions: the Message of 1997 calls Buddhism “the religion that is closest to the Truth”.{{ <cite id="intelligent-design-message-from-the-designers" text="[52]" title="Intelligent Design, p. 360" /> }}
 “Canonical” is no grade in this sense: it only records that the Messages themselves name the founder.
 
 | Grade | Meaning | Traditions |

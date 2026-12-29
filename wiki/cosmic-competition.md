@@ -128,10 +128,10 @@ The correction does not mention the sentence about the three worlds.{{ <cite id=
 In the third book (1979) Raël retells the parable of the sower in his account of further revelations.
 He keeps the two other planets, as the meaning of “three harvests”, and leaves out the competition ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={17}> %}*Let's Welcome the Extraterrestrials* 2:17{% </libref> %}).
 In the dictated part of that book the Elohim say that they “are used to creating life on an infinity of planets” ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={98}> %}2:98{% </libref> %}), which goes far beyond three.
-There humanity becomes worthy of the inheritance by “total disarmament”, and no rival is named ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={205}> %}2:205{% </libref> %}).
+There humanity becomes worthy of the inheritance by “total disarmament”, and no rival is named ({% <libref book="lets-welcome-the-extraterrestrials" chapter={2} verse={205}> %}2:205{% </libref> %}).{{ <cite id="lets-welcome-the-extraterrestrials" text="[3]" title="Let's Welcome the Extraterrestrials 2:8–17; 2:98; 2:205" /> }}
 
 A Message dated March 14, 1978, printed in the one-volume edition of 2005, says it is “not impossible” that people whom the Elohim “have also created scientifically in another part of the universe” will soon make contact with the Earth.{{ <cite id="intelligent-design-message-from-the-designers" text="[16]" title="Intelligent Design, p. 357" /> }}
-It calls them “your brothers from space” and mentions no contest.{{ <cite id="lets-welcome-the-extraterrestrials" text="[3]" title="Let's Welcome the Extraterrestrials 2:8–17; 2:98; 2:205" /> }}
+It calls them “your brothers from space” and mentions no contest.
 
 ## The parables in the Gospels
 
